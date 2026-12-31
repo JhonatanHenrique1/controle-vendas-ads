@@ -1,0 +1,1570 @@
+{
+  "app": "controle-vendas-ads",
+  "schemaVersion": 6,
+  "clients": [
+    {
+      "id": "alfa",
+      "name": "Loja Alfa"
+    },
+    {
+      "id": "beta",
+      "name": "Loja Beta"
+    }
+  ],
+  "marketplaces": [
+    {
+      "id": "legacy:alfa",
+      "clientId": "alfa",
+      "name": "Não separado",
+      "kind": "legacy"
+    },
+    {
+      "id": "alfa-0",
+      "clientId": "alfa",
+      "name": "Shopee",
+      "kind": "marketplace"
+    },
+    {
+      "id": "alfa-1",
+      "clientId": "alfa",
+      "name": "Mercado Livre",
+      "kind": "marketplace"
+    },
+    {
+      "id": "alfa-2",
+      "clientId": "alfa",
+      "name": "TikTok Shop",
+      "kind": "marketplace"
+    },
+    {
+      "id": "legacy:beta",
+      "clientId": "beta",
+      "name": "Não separado",
+      "kind": "legacy"
+    },
+    {
+      "id": "beta-0",
+      "clientId": "beta",
+      "name": "Shopee",
+      "kind": "marketplace"
+    },
+    {
+      "id": "beta-1",
+      "clientId": "beta",
+      "name": "Mercado Livre",
+      "kind": "marketplace"
+    },
+    {
+      "id": "beta-2",
+      "clientId": "beta",
+      "name": "TikTok Shop",
+      "kind": "marketplace"
+    }
+  ],
+  "records": [
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2026,
+      "month": 12,
+      "pairsSold": 214,
+      "revenueCents": 1493720,
+      "adsSpendCents": 86028,
+      "throughDay": 30
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2026,
+      "month": 12,
+      "pairsSold": 202,
+      "revenueCents": 1271590,
+      "adsSpendCents": 68074,
+      "throughDay": 30
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2026,
+      "month": 12,
+      "pairsSold": 259,
+      "revenueCents": 1736595,
+      "adsSpendCents": 91686,
+      "throughDay": 30
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2026,
+      "month": 12,
+      "pairsSold": 315,
+      "revenueCents": 2241225,
+      "adsSpendCents": 116865,
+      "throughDay": 30
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2026,
+      "month": 12,
+      "pairsSold": 298,
+      "revenueCents": 1875910,
+      "adsSpendCents": 100426,
+      "throughDay": 30
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2026,
+      "month": 12,
+      "pairsSold": 207,
+      "revenueCents": 1387935,
+      "adsSpendCents": 73278,
+      "throughDay": 30
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2026,
+      "month": 11,
+      "pairsSold": 294,
+      "revenueCents": 1840440,
+      "adsSpendCents": 137592
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2026,
+      "month": 11,
+      "pairsSold": 207,
+      "revenueCents": 1380690,
+      "adsSpendCents": 67275
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2026,
+      "month": 11,
+      "pairsSold": 260,
+      "revenueCents": 1840800,
+      "adsSpendCents": 88920
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2026,
+      "month": 11,
+      "pairsSold": 245,
+      "revenueCents": 1533700,
+      "adsSpendCents": 114660
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2026,
+      "month": 11,
+      "pairsSold": 298,
+      "revenueCents": 1987660,
+      "adsSpendCents": 96850
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2026,
+      "month": 11,
+      "pairsSold": 211,
+      "revenueCents": 1493880,
+      "adsSpendCents": 72162
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2026,
+      "month": 10,
+      "pairsSold": 257,
+      "revenueCents": 1599825,
+      "adsSpendCents": 112823
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2026,
+      "month": 10,
+      "pairsSold": 310,
+      "revenueCents": 2056850,
+      "adsSpendCents": 141360
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2026,
+      "month": 10,
+      "pairsSold": 223,
+      "revenueCents": 1571035,
+      "adsSpendCents": 69799
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2026,
+      "month": 10,
+      "pairsSold": 208,
+      "revenueCents": 1294800,
+      "adsSpendCents": 91312
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2026,
+      "month": 10,
+      "pairsSold": 261,
+      "revenueCents": 1731735,
+      "adsSpendCents": 119016
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2026,
+      "month": 10,
+      "pairsSold": 314,
+      "revenueCents": 2212130,
+      "adsSpendCents": 98282
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2026,
+      "month": 9,
+      "pairsSold": 220,
+      "revenueCents": 1361800,
+      "adsSpendCents": 90200
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2026,
+      "month": 9,
+      "pairsSold": 273,
+      "revenueCents": 1801800,
+      "adsSpendCents": 116571
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2026,
+      "month": 9,
+      "pairsSold": 186,
+      "revenueCents": 1303860,
+      "adsSpendCents": 82584
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2026,
+      "month": 9,
+      "pairsSold": 311,
+      "revenueCents": 1925090,
+      "adsSpendCents": 127510
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2026,
+      "month": 9,
+      "pairsSold": 224,
+      "revenueCents": 1478400,
+      "adsSpendCents": 95648
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2026,
+      "month": 9,
+      "pairsSold": 277,
+      "revenueCents": 1941770,
+      "adsSpendCents": 122988
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2026,
+      "month": 8,
+      "pairsSold": 183,
+      "revenueCents": 1158390,
+      "adsSpendCents": 69723
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2026,
+      "month": 8,
+      "pairsSold": 236,
+      "revenueCents": 1590640,
+      "adsSpendCents": 93928
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2026,
+      "month": 8,
+      "pairsSold": 289,
+      "revenueCents": 2066350,
+      "adsSpendCents": 119935
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2026,
+      "month": 8,
+      "pairsSold": 274,
+      "revenueCents": 1734420,
+      "adsSpendCents": 104394
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2026,
+      "month": 8,
+      "pairsSold": 187,
+      "revenueCents": 1260380,
+      "adsSpendCents": 74426
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2026,
+      "month": 8,
+      "pairsSold": 240,
+      "revenueCents": 1716000,
+      "adsSpendCents": 99600
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2026,
+      "month": 7,
+      "pairsSold": 286,
+      "revenueCents": 1800370,
+      "adsSpendCents": 100672
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2026,
+      "month": 7,
+      "pairsSold": 199,
+      "revenueCents": 1334295,
+      "adsSpendCents": 73431
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2026,
+      "month": 7,
+      "pairsSold": 252,
+      "revenueCents": 1792980,
+      "adsSpendCents": 97272
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2026,
+      "month": 7,
+      "pairsSold": 237,
+      "revenueCents": 1491915,
+      "adsSpendCents": 83424
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2026,
+      "month": 7,
+      "pairsSold": 290,
+      "revenueCents": 1944450,
+      "adsSpendCents": 107010
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2026,
+      "month": 7,
+      "pairsSold": 203,
+      "revenueCents": 1444345,
+      "adsSpendCents": 78358
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2026,
+      "month": 6,
+      "pairsSold": 249,
+      "revenueCents": 1558740,
+      "adsSpendCents": 80427
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2026,
+      "month": 6,
+      "pairsSold": 302,
+      "revenueCents": 2014340,
+      "adsSpendCents": 102680
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2026,
+      "month": 6,
+      "pairsSold": 215,
+      "revenueCents": 1522200,
+      "adsSpendCents": 76755
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2026,
+      "month": 6,
+      "pairsSold": 200,
+      "revenueCents": 1252000,
+      "adsSpendCents": 64600
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2026,
+      "month": 6,
+      "pairsSold": 253,
+      "revenueCents": 1687510,
+      "adsSpendCents": 86020
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2026,
+      "month": 6,
+      "pairsSold": 306,
+      "revenueCents": 2166480,
+      "adsSpendCents": 109242
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2026,
+      "month": 5,
+      "pairsSold": 212,
+      "revenueCents": 1319700,
+      "adsSpendCents": 96248
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2026,
+      "month": 5,
+      "pairsSold": 265,
+      "revenueCents": 1758275,
+      "adsSpendCents": 82415
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2026,
+      "month": 5,
+      "pairsSold": 318,
+      "revenueCents": 2240310,
+      "adsSpendCents": 104304
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2026,
+      "month": 5,
+      "pairsSold": 303,
+      "revenueCents": 1886175,
+      "adsSpendCents": 137562
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2026,
+      "month": 5,
+      "pairsSold": 216,
+      "revenueCents": 1433160,
+      "adsSpendCents": 67176
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2026,
+      "month": 5,
+      "pairsSold": 269,
+      "revenueCents": 1895105,
+      "adsSpendCents": 88232
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2026,
+      "month": 4,
+      "pairsSold": 315,
+      "revenueCents": 1949850,
+      "adsSpendCents": 133875
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2026,
+      "month": 4,
+      "pairsSold": 228,
+      "revenueCents": 1504800,
+      "adsSpendCents": 100776
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2026,
+      "month": 4,
+      "pairsSold": 281,
+      "revenueCents": 1969810,
+      "adsSpendCents": 128979
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2026,
+      "month": 4,
+      "pairsSold": 266,
+      "revenueCents": 1646540,
+      "adsSpendCents": 113050
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2026,
+      "month": 4,
+      "pairsSold": 319,
+      "revenueCents": 2105400,
+      "adsSpendCents": 140998
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2026,
+      "month": 4,
+      "pairsSold": 232,
+      "revenueCents": 1626320,
+      "adsSpendCents": 106488
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2026,
+      "month": 3,
+      "pairsSold": 278,
+      "revenueCents": 1759740,
+      "adsSpendCents": 110088
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2026,
+      "month": 3,
+      "pairsSold": 191,
+      "revenueCents": 1287340,
+      "adsSpendCents": 78883
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2026,
+      "month": 3,
+      "pairsSold": 244,
+      "revenueCents": 1744600,
+      "adsSpendCents": 104920
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2026,
+      "month": 3,
+      "pairsSold": 229,
+      "revenueCents": 1449570,
+      "adsSpendCents": 90684
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2026,
+      "month": 3,
+      "pairsSold": 282,
+      "revenueCents": 1900680,
+      "adsSpendCents": 116466
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2026,
+      "month": 3,
+      "pairsSold": 195,
+      "revenueCents": 1394250,
+      "adsSpendCents": 83850
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2026,
+      "month": 2,
+      "pairsSold": 241,
+      "revenueCents": 1517095,
+      "adsSpendCents": 88447
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2026,
+      "month": 2,
+      "pairsSold": 294,
+      "revenueCents": 1971270,
+      "adsSpendCents": 112896
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2026,
+      "month": 2,
+      "pairsSold": 207,
+      "revenueCents": 1472805,
+      "adsSpendCents": 83007
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2026,
+      "month": 2,
+      "pairsSold": 192,
+      "revenueCents": 1208640,
+      "adsSpendCents": 70464
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2026,
+      "month": 2,
+      "pairsSold": 245,
+      "revenueCents": 1642725,
+      "adsSpendCents": 94080
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2026,
+      "month": 2,
+      "pairsSold": 298,
+      "revenueCents": 2120270,
+      "adsSpendCents": 119498
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2026,
+      "month": 1,
+      "pairsSold": 204,
+      "revenueCents": 1277040,
+      "adsSpendCents": 68952
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2026,
+      "month": 1,
+      "pairsSold": 257,
+      "revenueCents": 1714190,
+      "adsSpendCents": 91235
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2026,
+      "month": 1,
+      "pairsSold": 310,
+      "revenueCents": 2194800,
+      "adsSpendCents": 115320
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2026,
+      "month": 1,
+      "pairsSold": 295,
+      "revenueCents": 1846700,
+      "adsSpendCents": 99710
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2026,
+      "month": 1,
+      "pairsSold": 208,
+      "revenueCents": 1387360,
+      "adsSpendCents": 73840
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2026,
+      "month": 1,
+      "pairsSold": 261,
+      "revenueCents": 1847880,
+      "adsSpendCents": 97092
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2025,
+      "month": 12,
+      "pairsSold": 307,
+      "revenueCents": 1911075,
+      "adsSpendCents": 143983
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2025,
+      "month": 12,
+      "pairsSold": 220,
+      "revenueCents": 1459700,
+      "adsSpendCents": 71720
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2025,
+      "month": 12,
+      "pairsSold": 273,
+      "revenueCents": 1923285,
+      "adsSpendCents": 93639
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2025,
+      "month": 12,
+      "pairsSold": 258,
+      "revenueCents": 1606050,
+      "adsSpendCents": 121002
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2025,
+      "month": 12,
+      "pairsSold": 311,
+      "revenueCents": 2063485,
+      "adsSpendCents": 101386
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2025,
+      "month": 12,
+      "pairsSold": 224,
+      "revenueCents": 1578080,
+      "adsSpendCents": 76832
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2025,
+      "month": 11,
+      "pairsSold": 270,
+      "revenueCents": 1671300,
+      "adsSpendCents": 118800
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2025,
+      "month": 11,
+      "pairsSold": 183,
+      "revenueCents": 1207800,
+      "adsSpendCents": 83631
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2025,
+      "month": 11,
+      "pairsSold": 236,
+      "revenueCents": 1654360,
+      "adsSpendCents": 74104
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2025,
+      "month": 11,
+      "pairsSold": 221,
+      "revenueCents": 1367990,
+      "adsSpendCents": 97240
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2025,
+      "month": 11,
+      "pairsSold": 274,
+      "revenueCents": 1808400,
+      "adsSpendCents": 125218
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2025,
+      "month": 11,
+      "pairsSold": 187,
+      "revenueCents": 1310870,
+      "adsSpendCents": 58718
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2025,
+      "month": 10,
+      "pairsSold": 233,
+      "revenueCents": 1474890,
+      "adsSpendCents": 95763
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2025,
+      "month": 10,
+      "pairsSold": 286,
+      "revenueCents": 1927640,
+      "adsSpendCents": 122408
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2025,
+      "month": 10,
+      "pairsSold": 199,
+      "revenueCents": 1422850,
+      "adsSpendCents": 88555
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2025,
+      "month": 10,
+      "pairsSold": 184,
+      "revenueCents": 1164720,
+      "adsSpendCents": 75624
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2025,
+      "month": 10,
+      "pairsSold": 237,
+      "revenueCents": 1597380,
+      "adsSpendCents": 101436
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2025,
+      "month": 10,
+      "pairsSold": 290,
+      "revenueCents": 2073500,
+      "adsSpendCents": 129050
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2025,
+      "month": 9,
+      "pairsSold": 196,
+      "revenueCents": 1233820,
+      "adsSpendCents": 74872
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2025,
+      "month": 9,
+      "pairsSold": 249,
+      "revenueCents": 1669545,
+      "adsSpendCents": 99351
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2025,
+      "month": 9,
+      "pairsSold": 302,
+      "revenueCents": 2148730,
+      "adsSpendCents": 125632
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2025,
+      "month": 9,
+      "pairsSold": 287,
+      "revenueCents": 1806665,
+      "adsSpendCents": 109634
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2025,
+      "month": 9,
+      "pairsSold": 200,
+      "revenueCents": 1341000,
+      "adsSpendCents": 79800
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2025,
+      "month": 9,
+      "pairsSold": 253,
+      "revenueCents": 1800095,
+      "adsSpendCents": 105248
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2025,
+      "month": 8,
+      "pairsSold": 299,
+      "revenueCents": 1871740,
+      "adsSpendCents": 105547
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2025,
+      "month": 8,
+      "pairsSold": 212,
+      "revenueCents": 1414040,
+      "adsSpendCents": 78440
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2025,
+      "month": 8,
+      "pairsSold": 265,
+      "revenueCents": 1876200,
+      "adsSpendCents": 102555
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2025,
+      "month": 8,
+      "pairsSold": 250,
+      "revenueCents": 1565000,
+      "adsSpendCents": 88250
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2025,
+      "month": 8,
+      "pairsSold": 303,
+      "revenueCents": 2021010,
+      "adsSpendCents": 112110
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2025,
+      "month": 8,
+      "pairsSold": 216,
+      "revenueCents": 1529280,
+      "adsSpendCents": 83592
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2025,
+      "month": 7,
+      "pairsSold": 262,
+      "revenueCents": 1630950,
+      "adsSpendCents": 84888
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2025,
+      "month": 7,
+      "pairsSold": 315,
+      "revenueCents": 2090025,
+      "adsSpendCents": 107415
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2025,
+      "month": 7,
+      "pairsSold": 228,
+      "revenueCents": 1606260,
+      "adsSpendCents": 81624
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2025,
+      "month": 7,
+      "pairsSold": 213,
+      "revenueCents": 1325925,
+      "adsSpendCents": 69012
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2025,
+      "month": 7,
+      "pairsSold": 266,
+      "revenueCents": 1764910,
+      "adsSpendCents": 90706
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2025,
+      "month": 7,
+      "pairsSold": 319,
+      "revenueCents": 2247355,
+      "adsSpendCents": 114202
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2025,
+      "month": 6,
+      "pairsSold": 225,
+      "revenueCents": 1392750,
+      "adsSpendCents": 102375
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2025,
+      "month": 6,
+      "pairsSold": 278,
+      "revenueCents": 1834800,
+      "adsSpendCents": 86736
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2025,
+      "month": 6,
+      "pairsSold": 191,
+      "revenueCents": 1338910,
+      "adsSpendCents": 62839
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2025,
+      "month": 6,
+      "pairsSold": 316,
+      "revenueCents": 1956040,
+      "adsSpendCents": 143780
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2025,
+      "month": 6,
+      "pairsSold": 229,
+      "revenueCents": 1511400,
+      "adsSpendCents": 71448
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2025,
+      "month": 6,
+      "pairsSold": 282,
+      "revenueCents": 1976820,
+      "adsSpendCents": 92778
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2025,
+      "month": 5,
+      "pairsSold": 188,
+      "revenueCents": 1190040,
+      "adsSpendCents": 80088
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2025,
+      "month": 5,
+      "pairsSold": 241,
+      "revenueCents": 1624340,
+      "adsSpendCents": 106763
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2025,
+      "month": 5,
+      "pairsSold": 294,
+      "revenueCents": 2102100,
+      "adsSpendCents": 135240
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2025,
+      "month": 5,
+      "pairsSold": 279,
+      "revenueCents": 1766070,
+      "adsSpendCents": 118854
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2025,
+      "month": 5,
+      "pairsSold": 192,
+      "revenueCents": 1294080,
+      "adsSpendCents": 85056
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2025,
+      "month": 5,
+      "pairsSold": 245,
+      "revenueCents": 1751750,
+      "adsSpendCents": 112700
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2025,
+      "month": 4,
+      "pairsSold": 291,
+      "revenueCents": 1831845,
+      "adsSpendCents": 115527
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2025,
+      "month": 4,
+      "pairsSold": 204,
+      "revenueCents": 1367820,
+      "adsSpendCents": 84456
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2025,
+      "month": 4,
+      "pairsSold": 257,
+      "revenueCents": 1828555,
+      "adsSpendCents": 110767
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2025,
+      "month": 4,
+      "pairsSold": 242,
+      "revenueCents": 1523390,
+      "adsSpendCents": 96074
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2025,
+      "month": 4,
+      "pairsSold": 295,
+      "revenueCents": 1977975,
+      "adsSpendCents": 122130
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2025,
+      "month": 4,
+      "pairsSold": 208,
+      "revenueCents": 1479920,
+      "adsSpendCents": 89648
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2025,
+      "month": 3,
+      "pairsSold": 254,
+      "revenueCents": 1590040,
+      "adsSpendCents": 93472
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2025,
+      "month": 3,
+      "pairsSold": 307,
+      "revenueCents": 2047690,
+      "adsSpendCents": 118195
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2025,
+      "month": 3,
+      "pairsSold": 220,
+      "revenueCents": 1557600,
+      "adsSpendCents": 88440
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2025,
+      "month": 3,
+      "pairsSold": 205,
+      "revenueCents": 1283300,
+      "adsSpendCents": 75440
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2025,
+      "month": 3,
+      "pairsSold": 258,
+      "revenueCents": 1720860,
+      "adsSpendCents": 99330
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2025,
+      "month": 3,
+      "pairsSold": 311,
+      "revenueCents": 2201880,
+      "adsSpendCents": 125022
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2025,
+      "month": 2,
+      "pairsSold": 217,
+      "revenueCents": 1350825,
+      "adsSpendCents": 73563
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2025,
+      "month": 2,
+      "pairsSold": 270,
+      "revenueCents": 1791450,
+      "adsSpendCents": 96120
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2025,
+      "month": 2,
+      "pairsSold": 183,
+      "revenueCents": 1289235,
+      "adsSpendCents": 68259
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2025,
+      "month": 2,
+      "pairsSold": 308,
+      "revenueCents": 1917300,
+      "adsSpendCents": 104412
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2025,
+      "month": 2,
+      "pairsSold": 221,
+      "revenueCents": 1466335,
+      "adsSpendCents": 78676
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2025,
+      "month": 2,
+      "pairsSold": 274,
+      "revenueCents": 1930330,
+      "adsSpendCents": 102202
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "year": 2025,
+      "month": 1,
+      "pairsSold": 180,
+      "revenueCents": 1114200,
+      "adsSpendCents": 55800
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "year": 2025,
+      "month": 1,
+      "pairsSold": 233,
+      "revenueCents": 1537800,
+      "adsSpendCents": 76191
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "year": 2025,
+      "month": 1,
+      "pairsSold": 286,
+      "revenueCents": 2004860,
+      "adsSpendCents": 98384
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-0",
+      "year": 2025,
+      "month": 1,
+      "pairsSold": 271,
+      "revenueCents": 1677490,
+      "adsSpendCents": 84010
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-1",
+      "year": 2025,
+      "month": 1,
+      "pairsSold": 184,
+      "revenueCents": 1214400,
+      "adsSpendCents": 60168
+    },
+    {
+      "clientId": "beta",
+      "marketplaceId": "beta-2",
+      "year": 2025,
+      "month": 1,
+      "pairsSold": 237,
+      "revenueCents": 1661370,
+      "adsSpendCents": 81528
+    }
+  ],
+  "limits": {
+    "[\"alfa\",2026,12,\"geral\"]": 500,
+    "[\"alfa\",2026,12,\"alfa-1\"]": 420
+  },
+  "dailyRecords": [
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "date": "2026-12-30",
+      "pairsSold": 9,
+      "revenueCents": 56610,
+      "adsSpendCents": 3210
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "date": "2026-12-30",
+      "pairsSold": 12,
+      "revenueCents": 80400,
+      "adsSpendCents": 5380
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "date": "2026-12-30",
+      "pairsSold": 15,
+      "revenueCents": 106650,
+      "adsSpendCents": 4760
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "date": "2026-12-29",
+      "pairsSold": 15,
+      "revenueCents": 94350,
+      "adsSpendCents": 4760
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "date": "2026-12-29",
+      "pairsSold": 7,
+      "revenueCents": 46900,
+      "adsSpendCents": 4140
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "date": "2026-12-29",
+      "pairsSold": 10,
+      "revenueCents": 71100,
+      "adsSpendCents": 3520
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "date": "2026-12-28",
+      "pairsSold": 10,
+      "revenueCents": 62900,
+      "adsSpendCents": 3520
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "date": "2026-12-28",
+      "pairsSold": 13,
+      "revenueCents": 87100,
+      "adsSpendCents": 2900
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "date": "2026-12-28",
+      "pairsSold": 16,
+      "revenueCents": 113760,
+      "adsSpendCents": 5070
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "date": "2026-12-26",
+      "pairsSold": 16,
+      "revenueCents": 100640,
+      "adsSpendCents": 5070
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "date": "2026-12-26",
+      "pairsSold": 8,
+      "revenueCents": 53600,
+      "adsSpendCents": 4450
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "date": "2026-12-26",
+      "pairsSold": 11,
+      "revenueCents": 78210,
+      "adsSpendCents": 3830
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "date": "2026-12-24",
+      "pairsSold": 11,
+      "revenueCents": 69190,
+      "adsSpendCents": 3830
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "date": "2026-12-24",
+      "pairsSold": 14,
+      "revenueCents": 93800,
+      "adsSpendCents": 3210
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "date": "2026-12-24",
+      "pairsSold": 17,
+      "revenueCents": 120870,
+      "adsSpendCents": 5380
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "date": "2026-12-23",
+      "pairsSold": 17,
+      "revenueCents": 106930,
+      "adsSpendCents": 5380
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "date": "2026-12-23",
+      "pairsSold": 9,
+      "revenueCents": 60300,
+      "adsSpendCents": 4760
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "date": "2026-12-23",
+      "pairsSold": 12,
+      "revenueCents": 85320,
+      "adsSpendCents": 4140
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "date": "2026-12-22",
+      "pairsSold": 12,
+      "revenueCents": 75480,
+      "adsSpendCents": 4140
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "date": "2026-12-22",
+      "pairsSold": 15,
+      "revenueCents": 100500,
+      "adsSpendCents": 3520
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "date": "2026-12-22",
+      "pairsSold": 7,
+      "revenueCents": 49770,
+      "adsSpendCents": 2900
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-0",
+      "date": "2026-12-21",
+      "pairsSold": 7,
+      "revenueCents": 44030,
+      "adsSpendCents": 2900
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-1",
+      "date": "2026-12-21",
+      "pairsSold": 10,
+      "revenueCents": 67000,
+      "adsSpendCents": 5070
+    },
+    {
+      "clientId": "alfa",
+      "marketplaceId": "alfa-2",
+      "date": "2026-12-21",
+      "pairsSold": 13,
+      "revenueCents": 92430,
+      "adsSpendCents": 4450
+    }
+  ],
+  "goals": {
+    "[\"alfa\",2026,12]": 6000000
+  },
+  "exportedAt": "2026-12-31T15:00:00.000Z"
+}
