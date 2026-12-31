@@ -1,0 +1,32 @@
+/* Paleta do aplicativo principal e superfícies semânticas da planilha. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --pr-page: #111622;
+  --pr-surface: #1c2230;
+  --pr-raised: #232b3b;
+  --pr-field: #121723;
+  --pr-line: #3c4659;
+  --pr-field-border: #76829a;
+  --pr-text: #e2e8f0;
+  --pr-muted: #aebacd;
+  --pr-accent: #99e6d8;
+  --pr-header: #24344b;
+  --pr-hover: #2b3e55;
+  --pr-edit: #342e20;
+  --pr-edit-selected: #483d27;
+  --pr-edit-focus: #463a20;
+  --pr-edit-text: #f5d07a;
+  --pr-calc: #253449;
+  --pr-profit: #19382f;
+  --pr-positive: #99e6d8;
+  --pr-loss: #402631;
+  --pr-error: #ffaaaa;
+  --pr-warn: #f5d07a;
+  --pr-warn-bg: #403220;
+  --pr-action: #14634b;
+  --pr-action-hover: #0f513d;
+  --pr-focus: #99e6d8;
+  --pr-overlay: rgb(8 11 18 / 0.75);
+  --pr-scroll: #667085;
+  --pr-shade: rgb(0 0 0 / 0.55);
+}
