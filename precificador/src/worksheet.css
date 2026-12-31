@@ -1,0 +1,1784 @@
+/* The supplied workbook owns this surface: navy headings, yellow inputs and blue calculations. */
+body[data-sheet-area="excel"] .topo {
+  background: var(--pr-field, #fff);
+  border-color: var(--pr-line, #ccd6e0);
+}
+body[data-sheet-area="excel"] main {
+  max-width: 1900px;
+}
+body[data-sheet-area="excel"] .conteudo {
+  max-width: none;
+}
+#area-excel {
+  margin: 0 auto;
+  max-width: 1900px;
+  color: var(--pr-text, #172b43);
+}
+.ws-titlebar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--pr-header, #17365d);
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 7px 7px 0 0;
+}
+.ws-titlebar h1 {
+  color: #fff;
+  margin: 0 0 4px;
+  font-size: 22px;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+.ws-titlebar p {
+  margin: 0;
+  font-size: 13px;
+  color: #e3edf7;
+}
+.ws-titlebar .botao {
+  white-space: nowrap;
+  min-height: 38px;
+}
+.ws-titlebar .ws-copy {
+  color: #fff;
+  background: var(--pr-hover, #284c77);
+  border: 1px solid var(--pr-field-border, #7f9cbb);
+}
+.ws-title-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.ws-titlebar .ws-export {
+  background: var(--pr-surface, #fff);
+  color: var(--pr-accent, #17365d);
+  border: 1px solid #fff;
+}
+.ws-titlebar .ws-copy:hover {
+  background: var(--pr-calc, #35618f);
+  color: #fff;
+}
+.ws-titlebar .ws-export:hover {
+  background: var(--pr-hover, #eaf1f8);
+  color: var(--pr-accent, #17365d);
+}
+.ws-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  padding: 10px 16px 0;
+  background: var(--pr-surface, #fff);
+  border: 1px solid var(--pr-line, #ccd6e0);
+  border-top: 0;
+}
+.ws-tabs button {
+  font: inherit;
+  color: var(--pr-muted, #40546a);
+  background: var(--pr-raised, #f1f4f7);
+  border: 1px solid var(--pr-line, #ccd6e0);
+  padding: 10px 18px;
+  margin: 0 4px 0 0;
+  border-radius: 4px 4px 0 0;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+/* Nome longo de cliente ou canal: uma linha, com reticências; o nome inteiro fica na dica. */
+.ws-tabs button {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+}
+.ws-tab-name {
+  display: block;
+  max-width: 26ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ws-tabs button[aria-pressed="true"] {
+  background: var(--pr-header, #17365d);
+  color: #fff;
+  border-color: var(--pr-header, #17365d);
+}
+.ws-tabs button:not([aria-pressed="true"]):hover {
+  background: var(--pr-hover, #e5edf5);
+  color: var(--pr-accent, #17365d);
+}
+.ws-controls {
+  background: var(--pr-surface, #fff);
+  border-inline: 1px solid var(--pr-line, #ccd6e0);
+  padding: 10px 18px 8px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.ws-controls h2 {
+  display: inline;
+  margin: 0 8px 0 0;
+  font-size: 17px;
+  color: var(--pr-accent, #17365d);
+}
+.ws-controls small {
+  font-size: 12px;
+  color: var(--pr-muted, #526174);
+}
+.ws-controls label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+}
+.ws-controls input[type="search"] {
+  width: 220px;
+  min-height: 34px;
+  border: 1px solid var(--pr-field-border, #8798aa);
+  background: var(--pr-field, #fff);
+  color: var(--pr-text, #172b43);
+  border-radius: 4px;
+  padding: 6px 10px;
+  font: inherit;
+}
+.ws-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+.ws-instructions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: var(--pr-surface, #fff);
+  margin: 0;
+  padding: 0 18px 12px;
+  border-inline: 1px solid var(--pr-line, #ccd6e0);
+  color: var(--pr-muted, #40546a);
+  font-size: 12px;
+}
+.ws-instructions p {
+  margin: 0;
+}
+.ws-instructions button {
+  border: 1px solid var(--pr-line, #b7c8da);
+  border-radius: 3px;
+  background: var(--pr-hover, #f5f8fc);
+  color: var(--pr-accent, #17365d);
+  font: inherit;
+  padding: 5px 10px;
+  min-height: 30px;
+  cursor: pointer;
+}
+.ws-instructions button:hover,
+.ws-pending .botao-texto:hover {
+  background: var(--pr-hover, #eaf1f8);
+  color: var(--pr-accent, #17365d);
+}
+.ws-key {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  vertical-align: -2px;
+  border: 1px solid var(--pr-field-border, #b3a46f);
+  background: var(--pr-edit, #fff2cc);
+  margin-right: 4px;
+}
+.ws-key-blue {
+  background: var(--pr-hover, #eaf1f8);
+  border-color: var(--pr-field-border, #a9bed4);
+  margin-left: 16px;
+}
+.ws-scroll {
+  border: 1px solid var(--pr-line, #b7c8da);
+  background: var(--pr-surface, #fff);
+  overflow: auto;
+  max-height: min(65vh, 760px);
+  min-height: 230px;
+  scrollbar-color: var(--pr-scroll, #9aaec2) var(--pr-hover, #eaf1f8);
+  scroll-padding: 94px 264px 30px 273px;
+  --ws-fit-product: 265px;
+}
+.ws-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  min-width: 2170px;
+  table-layout: fixed;
+  color: var(--pr-text, #172b43);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.ws-table col:first-child {
+  width: 265px;
+}
+.ws-table col {
+  width: 127px;
+}
+.ws-table th,
+.ws-table td {
+  border-right: 1px solid var(--pr-line, #cfdae5);
+  border-bottom: 1px solid var(--pr-line, #cfdae5);
+  vertical-align: top;
+}
+.ws-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background: var(--pr-header, #17365d);
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.35;
+  padding: 8px 9px 10px;
+  height: 90px;
+  text-align: center;
+  vertical-align: middle;
+  font-weight: 600;
+}
+.ws-table thead .ws-letter {
+  display: block;
+  font-size: 12px;
+  color: #c3d6ea;
+  margin-bottom: 3px;
+  font-weight: 400;
+}
+.ws-table thead th:first-child {
+  left: 0;
+  z-index: 7;
+  text-align: left;
+}
+.ws-table .ws-product {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: var(--pr-edit, #fff2cc);
+  padding: 7px 8px;
+  text-align: left;
+  font-weight: 400;
+}
+.ws-entry {
+  background: var(--pr-edit, #fff2cc);
+  padding: 9px 5px;
+}
+.ws-table input {
+  background: transparent;
+  color: var(--pr-text, #172b43);
+  border: 1px solid transparent;
+  border-radius: 3px;
+  min-height: 32px;
+  width: 100%;
+  min-width: 0;
+  padding: 5px;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.35;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.ws-table input:hover {
+  border-color: var(--pr-field-border, #b7a772);
+}
+.ws-table input:focus {
+  background: var(--pr-edit-focus, #fffdf5);
+  border-color: var(--pr-header, #17365d);
+  outline: 2px solid var(--pr-focus, #17365d);
+  outline-offset: -1px;
+}
+.ws-table [aria-invalid="true"] {
+  border-color: var(--pr-error, #a72c2c);
+  background: var(--pr-loss, #fff4ef);
+}
+.ws-table [data-ws-field="name"] {
+  text-align: left;
+  font-weight: 600;
+  font-size: 13px;
+}
+.ws-product-input {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.ws-table input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  min-height: 18px;
+  flex: 0 0 18px;
+  padding: 0;
+  margin: 0 4px 0 0;
+  accent-color: var(--pr-focus, #17365d);
+  cursor: pointer;
+}
+.ws-select-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ws-selection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 18px;
+  background: var(--pr-hover, #eaf1f8);
+  border: 1px solid var(--pr-line, #b7c8da);
+  color: var(--pr-accent, #17365d);
+  font-size: 13px;
+}
+.ws-selection[hidden] {
+  display: none;
+}
+.ws-selection-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.ws-selection .botao.secundario {
+  color: var(--pr-accent, #17365d);
+  background: var(--pr-surface, #fff);
+  border-color: var(--pr-field-border, #8798aa);
+}
+.ws-selection .ws-delete {
+  color: var(--pr-error, #8f2525);
+  background: var(--pr-surface, #fff);
+  border-color: var(--pr-error, #b75959);
+}
+.ws-selection .ws-delete:hover {
+  color: var(--pr-error, #7b1f1f);
+  background: var(--pr-loss, #fff1f1);
+}
+.ws-selection .botao-texto {
+  color: var(--pr-accent, #17365d);
+}
+.ws-selection .botao-texto:hover,
+.ws-selection .botao.secundario:hover {
+  color: var(--pr-accent, #17365d);
+  background: var(--pr-hover, #f5f8fc);
+}
+.ws-selected .ws-product {
+  background: var(--pr-edit-selected, #f9e7aa);
+}
+.ws-index {
+  flex: 0 0 20px;
+  color: var(--pr-edit-text, #74612c);
+  font-size: 12px;
+}
+.ws-row-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 0 20px;
+}
+/* O aviso de taxa diferente do padrão divide a linha com pares, Comparar e Desfazer quando cabe. */
+.ws-row-tools .ws-own-badge {
+  margin-top: 0;
+}
+.ws-row-tools {
+  gap: 4px 8px;
+}
+.ws-row-tools select {
+  font: inherit;
+  color: var(--pr-muted, #40546a);
+  background: var(--pr-edit, #fffaf0);
+  padding: 3px 5px;
+  min-height: 28px;
+  border: 1px solid var(--pr-field-border, #c7b983);
+  border-radius: 3px;
+  font-size: 12px;
+}
+.ws-row-tools button {
+  color: var(--pr-accent, #17365d);
+  background: transparent;
+  border: 0;
+  padding: 3px;
+  min-height: 28px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.ws-calculated {
+  background: var(--pr-calc, #eaf1f8);
+  text-align: right;
+  padding: 17px 8px;
+}
+.ws-table .ws-profit,
+.ws-table .ws-margin {
+  position: sticky;
+  background: var(--pr-profit, #e8f3e9);
+  color: var(--pr-positive, #1c5831);
+  padding: 17px 8px;
+  text-align: right;
+  font-weight: 700;
+  z-index: 3;
+}
+.ws-table .ws-profit,
+.ws-table thead th.ws-th-profit {
+  right: 127px;
+}
+.ws-table .ws-margin,
+.ws-table thead th.ws-th-margin {
+  right: 0;
+}
+.ws-table thead th.ws-th-profit,
+.ws-table thead th.ws-th-margin {
+  z-index: 6;
+  background: var(--pr-profit, #244f3d);
+}
+.ws-table .ws-negative {
+  color: var(--pr-error, #9b2626);
+  background: var(--pr-loss, #fdeeee);
+}
+.ws-table small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 400;
+  margin-top: 4px;
+}
+.ws-error {
+  color: var(--pr-error, #9b2626);
+}
+.ws-error:empty,
+.ws-coupon-note:empty,
+.ws-hint:empty {
+  display: none;
+}
+.ws-hint {
+  color: var(--pr-warn, #785013);
+}
+.ws-table .ws-blank {
+  border-color: var(--pr-warn, #8a6414);
+}
+.ws-coupon-note {
+  color: var(--pr-muted, #40546a);
+}
+.ws-edited .ws-index {
+  font-weight: 700;
+  color: var(--pr-accent, #17365d);
+}
+.ws-options td {
+  background: var(--pr-raised, #f7f9fc);
+  padding: 12px 18px;
+}
+.ws-options-fields {
+  display: flex;
+  gap: 16px;
+  align-items: end;
+  flex-wrap: wrap;
+  max-width: min(1050px, calc(var(--ws-width, 100vw) - 36px));
+}
+.ws-options-fields label {
+  font-size: 12px;
+  display: grid;
+  gap: 6px;
+  width: 170px;
+}
+.ws-options-fields select,
+.ws-options-fields input {
+  border: 1px solid var(--pr-field-border, #8798aa);
+  color: var(--pr-text, #172b43);
+  background: var(--pr-field, #fff);
+  font: inherit;
+  min-height: 34px;
+  padding: 5px 8px;
+  border-radius: 3px;
+}
+.ws-options-fields p {
+  max-width: 350px;
+  color: var(--pr-muted, #40546a);
+  font-size: 12px;
+  margin: 0;
+}
+.ws-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: var(--pr-surface, #fff);
+  border: 1px solid var(--pr-line, #ccd6e0);
+  border-top: 0;
+  padding: 12px 18px;
+  border-radius: 0 0 7px 7px;
+}
+/* Margem mínima, linhas não salvas por aba e barra de salvar sempre à vista. */
+.ws-controls #ws-target {
+  width: 72px;
+  min-height: 34px;
+  border: 1px solid var(--pr-field-border, #8798aa);
+  background: var(--pr-surface, #fff);
+  color: var(--pr-text, #172b43);
+  border-radius: 4px;
+  padding: 6px 8px;
+  font: inherit;
+  text-align: right;
+}
+.ws-controls #ws-target[aria-invalid="true"] {
+  border-color: var(--pr-error, #9b2626);
+}
+.ws-table .ws-below .ws-margin {
+  color: var(--pr-warn, #7a3d08);
+  background: var(--pr-warn-bg, #fff0dc);
+}
+.ws-table .ws-below .ws-margin.ws-negative {
+  color: var(--pr-error, #9b2626);
+  background: var(--pr-loss, #fdeeee);
+}
+.ws-table .ws-margin small {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.ws-tab-pending {
+  margin-inline-start: 4px;
+  font-weight: 400;
+}
+.ws-tab-pending:empty {
+  display: none;
+}
+.ws-bottom-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.ws-bottom .botao,
+.ws-pending .botao {
+  font-size: 13px;
+  min-height: 36px;
+}
+.ws-pending .botao.primario {
+  background: var(--pr-action, #116049);
+  color: #fff;
+  border-color: var(--pr-action, #116049);
+}
+.ws-pending .botao.primario:hover:not(:disabled) {
+  background: var(--pr-action-hover, #104b3b);
+}
+:is(.ws-bottom, .ws-pending) .botao.secundario {
+  background: var(--pr-surface, #fff);
+  color: var(--pr-accent, #17365d);
+  border-color: var(--pr-field-border, #8798aa);
+}
+.ws-status {
+  color: var(--pr-muted, #40546a);
+  font-size: 12px;
+  margin: 0;
+}
+.ws-status.ws-warning {
+  color: var(--pr-warn, #785013);
+}
+.ws-footnote {
+  margin: 10px 2px;
+  color: var(--pr-muted, #526174);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.ws-footnote summary {
+  width: fit-content;
+  padding: 4px 0;
+  cursor: pointer;
+}
+.ws-footnote summary:hover {
+  color: var(--pr-accent, #17365d);
+}
+.ws-footnote p {
+  max-width: 78ch;
+  margin: 6px 0;
+}
+.ws-empty {
+  background: var(--pr-surface, #fff);
+  padding: 24px;
+  color: var(--pr-muted, #40546a);
+  text-align: center;
+  margin: 0;
+}
+#area-excel button:focus-visible,
+#area-excel select:focus-visible,
+#area-excel input:focus-visible,
+#area-excel summary:focus-visible {
+  outline: 3px solid var(--pr-focus, #315e91);
+  outline-offset: 2px;
+}
+.ws-titlebar button:focus-visible,
+#area-excel .ws-titlebar button:focus-visible,
+#area-excel .ws-table thead input:focus-visible {
+  outline-color: #fff;
+}
+.ws-report-dialog {
+  color-scheme: light;
+  background: #fff !important;
+  color: #172b43 !important;
+  width: min(98vw, 1800px);
+}
+.ws-pdf {
+  color: #172b43;
+  background: #fff;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 12px;
+}
+.ws-pdf h1 {
+  font-size: 22px;
+  color: #17365d;
+  margin: 0 0 6px;
+}
+.ws-pdf-context,
+.ws-pdf-notes {
+  color: #40546a;
+  line-height: 1.6;
+}
+.ws-pdf-draft {
+  color: #785013;
+  font-weight: 600;
+}
+.ws-pdf table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.ws-pdf th,
+.ws-pdf td {
+  border: 1px solid #ccd6e0;
+  padding: 7px;
+  text-align: right;
+}
+/* Valor em dinheiro ou percentual nunca quebra no meio; os algarismos alinham na coluna. */
+.ws-pdf td {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.ws-pdf tbody th {
+  overflow-wrap: anywhere;
+}
+.ws-pdf thead th {
+  background: #17365d;
+  color: #fff;
+  font-size: 11px;
+}
+.ws-pdf th:first-child {
+  width: 160px;
+  min-width: 130px;
+  text-align: left;
+}
+.ws-pdf tbody th {
+  text-align: left;
+  font-weight: 600;
+}
+.ws-pdf small {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  font-weight: 400;
+}
+.ws-pdf td:nth-last-child(-n + 2) {
+  background: #e8f3e9;
+  font-weight: 600;
+}
+.ws-affiliate-pdf th:first-child {
+  width: 24%;
+}
+.ws-affiliate-pdf td:nth-child(2) {
+  text-align: center;
+}
+@media (max-width: 1000px) {
+  .ws-titlebar {
+    align-items: start;
+    flex-wrap: wrap;
+  }
+  .ws-controls {
+    align-items: start;
+  }
+  .ws-table col:first-child {
+    width: 220px;
+  }
+  .ws-table {
+    min-width: 2125px;
+  }
+  .ws-scroll {
+    max-height: 60vh;
+    scroll-padding-inline-start: 228px;
+    --ws-fit-product: 220px;
+  }
+}
+@media (max-width: 600px) {
+  .ws-titlebar {
+    padding: 14px;
+  }
+  .ws-titlebar h1 {
+    font-size: 19px;
+  }
+  .ws-table .ws-profit,
+  .ws-table .ws-margin,
+  .ws-table .ws-product {
+    position: static;
+  }
+  .ws-table thead th:first-child {
+    left: auto;
+  }
+  .ws-table thead th.ws-th-profit,
+  .ws-table thead th.ws-th-margin {
+    right: auto;
+  }
+  .ws-tabs button {
+    padding: 9px 11px;
+  }
+  .ws-scroll {
+    scroll-padding-inline: 8px;
+    --ws-fit-product: 0px;
+  }
+}
+@media print {
+  @page worksheet {
+    size: A3 landscape;
+    margin: 12mm;
+  }
+  html:has(#report-dialog.ws-report-dialog[open]),
+  body:has(#report-dialog.ws-report-dialog[open]) {
+    page: worksheet;
+    color-scheme: light !important;
+    background: #fff !important;
+    color: #172b43 !important;
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+  }
+  #report-dialog.ws-report-dialog {
+    page: worksheet;
+  }
+  #report-dialog.ws-report-dialog[open] {
+    --texto: #172b43;
+    width: 100%;
+    background: #fff !important;
+    box-shadow: none !important;
+    border: 0 !important;
+  }
+  #report-dialog .ws-pdf {
+    font-size: 9pt;
+  }
+  #report-dialog .ws-pdf th,
+  #report-dialog .ws-pdf td {
+    font-size: 8pt;
+    padding: 5px;
+  }
+  #report-dialog .ws-pdf th:first-child {
+    width: 145px;
+  }
+  #report-dialog .ws-pdf thead th {
+    background: #17365d !important;
+    color: #fff !important;
+  }
+  #report-dialog .ws-pdf tbody small {
+    font-size: 7pt;
+  }
+  #report-dialog .ws-pdf thead {
+    display: table-header-group;
+  }
+  #report-dialog .ws-pdf tr {
+    break-inside: avoid;
+  }
+  @page affiliate {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+  html:has(#report-dialog.ws-affiliate-report[open]),
+  body:has(#report-dialog.ws-affiliate-report[open]),
+  #report-dialog.ws-affiliate-report {
+    page: affiliate;
+  }
+  #report-dialog .ws-affiliate-pdf th,
+  #report-dialog .ws-affiliate-pdf td {
+    font-size: 10pt;
+    padding: 7px;
+  }
+  #report-dialog .ws-affiliate-pdf th:first-child {
+    width: 24%;
+  }
+}
+
+.ws-table thead .ws-reference-note {
+  color: var(--pr-hover, #dce8f5);
+  margin: 2px 0 0;
+}
+
+.ws-table[data-mode="live"] :is(.ws-col-shipping, .ws-shipping-note) {
+  display: none;
+}
+.ws-table .ws-na {
+  text-align: center;
+  color: var(--pr-muted, #5b6b7d);
+  background: var(--pr-hover, #eef1f4);
+}
+.ws-channel-tabs {
+  margin-top: 0;
+}
+.ws-defaults,
+.ws-unplaced {
+  margin: 10px 0;
+  padding: 10px 14px;
+  border: 1px solid var(--pr-line, #c9d3de);
+  border-radius: 6px;
+  background: var(--pr-raised, #f7f9fb);
+}
+.ws-defaults-head {
+  cursor: pointer;
+  font-size: 13px;
+}
+.ws-defaults-head > * {
+  display: inline;
+  margin-right: 8px;
+}
+.ws-defaults-head h2 {
+  font-size: 15px;
+}
+.ws-defaults-head small {
+  color: var(--pr-muted, #475569);
+}
+.ws-defaults-fields {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: end;
+  margin-top: 10px;
+}
+.ws-defaults-fields label {
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--pr-text, #172b43);
+}
+.ws-defaults-fields input {
+  min-height: 36px;
+  width: 130px;
+  padding: 5px 8px;
+  border: 1px solid var(--pr-field-border, #8a9bb0);
+  border-radius: 4px;
+  background: var(--pr-edit, #fff7cc);
+  font: inherit;
+  text-align: right;
+}
+.ws-defaults-fields input[aria-invalid="true"] {
+  border-color: var(--pr-error, #b42318);
+  background: var(--pr-loss, #fde8e6);
+}
+.ws-defaults-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.ws-defaults-help {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: var(--pr-muted, #475569);
+}
+.ws-defaults-status {
+  margin: 4px 0 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--pr-positive, #1a5a3a);
+  min-height: 1em;
+}
+.ws-unplaced {
+  border-color: var(--pr-warn, #cfad5b);
+  background: var(--pr-warn-bg, #fff4d7);
+  color: var(--pr-warn, #654611);
+}
+.ws-unplaced summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+#ws-unplaced-list {
+  display: grid;
+  gap: 8px;
+  max-width: 620px;
+  margin: 12px 0;
+}
+#ws-unplaced-list label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+}
+#ws-unplaced-list select {
+  flex: 0 0 190px;
+}
+
+/* Resumo: produto, custo, preço, para onde vai o preço, lucro e margem, sem arrastar para o lado. */
+.ws-instructions-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.ws-columns {
+  display: inline-flex;
+  border: 1px solid var(--pr-line, #b7c8da);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.ws-instructions .ws-columns button {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  min-height: 32px;
+  padding: 5px 12px;
+}
+.ws-instructions .ws-columns button + button {
+  border-left: 1px solid var(--pr-line, #b7c8da);
+}
+.ws-instructions .ws-columns button[aria-pressed="true"] {
+  background: var(--pr-header, #17365d);
+  color: #fff;
+}
+.ws-table:not(.ws-resumo) .ws-col-split {
+  display: none;
+}
+.ws-table.ws-resumo {
+  min-width: 0;
+}
+.ws-table.ws-resumo col:first-child {
+  width: 236px;
+}
+.ws-table.ws-resumo col:not(.ws-keep):not(:first-child):not(:nth-last-child(-n + 2)) {
+  display: none;
+}
+.ws-table.ws-resumo col.ws-col-split {
+  width: 230px;
+}
+.ws-table.ws-resumo col.ws-keep:not(.ws-col-split) {
+  width: 104px;
+}
+.ws-resumo :is(thead th, tbody tr[data-ws-row] > *):not(.ws-keep, .ws-product, .ws-profit, .ws-margin) {
+  display: none;
+}
+.ws-table .ws-th-split {
+  text-align: left;
+}
+.ws-legend {
+  display: flex !important;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  font-weight: 400;
+  color: #dbe6f2;
+  margin-top: 6px !important;
+}
+.ws-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 4px;
+  vertical-align: -1px;
+}
+.ws-split {
+  background: var(--pr-raised, #f7f9fc);
+  padding: 9px 10px;
+}
+.ws-split button {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+  min-height: 44px;
+  padding: 6px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  color: var(--pr-muted, #40546a);
+}
+.ws-split button:hover {
+  border-color: var(--pr-line, #b7c8da);
+  background: var(--pr-surface, #fff);
+}
+.ws-split button:focus-visible {
+  outline: 2px solid var(--pr-focus, #17365d);
+  outline-offset: 1px;
+}
+.ws-split button[aria-expanded="true"] {
+  border-color: var(--pr-header, #17365d);
+  background: var(--pr-surface, #fff);
+}
+.ws-bar {
+  display: flex;
+  gap: 2px;
+  height: 16px;
+  border-radius: 3px;
+  overflow: hidden;
+  background: var(--pr-line, #e3e9ef);
+}
+.ws-bar span {
+  min-width: 2px;
+}
+.ws-split-text {
+  font-size: 12px;
+}
+.ws-loss .ws-split-text {
+  color: var(--pr-error, #9b2626);
+  font-weight: 600;
+}
+.ws-loss .ws-bar {
+  box-shadow: inset 0 0 0 2px var(--pr-error, #9b2626);
+}
+.ws-c-cost {
+  background: #7d8a99;
+}
+.ws-c-platform {
+  background: #d0703c;
+}
+.ws-c-tax {
+  background: #b8860b;
+}
+.ws-c-affiliate {
+  background: #7b6fd0;
+}
+.ws-c-ads,
+.ws-c-shipping {
+  background: #3f82b8;
+}
+.ws-c-coupon {
+  background: #c05a8c;
+}
+.ws-c-profit {
+  background: #2e8b57;
+}
+/* Raio-X: a linha da tabela só segura o painel, que fica preso à direita da tela, por cima da planilha. */
+.ws-table .ws-split-row > td {
+  height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.ws-split-row > td::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(10, 18, 32, 0.42);
+}
+.ws-split-detail {
+  min-width: 0;
+}
+.ws-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ws-drawer-head strong {
+  font-size: 15px;
+  color: var(--pr-text, #172b43);
+}
+.ws-stack-block {
+  margin: 4px 0 12px;
+}
+.ws-stack {
+  display: flex;
+  gap: 2px;
+  height: 28px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--pr-line, #e3e9ef);
+}
+.ws-stack span {
+  min-width: 3px;
+  transition: filter 0.12s;
+}
+.ws-stack span:hover {
+  filter: brightness(1.18);
+}
+.ws-stack-loss {
+  height: 8px;
+  margin-top: 3px;
+  border-radius: 2px;
+  background: var(--pr-error, #9b2626);
+  position: relative;
+}
+.ws-stack-loss span {
+  position: absolute;
+  right: 0;
+  top: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--pr-error, #9b2626);
+  white-space: nowrap;
+}
+.ws-stack-over + .ws-stack-loss + .ws-stack-legend {
+  margin-top: 26px;
+}
+.ws-stack-legend {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 16px;
+  margin: 10px 0 0;
+  padding: 0;
+}
+.ws-split-detail .ws-stack-legend li {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4px;
+  padding: 0;
+  border: 0;
+  font-size: 12px;
+  color: var(--pr-muted, #40546a);
+}
+.ws-stack-legend li span {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ws-stack-legend li b {
+  color: var(--pr-text, #172b43);
+  font-variant-numeric: tabular-nums;
+}
+.ws-split-detail .ws-stack-legend .ws-stack-legend-loss,
+.ws-stack-legend-loss b {
+  color: var(--pr-error, #9b2626);
+}
+.ws-c-delivery {
+  background: #7b6fd0;
+}
+.ws-c-loss {
+  background: var(--pr-error, #9b2626);
+}
+@keyframes ws-drawer-in {
+  from {
+    transform: translateX(28px);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ws-split-wrap {
+    animation: none !important;
+  }
+  .ws-stack span {
+    transition: none;
+  }
+}
+.ws-split-title {
+  margin: 0 0 6px;
+  font-weight: 700;
+  color: var(--pr-accent, #17365d);
+}
+.ws-split-detail ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ws-split-detail li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 5px 0;
+  font-size: 13px;
+  border-bottom: 1px solid var(--pr-line, #e3e9ef);
+}
+.ws-split-detail li small {
+  display: inline !important;
+  color: var(--pr-muted, #5a6b7e);
+  margin: 0 0 0 4px !important;
+}
+.ws-split-head {
+  font-weight: 700;
+}
+.ws-split-total {
+  font-weight: 700;
+  color: var(--pr-positive, #1c5831);
+  border-bottom: 0 !important;
+  border-top: 2px solid var(--pr-line, #b7c8da);
+  padding-top: 8px !important;
+}
+.ws-split-loss {
+  color: var(--pr-error, #9b2626);
+}
+.ws-split-note {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: var(--pr-muted, #40546a);
+}
+.ws-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--pr-accent, #17365d);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Lucro e margem clicáveis: escolher o lucro e ver o preço. */
+.ws-goal-cell {
+  cursor: pointer;
+}
+.ws-goal-cell:hover {
+  box-shadow: inset 0 0 0 2px var(--pr-positive, #2e8b57);
+}
+.ws-goal-cell:focus-visible {
+  outline: 3px solid var(--pr-focus, #17365d);
+  outline-offset: -3px;
+}
+.ws-goal-row td {
+  background: var(--pr-profit, #f1f8f3);
+  padding: 12px 18px 14px;
+  border-top: 2px solid var(--pr-positive, #2e8b57);
+}
+.ws-goal {
+  position: sticky;
+  left: 18px;
+  max-width: min(760px, calc(var(--ws-width, 100vw) - 36px));
+  display: grid;
+  gap: 8px;
+}
+.ws-goal-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: end;
+}
+.ws-goal-fields label {
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--pr-positive, #1c5831);
+}
+.ws-goal-fields select,
+.ws-goal-fields input {
+  min-height: 36px;
+  border: 1px solid #9cc5a8;
+  border-radius: 3px;
+  padding: 4px 8px;
+  font: inherit;
+  font-size: 14px;
+  background: var(--pr-field, #fff);
+}
+.ws-goal-fields input {
+  width: 120px;
+  text-align: right;
+}
+.ws-goal-result {
+  margin: 0;
+  font-size: 14px;
+  color: var(--pr-text, #22313f);
+}
+.ws-goal-result strong {
+  color: var(--pr-positive, #1c5831);
+  font-size: 16px;
+}
+.ws-goal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.ws-table .ws-goal-actions button:not(.ws-link) {
+  min-height: 34px;
+  padding: 5px 12px;
+  border: 1px solid var(--pr-line, #b7c8da);
+  border-radius: 3px;
+  background: var(--pr-surface, #fff);
+  color: var(--pr-accent, #17365d);
+  font: inherit;
+  cursor: pointer;
+}
+.ws-table .ws-goal-actions button.ws-goal-primary {
+  background: var(--pr-action, #1c5831);
+  border-color: var(--pr-positive, #1c5831);
+  color: #fff;
+}
+.ws-table .ws-goal-actions button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Taxas de cada modelo direto no extrato. */
+.ws-split-wrap {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 41;
+  box-sizing: border-box;
+  width: min(440px, 94vw);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 18px 22px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--pr-surface, #fff);
+  border-left: 1px solid var(--pr-line, #b7c8da);
+  box-shadow: -14px 0 36px rgba(0, 0, 0, 0.28);
+  text-align: left;
+  white-space: normal;
+  animation: ws-drawer-in 0.16s ease-out;
+}
+.ws-split-wrap .ws-split-detail {
+  position: static;
+  flex: 0 0 auto;
+}
+.ws-split-wrap .ws-rates {
+  flex: 0 0 auto;
+  max-width: none;
+}
+.ws-rates {
+  flex: 1 1 300px;
+  max-width: 420px;
+  margin: 0;
+  padding: 10px 14px 12px;
+  border: 1px solid var(--pr-line, #b7c8da);
+  border-radius: 4px;
+  background: var(--pr-surface, #fff);
+}
+.ws-rates legend {
+  padding: 0 6px;
+  font-weight: 700;
+  color: var(--pr-accent, #17365d);
+}
+.ws-rates-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 8px 12px;
+}
+.ws-rates-fields label {
+  display: grid;
+  gap: 3px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--pr-muted, #40546a);
+}
+.ws-rates-fields input {
+  min-height: 34px;
+  border: 1px solid var(--pr-field-border, #c9b16a);
+  border-radius: 3px;
+  padding: 4px 8px;
+  background: var(--pr-edit, #fff2cc);
+  font: inherit;
+  font-size: 14px;
+  text-align: right;
+  width: 100%;
+  box-sizing: border-box;
+}
+.ws-rates-fields input[aria-invalid="true"] {
+  border-color: var(--pr-error, #9b2626);
+  box-shadow: inset 0 0 0 1px var(--pr-error, #9b2626);
+}
+.ws-rates-note {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: var(--pr-muted, #40546a);
+}
+.ws-own-badge {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: var(--pr-warn-bg, #fde7d6);
+  color: var(--pr-warn, #8a3b12);
+  font-size: 11px;
+  font-weight: 700;
+}
+.ws-back-summary {
+  margin-left: auto;
+}
+/* Ads nos Padrões: valor + forma (reais por venda ou porcentagem do preço). */
+.ws-def-ads {
+  display: grid;
+  gap: 4px;
+}
+.ws-def-ads > label {
+  font-weight: 600;
+  color: var(--pr-text, rgb(23, 43, 67));
+}
+.ws-def-ads-pair {
+  display: flex;
+  gap: 6px;
+}
+.ws-def-ads-pair input {
+  width: 90px;
+}
+.ws-def-ads-pair select {
+  width: auto;
+  min-height: 40px;
+  border: 1px solid var(--pr-line, #b7c8da);
+  border-radius: 3px;
+  background: var(--pr-field, #fff);
+  font: inherit;
+  padding: 0 6px;
+}
+/* Botão para fechar o extrato e voltar à linha. */
+.ws-table .ws-split-close {
+  flex: 0 0 auto;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--pr-header, #17304f);
+  border-radius: 4px;
+  background: var(--pr-header, #17304f);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ws-table .ws-split-close:hover {
+  background: #24497a;
+}
+.ws-table .ws-split-close:focus-visible {
+  outline: 3px solid #f0b429;
+  outline-offset: 2px;
+}
+
+.ws-product .ws-own-badge {
+  max-width: 100%;
+  box-sizing: border-box;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+.ws-own-badge summary {
+  cursor: pointer;
+}
+.ws-own-badge div {
+  white-space: pre-line;
+  font-weight: 500;
+  margin-top: 3px;
+}
+.ws-own-badge summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.ws-bottom-actions {
+  min-width: 0;
+  max-width: 100%;
+}
+
+@media (min-width: 780px) and (max-width: 1150px) {
+  .ws-table.ws-resumo col:first-child {
+    width: 200px;
+  }
+  .ws-table.ws-resumo col.ws-col-split {
+    width: 175px;
+  }
+  .ws-table.ws-resumo col.ws-keep:not(.ws-col-split) {
+    width: 83px;
+  }
+  .ws-table.ws-resumo col:nth-last-child(-n + 2) {
+    width: 96px;
+  }
+  .ws-table.ws-resumo :is(.ws-profit, thead th.ws-th-profit) {
+    right: 96px;
+  }
+  .ws-table.ws-resumo .ws-legend {
+    gap: 2px 6px;
+  }
+}
+
+#ws-copy-dialog .campo select {
+  width: 100%;
+}
+#ws-copy-preview {
+  padding-inline-start: 24px;
+  max-height: 24vh;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+}
+#ws-copy-preview li + li {
+  margin-top: 6px;
+}
+
+.ws-table-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 8px 12px;
+  background: var(--pr-raised, #f1f4f7);
+}
+.ws-table-tools label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.ws-table-tools input[type="checkbox"] {
+  min-height: auto;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--pr-accent, #17365d);
+}
+#ws-compare-dialog {
+  width: min(92vw, 790px);
+}
+.ws-compare-scroll {
+  overflow-x: auto;
+}
+#ws-compare-table {
+  width: 100%;
+  border-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+#ws-compare-table :is(th, td) {
+  padding: 8px;
+  border-bottom: 1px solid var(--linha);
+  text-align: right;
+}
+#ws-compare-table th:first-child {
+  text-align: left;
+}
+#ws-compare-table td {
+  white-space: nowrap;
+}
+/* O melhor valor de cada linha ganha fundo e rótulo; o tom segue o sinal: lucro, equilíbrio ou prejuízo. */
+#ws-compare-table .ws-compare-gain {
+  color: var(--pr-positive, #1c5831);
+  background: var(--pr-profit, #e8f3e9);
+}
+#ws-compare-table .ws-compare-even {
+  background: var(--pr-calc, #eaf1f8);
+}
+#ws-compare-table :is(.ws-compare-loss, .ws-compare-negative) {
+  color: var(--pr-error, #9b2626);
+}
+#ws-compare-table .ws-compare-loss {
+  background: var(--pr-loss, #fdeeee);
+}
+#ws-compare-table small {
+  display: block;
+}
+#ws-compare-link {
+  margin-top: 12px;
+}
+#ws-compare-link summary {
+  cursor: pointer;
+}
+
+/* Na visão larga, o produto continua acompanhando a rolagem mesmo em uma janela estreita. */
+@media (max-width: 600px) {
+  .ws-table:not(.ws-resumo) col:first-child {
+    width: 166px;
+  }
+  .ws-table:not(.ws-resumo) :is(.ws-product, thead th:first-child) {
+    position: sticky;
+    left: 0;
+  }
+}
+
+/* Encaixe das colunas (worksheet.js, fitColumns). Entre Produto e Lucro ficam só colunas inteiras, e a
+   rolagem lateral para sempre no começo de uma coluna. Antes, a coluna da borda parecia inteira pelo
+   título centralizado, com os últimos dígitos debaixo do Lucro fixo. */
+.ws-fit .ws-table {
+  min-width: 0;
+}
+.ws-fit .ws-table col:first-child {
+  width: var(--ws-product);
+}
+.ws-fit .ws-table col {
+  width: var(--ws-column);
+}
+.ws-fit .ws-table col:nth-last-child(-n + 2) {
+  width: 127px;
+}
+.ws-scroll.ws-fit {
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--ws-product) 254px;
+}
+.ws-fit .ws-table tbody tr[data-ws-row] > td:not(.ws-product, .ws-profit, .ws-margin) {
+  scroll-snap-align: start;
+}
+/* Sem lugar para uma coluna inteira entre as fixas, Lucro e Margem rolam com a tabela, como nas telas estreitas. */
+.ws-loose .ws-table :is(.ws-profit, .ws-margin) {
+  position: static;
+}
+.ws-loose .ws-table thead :is(th.ws-th-profit, th.ws-th-margin) {
+  right: auto;
+}
+.ws-scroll.ws-loose {
+  scroll-padding-inline-end: 8px;
+}
+/* Sombra na borda das colunas fixas enquanto há colunas escondidas daquele lado. */
+.ws-more-right .ws-table :is(.ws-profit, thead th.ws-th-profit)::before,
+.ws-more-left .ws-table :is(.ws-product, thead th:first-child)::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: -1px;
+  width: 10px;
+  pointer-events: none;
+}
+.ws-more-right .ws-table :is(.ws-profit, thead th.ws-th-profit)::before {
+  right: 100%;
+  background: linear-gradient(to left, var(--pr-shade, rgb(23 54 93 / 0.22)), transparent);
+}
+.ws-more-left .ws-table :is(.ws-product, thead th:first-child)::after {
+  left: 100%;
+  background: linear-gradient(to right, var(--pr-shade, rgb(23 54 93 / 0.22)), transparent);
+}
+
+/* Raio-X: quanto de Ads a venda aguenta. */
+.ws-room {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--pr-line, #b7c8da);
+  border-left-width: 4px;
+  border-radius: 4px;
+  background: var(--pr-raised, #f7f9fc);
+}
+.ws-room-within {
+  border-left-color: var(--pr-positive, #1c5831);
+}
+.ws-room-aboveMax {
+  border-left-color: #b8860b;
+}
+.ws-room-loss {
+  border-left-color: var(--pr-error, #9b2626);
+}
+.ws-room-title {
+  margin: 0 0 4px;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--pr-text, #172b43);
+}
+.ws-split-detail .ws-room li {
+  display: block;
+  padding: 5px 0;
+}
+.ws-room li span {
+  display: block;
+  font-size: 12px;
+  color: var(--pr-muted, #40546a);
+}
+.ws-room li b {
+  font-size: 13px;
+  color: var(--pr-text, #172b43);
+  font-variant-numeric: tabular-nums;
+}
+.ws-room li b.ws-room-bad {
+  color: var(--pr-error, #9b2626);
+}
+.ws-room li b.ws-room-muted {
+  font-weight: 400;
+  color: var(--pr-muted, #40546a);
+}
+.ws-room-now {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: var(--pr-muted, #40546a);
+}
+.ws-room-loss .ws-room-now {
+  color: var(--pr-error, #9b2626);
+  font-weight: 600;
+}
+.ws-table .ws-ads-note:empty {
+  display: none;
+}
+.ws-table .ws-ads-note {
+  white-space: nowrap;
+}
+
+/* Alterações pendentes: barra curta na base da tela, só enquanto há o que salvar. */
+.ws-pending {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 6px 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  padding: 8px 10px 8px 16px;
+  border: 1px solid var(--pr-field-border, #8798aa);
+  border-radius: 10px;
+  background: var(--pr-raised, #fff);
+  color: var(--pr-text, #172b43);
+  box-shadow: 0 10px 28px -8px var(--pr-shade, rgb(15 23 42 / 0.35));
+  transform: translateX(-50%);
+  animation: ws-pending-in 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.ws-pending[hidden] {
+  display: none;
+}
+@keyframes ws-pending-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+}
+.ws-pending:has(#ws-review[hidden]) {
+  padding-left: 10px;
+}
+#ws-review {
+  position: relative;
+  font-size: 13px;
+}
+#ws-review summary {
+  padding: 6px 4px;
+  color: var(--pr-warn, #7a3d08);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+#ws-review-list {
+  position: absolute;
+  left: -10px;
+  bottom: calc(100% + 12px);
+  min-width: 220px;
+  max-width: min(420px, 80vw);
+  max-height: 180px;
+  overflow: auto;
+  padding: 10px 14px;
+  border: 1px solid var(--pr-line, #ccd6e0);
+  border-radius: 8px;
+  background: var(--pr-raised, #fff);
+  box-shadow: 0 10px 28px -8px var(--pr-shade, rgb(15 23 42 / 0.35));
+  line-height: 1.7;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.ws-pending .botao {
+  font-variant-numeric: tabular-nums;
+}
+.ws-pending .botao.ws-saved:disabled {
+  opacity: 1;
+}
+/* Espaço para a última linha não ficar atrás da barra, e avisos acima dela. */
+#area-excel:has(.ws-pending:not([hidden])) {
+  padding-bottom: 76px;
+}
+body:has(#area-excel:not([hidden]) .ws-pending:not([hidden])) .notifications {
+  bottom: 82px;
+}
+@media (max-width: 600px) {
+  .ws-pending {
+    width: calc(100vw - 24px);
+    max-width: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ws-pending {
+    animation: none;
+  }
+}
+@media print {
+  .ws-pending {
+    display: none;
+  }
+}

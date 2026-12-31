@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark" data-menu="recolhido">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Precificador Rápido</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317365d'/%3E%3Cpath d='M8 9h9l7 7-8 8-8-8z' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+  <script src="js/appearance.js"></script><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="shell.css"><link rel="stylesheet" href="worksheet.css">
+  <script src="js/domain.js" defer></script><script src="js/reverse.js" defer></script><script src="js/kit.js" defer></script><script src="js/storage.js" defer></script><script src="js/backup-import.js" defer></script><script src="js/worksheet-rules.js" defer></script><script src="js/worksheet.js" defer></script><script src="js/shell.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Ir para a planilha</a>
+  <div class="app-shell">
+    <aside class="topo" id="menu">
+      <a class="marca" href="#excel" aria-label="Precificador Rápido"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M8 9h9l7 7-8 8-8-8z" fill="none" stroke="white" stroke-width="1.5"/><circle cx="12" cy="13" r="1" fill="white"/></svg><span>Precificador<br> Rápido</span></a>
+      <button type="button" class="botao-texto" id="menu-toggle" aria-controls="menu" aria-expanded="false">Abrir menu</button>
+      <button type="button" class="botao-texto" id="theme-toggle" aria-pressed="true" aria-label="Tema escuro">Tema escuro</button>
+      <p class="local-label">Salvo neste computador</p>
+      <label class="sidebar-field" for="sidebar-client">Cliente ativo</label><select id="sidebar-client"></select>
+      <nav class="areas" aria-label="Áreas do aplicativo"><a href="#excel" data-area="excel">Planilha</a><a href="#clientes" data-area="clientes">Clientes</a><a href="#backup" data-area="backup">Backup</a></nav>
+      <p class="active-client">Cliente <strong id="active-name"></strong></p>
+      <div class="sidebar-bottom"><a href="#excel" id="pending-status">Tudo salvo</a><button class="botao secundario compacto" type="button" id="undo-last" hidden>Desfazer<span id="undo-detail"></span></button></div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div id="storage-warning" class="warning" role="alert" hidden></div>
+      <section id="empty-start" class="empty-start" aria-labelledby="empty-start-title" hidden>
+        <h1 id="empty-start-title">Não há preços salvos neste computador</h1>
+        <p id="empty-start-text" role="status"></p>
+        <div class="empty-start-actions">
+          <button type="button" class="botao primario" id="restore-latest" hidden>Restaurar este backup</button>
+          <button type="button" class="botao secundario" id="choose-backup">Escolher arquivo de backup</button>
+          <button type="button" class="botao secundario" id="start-empty">Começar vazio</button>
+        </div>
+      </section>
+      <section class="area" id="area-excel" aria-labelledby="titulo-excel" hidden>
+        <header class="ws-titlebar"><div><h1 id="titulo-excel" tabindex="-1">Precificação e margem</h1><p>Calcule preço, margem e lucro de cada produto, por canal.</p></div><div class="ws-title-actions"><button type="button" class="botao ws-copy" id="ws-copy-client">Copiar cliente</button><button type="button" class="botao ws-export" id="ws-pdf">Gerar PDF</button><button type="button" class="botao ws-export" id="ws-affiliate-pdf" title="Oferta e comissão do afiliado, para os produtos selecionados ou exibidos">Gerar PDF para afiliado</button></div></header>
+        <nav id="ws-client-tabs" class="ws-tabs" aria-label="Planilhas dos clientes"></nav>
+        <div class="channel-toolbar"><button type="button" class="botao secundario compacto" id="ws-manage-channels">Marketplaces</button><nav id="ws-channel-tabs" class="ws-tabs ws-channel-tabs" aria-label="Marketplace da planilha"></nav></div>
+        <details class="ws-defaults" id="ws-defaults">
+          <summary class="ws-defaults-head" id="ws-defaults-toggle">
+            <h2 id="ws-defaults-title">Padrões do marketplace</h2>
+            <span id="ws-defaults-summary"></span>
+            <small id="ws-defaults-note"></small>
+          </summary>
+          <div class="ws-defaults-fields">
+            <label>Alíquota da empresa (%)<input type="text" inputmode="decimal" id="ws-def-tax" maxlength="20" autocomplete="off"></label>
+            <label>Comissão do marketplace (%)<input type="text" inputmode="decimal" id="ws-def-commission" maxlength="20" autocomplete="off"></label>
+            <label>Taxa fixa (R$)<input type="text" inputmode="decimal" id="ws-def-fixed" maxlength="20" autocomplete="off"></label>
+            <label>Afiliado (%)<input type="text" inputmode="decimal" id="ws-def-affiliate" maxlength="20" autocomplete="off"></label>
+            <div class="ws-def-ads"><label for="ws-def-ads">Ads</label><span class="ws-def-ads-pair"><input type="text" inputmode="decimal" id="ws-def-ads" maxlength="20" autocomplete="off" placeholder="em branco" aria-describedby="ws-def-ads-unit"><select id="ws-def-ads-unit" aria-label="Forma do Ads"><option value="money">R$ por venda</option><option value="percent" id="ws-def-ads-percent">% do preço</option></select></span></div>
+            <div class="ws-defaults-actions">
+              <button type="button" class="botao secundario compacto" id="ws-defaults-save">Guardar como padrão</button>
+              <button type="button" class="botao secundario compacto" id="ws-defaults-apply">Aplicar às linhas exibidas</button>
+            </div>
+          </div>
+          <p class="ws-defaults-help">Linhas novas começam com estes valores. Para trocar as taxas de linhas que já existem, use Aplicar e depois Salvar alterações. Taxas editáveis, não oficiais: confira no seu contrato.</p>
+          <p class="ws-defaults-status" id="ws-defaults-status" role="status" aria-live="polite"></p>
+        </details>
+        <details class="ws-unplaced" id="ws-unplaced" hidden>
+          <summary id="ws-unplaced-title"></summary>
+          <div id="ws-unplaced-list"></div>
+          <button type="button" class="botao secundario compacto" id="ws-unplaced-save">Mover para as abas escolhidas</button>
+        </details>
+        <div class="ws-controls"><div><h2 id="ws-client-name">Cliente</h2> <small id="ws-row-count"></small></div><div class="ws-filter"><label>Margem mínima (%)<input type="text" inputmode="decimal" id="ws-target" maxlength="6" autocomplete="off" placeholder="Ex.: 10"></label><label><span class="sr">Buscar produto na planilha</span><input type="search" id="ws-search" placeholder="Buscar produto" aria-label="Buscar produto na planilha"></label></div></div>
+        <div class="ws-instructions"><p><span class="ws-key" aria-hidden="true"></span>Preencha<span class="ws-key ws-key-blue" aria-hidden="true"></span>Calculado</p><div class="ws-instructions-actions"><div class="ws-columns" id="ws-columns" role="group" aria-label="Colunas da planilha"><button type="button" data-ws-columns="resumo" aria-pressed="true">Resumo</button><button type="button" data-ws-columns="todas" aria-pressed="false">Todas as colunas</button></div><button type="button" id="ws-scroll-columns">Ver taxas e afiliado</button></div></div>
+        <div class="ws-table-tools">
+          <label>Ordenar por <select id="ws-sort">
+            <option value="original">Ordem original</option><option value="profit-desc">Maior lucro</option><option value="profit-asc">Menor lucro</option><option value="margin-desc">Maior margem</option><option value="margin-asc">Menor margem</option>
+          </select></label>
+          <label><input type="checkbox" id="ws-below-only" disabled> Mostrar só abaixo da margem mínima</label>
+        </div>
+        <div id="ws-selection" class="ws-selection" hidden><span id="ws-selection-count" role="status" aria-live="polite"></span><div class="ws-selection-actions"><button type="button" class="botao secundario compacto" id="ws-report-selected">PDF dos selecionados</button><button type="button" class="botao secundario" id="ws-copy-channel">Copiar para outro marketplace</button><button type="button" class="botao compacto ws-delete" id="ws-delete-selected">Excluir selecionados</button><button type="button" class="botao-texto" id="ws-clear-selection">Limpar seleção</button></div></div>
+        <div class="ws-scroll" role="region" aria-label="Planilha de precificação editável" tabindex="0"><table class="ws-table"><caption class="sr">Precificação de TikTok Shop Live. Células de entrada editáveis e resultados calculados por produto.</caption><colgroup><col><col class="ws-keep"><col class="ws-keep"><col class="ws-keep ws-col-split"><col><col><col><col><col><col><col><col><col><col class="ws-col-shipping"><col><col><col><col></colgroup><thead><tr><th scope="col" class="ws-keep"><div class="ws-select-heading"><input type="checkbox" id="ws-select-all" aria-label="Selecionar todas as linhas exibidas"><div><span class="ws-letter" aria-hidden="true">A</span>Produto</div></div></th><th scope="col" class="ws-keep"><span class="ws-letter" aria-hidden="true">B</span>Custo total da venda (R$)</th><th scope="col" class="ws-keep"><span class="ws-letter" aria-hidden="true">C</span>Preço de venda (R$)</th><th scope="col" class="ws-keep ws-col-split ws-th-split">Para onde vai o preço<small class="ws-legend"><i class="ws-swatch ws-c-cost"></i>Custo <i class="ws-swatch ws-c-platform"></i>Plataforma <i class="ws-swatch ws-c-tax"></i>Imposto <i class="ws-swatch ws-c-affiliate"></i>Afiliado <i class="ws-swatch ws-c-ads"></i>Ads/frete <i class="ws-swatch ws-c-profit"></i>Lucro</small></th><th scope="col" title="Referência opcional. Não entra no cálculo."><span class="ws-letter" aria-hidden="true">D</span>Preço original (R$)<small class="ws-reference-note">Referência</small></th><th scope="col"><span class="ws-letter" aria-hidden="true">E</span>Comissão da plataforma (%)</th><th scope="col"><span class="ws-letter" aria-hidden="true">F</span>Comissão da plataforma (R$)</th><th scope="col"><span class="ws-letter" aria-hidden="true">G</span>Custo fixo da plataforma (R$)</th><th scope="col"><span class="ws-letter" aria-hidden="true">H</span>Total descontado da plataforma (R$)</th><th scope="col"><span class="ws-letter" aria-hidden="true">I</span>Alíquota da empresa (%)</th><th scope="col"><span class="ws-letter" aria-hidden="true">J</span>Imposto (R$)</th><th scope="col"><span class="ws-letter" aria-hidden="true">K</span>Retorno antes do afiliado (R$)<small class="ws-reference-note ws-shipping-note">já sem o frete</small></th><th scope="col"><span class="ws-letter" aria-hidden="true">L</span>Custo de Ads por venda (R$)</th><th scope="col" class="ws-col-shipping"><span class="ws-letter" aria-hidden="true">L+</span>Frete do vendedor (R$)</th><th scope="col"><span class="ws-letter" aria-hidden="true">M</span>Comissão de afiliado (%)</th><th scope="col"><span class="ws-letter" aria-hidden="true">N</span>Valor do afiliado (R$)</th><th scope="col" class="ws-th-profit ws-keep"><span class="ws-letter" aria-hidden="true">O</span>Lucro final (R$)</th><th scope="col" class="ws-th-margin ws-keep"><span class="ws-letter" aria-hidden="true">P</span>Margem final (%)</th></tr></thead><tbody id="ws-body"></tbody></table><p class="ws-empty" id="ws-empty" hidden>Use Nova linha para incluir um produto ou ative Incluir outras precificações Live.</p></div>
+        <div class="ws-bottom"><div class="ws-bottom-actions"><button type="button" class="botao secundario" id="ws-new-row">+ Nova linha</button><button type="button" class="botao secundario ws-back-summary" id="ws-back-summary" hidden>← Voltar ao Resumo</button></div><p class="ws-status" id="ws-save-status" role="status" aria-live="polite" tabindex="-1"></p></div>
+        <details class="ws-footnote"><summary>Como a conta é feita, atalhos e colagem do Excel</summary><p>Custo e preço são os totais da venda. A quantidade de pares divide o lucro por par. Retorno = preço (menos o cupom pago pela loja) − plataforma − imposto − frete. Lucro = retorno − afiliado − custo − Ads.</p><p>Enter vai ao próximo campo, Ctrl+S salva a planilha e Esc fecha o raio-X. Linhas copiadas do Excel ou do Planilhas podem ser coladas a partir de qualquer célula amarela; a partir da coluna Produto, as que faltarem são criadas.</p></details>
+        <div class="ws-pending" id="ws-pending" role="group" aria-label="Alterações pendentes" hidden><details id="ws-review" hidden><summary id="ws-review-title">Alterações pendentes</summary><div id="ws-review-list"></div></details><button type="button" class="botao-texto" id="ws-discard-all" hidden>Desfazer alterações</button><button type="button" class="botao secundario" id="ws-save-all" hidden>Salvar tudo</button><button type="button" class="botao primario" id="ws-save" disabled>Salvar alterações</button></div>
+      </section>
+
+      <section class="area" id="area-clientes" aria-labelledby="titulo-clientes" hidden>
+        <header class="ws-titlebar"><div><h1 id="titulo-clientes" tabindex="-1">Clientes</h1><p>Cada cliente tem seus produtos, marketplaces e taxas.</p></div><button type="button" class="botao ws-export" id="new-client">+ Adicionar cliente</button></header>
+        <div class="section-body"><p class="section-note">Abra a planilha do cliente para editar preços ou escolher os marketplaces.</p><div class="client-scroll" role="region" aria-label="Clientes cadastrados" tabindex="0"><table class="client-table"><thead><tr><th>Cliente</th><th>Live</th><th>Marketplace</th><th>Ações</th></tr></thead><tbody id="clients-body"></tbody></table></div></div>
+      </section>
+      <section class="area" id="area-backup" aria-labelledby="titulo-backup" hidden>
+        <header class="ws-titlebar"><div><h1 id="titulo-backup" tabindex="-1">Backup e dados</h1><p>Guarde e recupere suas planilhas de precificação.</p></div></header>
+        <div class="section-body backup-body"><section><h2>Dados deste computador</h2><p id="data-summary"></p><p id="save-status"></p></section>
+          <section><h2>Guardar uma cópia</h2><p id="backup-status"></p><button type="button" class="botao primario" id="export-backup">Exportar backup</button><p class="section-note" id="backup-note">Baixa um arquivo com clientes, preços, marketplaces, taxas e rascunhos. Guarde uma cópia em local seguro.</p></section>
+          <section><h2>Restaurar um backup</h2><label class="campo" for="import-mode">Como importar<select id="import-mode"><option value="merge">Mesclar com os dados atuais</option><option value="replace">Substituir pelos dados do arquivo</option></select></label><p class="section-note" id="import-note">Antes de importar, será baixada uma cópia de segurança dos dados atuais.</p><button type="button" class="botao secundario" id="import-backup">Escolher arquivo de backup</button><input type="file" accept=".json,application/json" id="import-file" hidden></section>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div id="notifications" class="notifications" aria-label="Notificações"></div>
+  <dialog id="ws-compare-dialog" aria-labelledby="ws-compare-title">
+    <h2 id="ws-compare-title">Comparar canais</h2>
+    <p id="ws-compare-meta"></p>
+    <div class="ws-compare-scroll" role="region" aria-label="Valores por canal" tabindex="0"><table id="ws-compare-table"></table></div>
+    <details id="ws-compare-link" hidden>
+      <summary>Vincular uma linha existente de outro canal</summary>
+      <label class="campo">Linha do mesmo modelo e kit <select id="ws-compare-candidate"></select></label>
+      <button type="button" class="botao secundario" id="ws-compare-confirm">Vincular linha</button>
+    </details>
+    <p id="ws-compare-status" role="status" aria-live="polite"></p>
+    <div class="dialogo-acoes"><button class="botao secundario" type="button" id="ws-compare-close">Fechar</button></div>
+  </dialog>
+  <dialog id="ws-copy-dialog" aria-labelledby="ws-copy-title" aria-describedby="ws-copy-guide">
+    <form id="ws-copy-form">
+      <h2 id="ws-copy-title">Copiar para outro marketplace</h2>
+      <p id="ws-copy-guide">As cópias ficam como rascunhos no canal de destino. O nome, os pares e o custo são mantidos. O preço e as taxas podem ser revisados antes de salvar.</p>
+      <label class="campo">Marketplace de destino <select id="ws-copy-target" required></select></label>
+      <label class="campo">Preço de venda
+        <select id="ws-copy-price">
+          <option value="blank">Deixar em branco para revisão</option>
+          <option value="keep">Copiar o preço atual</option>
+          <option value="margin">Sugerir preço para manter a margem</option>
+          <option value="profit">Sugerir preço para manter o mesmo lucro líquido (R$)</option>
+          <option value="minMargin">Sugerir preço para a margem mínima da planilha</option>
+        </select>
+      </label>
+      <p id="ws-copy-defaults" class="channels-note"></p>
+      <ul id="ws-copy-preview"></ul>
+      <p id="ws-copy-status" role="status" aria-live="polite"></p>
+      <div class="dialogo-acoes">
+        <button type="button" class="botao secundario" id="ws-copy-cancel">Cancelar</button>
+        <button type="submit" class="botao primario" id="ws-copy-confirm">Criar rascunhos</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="channels-dialog" aria-labelledby="channels-title"><form id="channels-form"><h2 id="channels-title">Marketplaces deste cliente</h2><div id="channels-list"></div><p id="channels-error" class="erro" role="alert"></p><div class="dialogo-acoes"><button type="button" class="botao secundario" id="channels-cancel">Cancelar</button><button type="button" class="botao primario" id="channels-save">Salvar marketplaces</button></div></form></dialog>
+  <dialog id="report-dialog" class="gestao-report" aria-labelledby="report-title"><header><h2 id="report-title">Prévia do relatório</h2><div><button type="button" class="botao primario" id="report-print">Imprimir ou salvar PDF</button><button type="button" class="botao secundario" id="report-close">Fechar</button></div></header><article id="report-document"></article></dialog>
+  <dialog id="modal" class="dialogo" aria-labelledby="modal-title" aria-describedby="modal-description"><form id="modal-form"><h2 id="modal-title">Confirmar</h2><p id="modal-description"></p><div id="modal-content" hidden></div><div id="modal-input-field" class="campo" hidden><label id="modal-label" for="modal-input">Nome</label><input id="modal-input" maxlength="100" autocomplete="off" aria-describedby="modal-error"><p class="erro" id="modal-error" hidden></p></div><div class="dialogo-acoes"><button type="button" class="botao secundario" id="modal-cancel">Cancelar</button><button type="submit" class="botao primario" id="modal-confirm">Confirmar</button></div></form></dialog>
+</body>
+</html>
