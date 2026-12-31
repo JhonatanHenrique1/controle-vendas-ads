@@ -8,6 +8,8 @@ Os dados ficam no computador. O programa não acessa a internet nem se conecta �
 
 Desenvolvi este projeto para uso próprio, com apoio de IA.
 
+**[Abrir a demonstração no navegador](https://jhonatanhenrique1.github.io/controle-vendas-ads/)**. Ela usa dados inventados e a data fixa de 31/12/2026. Fica melhor no computador.
+
 ## Telas
 
 As lojas, os produtos e os valores dos prints são inventados.
@@ -58,6 +60,8 @@ Abra http://127.0.0.1:5186. O programa começa vazio. Para ver com dados inventa
 
 1. No menu Backup, importe `docs/exemplo/vendas.json` e escolha dezembro de 2026.
 2. No Precificador, abra Backup e restaure `docs/exemplo/precificador.json`.
+
+A demonstração é gerada com `npm run demo`, na pasta `dist-demo`.
 
 Para gerar o instalador do Windows, instale também o Rust e rode:
 

@@ -1,0 +1,46 @@
+.demo-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 16px;
+  padding: 6px 16px;
+  border-bottom: 1px solid var(--color-warning-border);
+  background: var(--color-warning-surface);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+}
+
+.demo-notice p {
+  margin: 0;
+}
+
+.demo-notice button,
+.demo-notice a {
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-strong);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+/* O Precificador ocupa a janela inteira: aqui, o que sobra abaixo do aviso. */
+body:has(.system-shell[data-area="precificador"]) {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
+
+body:has(.system-shell[data-area="precificador"]) #root {
+  flex: 1;
+  min-height: 0;
+}
+
+body .system-shell[data-area="precificador"] {
+  height: 100%;
+}

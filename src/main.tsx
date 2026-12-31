@@ -10,6 +10,9 @@ import { WorkspaceBoundary } from "./components/WorkspaceBoundary";
 import { WorkspaceApp } from "./WorkspaceApp";
 import { readTheme } from "./ui/theme";
 
+// Só em `npm run demo`: o programa normal não leva este código.
+if (import.meta.env.MODE === "demo") (await import("./demo")).startDemo();
+
 // Antes do primeiro desenho, para a tela não piscar no tema errado.
 document.documentElement.dataset.theme = readTheme(localStorage);
 

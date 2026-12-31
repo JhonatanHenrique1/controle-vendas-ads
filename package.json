@@ -10,6 +10,8 @@
     "prebuild": "npm run pricing:sync",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
+    "predemo": "npm run pricing:sync",
+    "demo": "vite build --mode demo --outDir dist-demo",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"precificador/{src,tests}/**/*.{js,cjs,css}\" \"scripts/*.mjs\"",
     "test": "vitest run",

@@ -1,6 +1,7 @@
 node_modules
 dist
 dist-tauri
+dist-demo
 *.log
 src-tauri/target
 src-tauri/gen

@@ -14,7 +14,9 @@ const securityHeaders = {
   "Referrer-Policy": "no-referrer",
 };
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
+  // A demonstração fica em uma subpasta do site.
+  base: mode === "demo" ? "./" : "/",
   plugins: [react()],
   server: address,
   preview: { ...address, headers: securityHeaders },
@@ -26,4 +28,4 @@ export default defineConfig({
     // Sem isto o Vitest entrega CSS vazio; o teste de contraste lê as cores de verdade.
     css: { include: [/(tokens|app)\.css/] },
   },
-});
+}));
