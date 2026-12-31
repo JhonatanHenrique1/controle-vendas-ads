@@ -698,11 +698,7 @@ mod tests {
                 "conteúdo íntegro em {path:?}"
             );
         }
-        assert!(fs::read_dir(&dir).unwrap().all(|e| !e
-            .unwrap()
-            .file_name()
-            .to_string_lossy()
-            .ends_with(".tmp")));
+        assert!(files_in(&dir).iter().all(|name| !name.ends_with(".tmp")));
         fs::remove_dir_all(&dir).unwrap();
     }
 
@@ -726,11 +722,7 @@ mod tests {
             serde_json::from_str::<serde_json::Value>(&content).is_ok(),
             "o arquivo final é um JSON inteiro"
         );
-        assert!(fs::read_dir(&dir).unwrap().all(|e| !e
-            .unwrap()
-            .file_name()
-            .to_string_lossy()
-            .ends_with(".tmp")));
+        assert!(files_in(&dir).iter().all(|name| !name.ends_with(".tmp")));
         fs::remove_dir_all(&dir).unwrap();
     }
 
@@ -740,11 +732,7 @@ mod tests {
         // Um diretório com o nome do backup impede a troca do temporário pelo arquivo final.
         fs::create_dir_all(dir.join("controle-vendas-ads-backup-2026-11-04.json")).unwrap();
         assert!(write_backup(&dir, "2026-11-04", EMPTY).is_err());
-        assert!(fs::read_dir(&dir).unwrap().all(|e| !e
-            .unwrap()
-            .file_name()
-            .to_string_lossy()
-            .ends_with(".tmp")));
+        assert!(files_in(&dir).iter().all(|name| !name.ends_with(".tmp")));
         fs::remove_dir_all(&dir).unwrap();
     }
 
@@ -877,7 +865,7 @@ mod tests {
         assert_eq!(fs::read_to_string(&first).unwrap(), fixture(1));
         assert_eq!(fs::read_to_string(&second).unwrap(), fixture(2));
         assert_eq!(
-            fs::read_dir(&dir).unwrap().count(),
+            files_in(&dir).len(),
             2,
             "sem temporário sobrando"
         );
@@ -914,11 +902,7 @@ mod tests {
         }
         write_snapshot(&dir, "2026-10-27-100400", EMPTY).unwrap(); // mesma hora: sufixo -2
         remove_old_snapshots(&dir, 3, None);
-        let mut names: Vec<String> = fs::read_dir(&dir)
-            .unwrap()
-            .map(|entry| entry.unwrap().file_name().into_string().unwrap())
-            .collect();
-        names.sort();
+        let names = files_in(&dir);
         assert_eq!(
             names,
             vec![
@@ -953,6 +937,18 @@ mod tests {
         fs::remove_dir_all(&dir).unwrap();
     }
 
+    /// Nomes na pasta, em ordem. Os temporários do programa começam com ponto; outro `.tmp` é de
+    /// fora, como a cópia passageira que um antivírus pode criar quando um arquivo é apagado.
+    fn files_in(dir: &Path) -> Vec<String> {
+        let mut names: Vec<String> = fs::read_dir(dir)
+            .unwrap()
+            .map(|entry| entry.unwrap().file_name().into_string().unwrap())
+            .filter(|name| name.starts_with('.') || !name.ends_with(".tmp"))
+            .collect();
+        names.sort();
+        names
+    }
+
     fn scratch(name: &str) -> PathBuf {
         let dir =
             std::env::temp_dir().join(format!("cva-backup-teste-{name}-{}", std::process::id()));
@@ -968,7 +964,7 @@ mod tests {
         assert_eq!(first, second);
         assert_eq!(fs::read_to_string(&second).unwrap(), fixture(2));
         assert_eq!(
-            fs::read_dir(&dir).unwrap().count(),
+            files_in(&dir).len(),
             1,
             "sem temporário sobrando"
         );
@@ -1048,11 +1044,7 @@ mod tests {
         }
         fs::write(dir.join("minhas-anotacoes.json"), EMPTY).unwrap();
         remove_old(&dir, 3, None);
-        let mut names: Vec<String> = fs::read_dir(&dir)
-            .unwrap()
-            .map(|entry| entry.unwrap().file_name().into_string().unwrap())
-            .collect();
-        names.sort();
+        let names = files_in(&dir);
         assert_eq!(
             names,
             vec![
@@ -1088,7 +1080,7 @@ mod tests {
         assert!(write_backup(&dir, day, &fixture(9)).is_err());
         drop(lock);
         assert_eq!(fs::read_to_string(&path).unwrap(), EMPTY);
-        assert_eq!(fs::read_dir(&dir).unwrap().count(), 1);
+        assert_eq!(files_in(&dir).len(), 1);
         assert!(write_backup(&dir, day, &fixture(9)).is_ok());
         fs::remove_dir_all(dir).unwrap();
     }
@@ -1118,7 +1110,7 @@ mod tests {
             assert!(write_pricing_file(&dir, name, "{}").is_err(), "{name}");
         }
         assert!(write_pricing_file(&dir, "precificador-backup-x.json", "").is_err());
-        assert!(!dir.exists() || fs::read_dir(&dir).unwrap().next().is_none());
+        assert!(!dir.exists() || files_in(&dir).is_empty());
     }
 
     fn pricing(marker: u32) -> String {
@@ -1136,7 +1128,7 @@ mod tests {
         assert_eq!(first, second, "um arquivo por dia");
         assert_eq!(fs::read_to_string(&second).unwrap(), pricing(2));
         assert_eq!(
-            fs::read_dir(&dir).unwrap().count(),
+            files_in(&dir).len(),
             1,
             "sem temporário sobrando"
         );
@@ -1194,7 +1186,7 @@ mod tests {
         write_pricing_daily(&dir, name, &pricing(4), true).unwrap();
         assert_eq!(text(kept), pricing(1), "a primeira cópia nunca é trocada");
         assert_eq!(text(kept_again), pricing(3));
-        assert_eq!(fs::read_dir(&dir).unwrap().count(), 3, "sem temporário sobrando");
+        assert_eq!(files_in(&dir).len(), 3, "sem temporário sobrando");
         // A cópia à parte não concorre com o arquivo do dia na tela inicial.
         assert_eq!(read_latest_pricing(&dir).unwrap().unwrap().0, name);
         // Um arquivo do dia que nem abre também é guardado, byte a byte.
@@ -1214,7 +1206,7 @@ mod tests {
         let error = write_pricing_daily(&dir, name, &pricing(2), true).unwrap_err();
         assert!(error.contains("não foi trocado"), "{error}");
         assert!(dir.join(name).is_dir());
-        assert_eq!(fs::read_dir(&dir).unwrap().count(), 1, "sem reserva vazia sobrando");
+        assert_eq!(files_in(&dir).len(), 1, "sem reserva vazia sobrando");
         fs::remove_dir_all(&dir).unwrap();
     }
 
@@ -1232,7 +1224,7 @@ mod tests {
         }
         drop(open);
         assert_eq!(fs::read_to_string(dir.join(name)).unwrap(), pricing(1));
-        assert_eq!(fs::read_dir(&dir).unwrap().count(), 1);
+        assert_eq!(files_in(&dir).len(), 1);
         fs::remove_dir_all(&dir).unwrap();
     }
 
