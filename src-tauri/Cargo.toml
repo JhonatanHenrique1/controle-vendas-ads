@@ -1,0 +1,23 @@
+[package]
+name = "controle-vendas-ads"
+version = "1.20.0"
+description = "Controle de Vendas & Ads Mensal: totais mensais digitados à mão, indicadores e histórico."
+edition = "2021"
+publish = false
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+# Confere o envelope JSON antes de publicar cópias em disco.
+serde_json = "1"
+
+# Executável menor; o app só exibe a página empacotada.
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true
