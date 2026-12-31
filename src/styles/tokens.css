@@ -1,0 +1,143 @@
+/*
+ * Tokens visuais. Os componentes só usam estas variáveis, nunca cores soltas.
+ * Valores da especificação; os marcados como derivados completam estados que ela não fixa.
+ */
+:root {
+  color-scheme: dark;
+
+  /*
+   * Três camadas, do fundo para a frente:
+   * canvas (--color-page), o fundo da página; surface (--color-surface), os cartões elevados com borda
+   * de 1px; control (--color-control), a área levemente rebaixada de filtros dentro de um cartão.
+   */
+  --color-page: #111622;
+  --color-surface: #1c2230;
+  --color-control: #161c29;
+  --color-border: #2a3241;
+  --color-field: #121723;
+  /* Contorno de campos e botões: no mínimo 3:1 com o fundo (tokens.test.ts). */
+  --color-field-border: #667085;
+  --color-field-border-hover: #76829a;
+
+  /* Texto */
+  --color-text-strong: #f1f5f9;
+  --color-text: #e2e8f0;
+  --color-text-muted: #8b95a5;
+
+  /* Destaques dos valores */
+  --color-mint: #99e6d8;
+  --color-lavender: #c4b5fd;
+
+  /* Pódio de desempenho */
+  --color-podium-gold: #f5d07a;
+  --color-podium-silver: #cbd5e1;
+  --color-podium-bronze: #e2a986;
+
+  /* Variações */
+  --color-favorable: #34d399;
+  --color-unfavorable: #f87171;
+  --color-neutral: #94a3b8;
+  /* Atenção: perto do limite, ou uma ação que pede conferência. */
+  --color-warning: #fbbf24;
+  --color-warning-border: #8a6a1f;
+  --color-warning-surface: #2a2416;
+
+  /* Ação principal */
+  --color-primary: #1b8457;
+  --color-primary-hover: #166d48;
+  --color-on-primary: #ffffff;
+
+  /* Tabela */
+  --color-row-hover: #232b3b;
+  --color-row-selected: #1d2a35; /* derivado: leve tom menta, distinto do hover */
+  --color-divider: #262f3f;
+
+  /* Estados (derivados) */
+  --color-focus: var(--color-mint);
+  --color-error: var(--color-unfavorable);
+  --color-danger-border: #5c2f38;
+  --color-alert-surface: #231d27;
+  --color-backdrop: rgb(8 11 18 / 0.72);
+  --color-scrollbar: #3c4659;
+  --color-scroll-shadow: rgb(0 0 0 / 0.55);
+
+  /* Tipografia */
+  --font-sans: "Inter Variable", "Inter", system-ui, sans-serif;
+  --text-title: 28px;
+  --text-heading: 18px;
+  --text-label: 15px;
+  --text-body: 14px;
+  --text-caption: 13px;
+  --text-variation: 12px;
+  --text-input: 16px; /* 16px evita o zoom automático do iOS ao focar */
+
+  /* Forma e espaço */
+  --radius-panel: 10px;
+  --radius-field: 6px;
+  --radius-pill: 999px;
+  --space-panel: 24px;
+  --space-gap: 24px;
+  --control-height: 44px;
+  --shadow-panel: 0 1px 2px rgb(0 0 0 / 0.25), 0 10px 24px -12px rgb(0 0 0 / 0.45);
+
+  /* Movimento: passar o mouse e clicar; abas, filtros e gráficos; janelas e gavetas. */
+  --duration-feedback: 120ms;
+  --duration-view: 180ms;
+  --duration-overlay: 220ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Quem pede menos movimento no Windows não vê transição nenhuma que use estes tempos. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-feedback: 0ms;
+    --duration-view: 0ms;
+    --duration-overlay: 0ms;
+  }
+}
+
+/*
+ * Tema claro, escolhido na barra do topo. Só as cores mudam; tipografia, forma e espaço são os mesmos.
+ * As mesmas regras de contraste do escuro valem aqui (tokens.test.ts).
+ */
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --color-page: #f3f5f8;
+  --color-surface: #ffffff;
+  --color-control: #eff2f7;
+  --color-border: #d5dbe5;
+  --color-field: #f8fafc;
+  --color-field-border: #6b7686;
+  --color-field-border-hover: #4f5a6b;
+
+  --color-text-strong: #111827;
+  --color-text: #1f2937;
+  --color-text-muted: #566072;
+
+  --color-mint: #0f6b63;
+  --color-lavender: #5b3fc4;
+
+  --color-podium-gold: #7a5a06;
+  --color-podium-silver: #556070;
+  --color-podium-bronze: #94491d;
+
+  --color-favorable: #0b6b40;
+  --color-unfavorable: #b42318;
+  --color-neutral: #556070;
+  --color-warning: #8a5a00;
+  --color-warning-border: #d9a441;
+  --color-warning-surface: #fdf3dc;
+
+  --color-row-hover: #e9edf3;
+  --color-row-selected: #dff3ee;
+  --color-divider: #e2e7ee;
+
+  --color-danger-border: #e6b3ae;
+  --color-alert-surface: #fdf1f0;
+  --color-backdrop: rgb(15 23 42 / 0.45);
+  --color-scrollbar: #b6bfcc;
+  --color-scroll-shadow: rgb(15 23 42 / 0.18);
+
+  --shadow-panel: 0 1px 2px rgb(15 23 42 / 0.08), 0 10px 24px -12px rgb(15 23 42 / 0.18);
+}

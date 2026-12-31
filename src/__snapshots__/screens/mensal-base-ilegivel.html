@@ -1,0 +1,63 @@
+<div>
+<div>
+<div class="page">
+<header class="page-header">
+<div class="header-main">
+<div class="page-heading">
+<h1 class="page-title">Controle de Vendas &amp; Ads Mensal</h1>
+<p class="page-role">Armazenamento indisponível</p>
+</div>
+<div class="client-controls" role="group" aria-label="Gestão de clientes">
+<div class="client-select">
+<label class="sr-only" for="cliente-ativo">Cliente ativo</label>
+<select id="cliente-ativo" class="control" disabled="">
+<option value="" selected="">Nenhum cliente</option>
+</select>
+</div>
+<button id="cadastrar-cliente" type="button" class="btn-secondary btn-compact client-add" aria-expanded="false" aria-controls="novo-cliente" disabled="">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M12 5v14M5 12h14">
+</path>
+</svg> Novo Cliente</button>
+<details class="menu">
+<summary id="mais-opcoes" class="btn-secondary btn-compact" aria-label="Mais opções">Mais</summary>
+<div class="menu__items">
+<button type="button" disabled="" aria-label="Renomear cliente">Renomear cliente</button>
+<button type="button" class="menu__danger" disabled="" aria-label="Excluir cliente">Excluir cliente</button>
+</div>
+</details>
+</div>
+</div>
+</header>
+<section class="alert" role="alert" aria-labelledby="alerta-dados-titulo">
+<h2 id="alerta-dados-titulo" class="alert-title">
+<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M12 8v4.5M12 16h.01">
+</path>
+</svg>Não foi possível ler os dados salvos neste navegador</h2>
+<p class="alert-text">O arquivo não é um JSON válido. O conteúdo foi mantido intacto. Baixe uma cópia ou importe um backup para recuperar seus dados.</p>
+<div class="alert-actions">
+<button type="button" class="btn-secondary">Baixar cópia dos dados salvos</button>
+<button type="button" class="btn-danger">Apagar e começar do zero</button>
+</div>
+</section>
+<main class="workspace" tabindex="-1" aria-label="Controle mensal">
+</main>
+</div>
+</div>
+</div>
+<div class="app-toast" role="alert" aria-atomic="true">
+</div>
+<div class="app-toast" role="status" aria-atomic="true">
+</div>
+<dialog class="dialog" aria-labelledby="_R_3_" aria-describedby="_R_3H1_">
+<h2 id="_R_3_" class="dialog-title">Confirmar ação</h2>
+<p id="_R_3H1_" class="dialog-text">
+</p>
+<div class="dialog-actions">
+<button type="button" class="btn-secondary">Cancelar</button>
+<button type="button" class="btn-secondary">Confirmar</button>
+</div>
+</dialog>

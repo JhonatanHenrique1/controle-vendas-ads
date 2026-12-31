@@ -1,0 +1,151 @@
+<section class="panel" aria-labelledby="formulario-titulo">
+<div class="help-row">
+<h2 id="formulario-titulo" class="panel-title">Lançar Dados do Mês</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="formato-valores">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Formato dos valores</span>
+</button>
+<p id="formato-valores" class="help-note__text" hidden="">Cole valores em formato brasileiro, como R$ 81.250,00.</p>
+</div>
+<div class="form-mode">
+<span class="badge badge--editing">Editando mês salvo</span>
+<button type="button" class="btn-link">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M12 5v14M5 12h14">
+</path>
+</svg> Novo mês</button>
+</div>
+<form class="month-form" data-unsaved="true" noValidate="">
+<div class="field">
+<label class="field-label" for="campo-periodo">Mês/Ano</label>
+<select id="campo-periodo" class="control" aria-describedby="mes-andamento-dica">
+<optgroup label="2027">
+<option value="2027-01">Janeiro / 2027</option>
+<option value="2027-02">Fevereiro / 2027</option>
+<option value="2027-03">Março / 2027</option>
+<option value="2027-04">Abril / 2027</option>
+<option value="2027-05">Maio / 2027</option>
+<option value="2027-06">Junho / 2027</option>
+<option value="2027-07">Julho / 2027</option>
+<option value="2027-08">Agosto / 2027</option>
+<option value="2027-09">Setembro / 2027</option>
+<option value="2027-10">Outubro / 2027</option>
+<option value="2027-11">Novembro / 2027</option>
+<option value="2027-12">Dezembro / 2027</option>
+</optgroup>
+<optgroup label="2026">
+<option value="2026-01">Janeiro / 2026</option>
+<option value="2026-02">Fevereiro / 2026</option>
+<option value="2026-03">Março / 2026</option>
+<option value="2026-04">Abril / 2026</option>
+<option value="2026-05">Maio / 2026</option>
+<option value="2026-06">Junho / 2026</option>
+<option value="2026-07">Julho / 2026</option>
+<option value="2026-08">Agosto / 2026</option>
+<option value="2026-09">Setembro / 2026</option>
+<option value="2026-10">Outubro / 2026</option>
+<option value="2026-11">Novembro / 2026</option>
+<option value="2026-12" selected="">Dezembro / 2026</option>
+</optgroup>
+<optgroup label="2025">
+<option value="2025-01">Janeiro / 2025</option>
+<option value="2025-02">Fevereiro / 2025</option>
+<option value="2025-03">Março / 2025</option>
+<option value="2025-04">Abril / 2025</option>
+<option value="2025-05">Maio / 2025</option>
+<option value="2025-06">Junho / 2025</option>
+<option value="2025-07">Julho / 2025</option>
+<option value="2025-08">Agosto / 2025</option>
+<option value="2025-09">Setembro / 2025</option>
+<option value="2025-10">Outubro / 2025</option>
+<option value="2025-11">Novembro / 2025</option>
+<option value="2025-12">Dezembro / 2025</option>
+</optgroup>
+<optgroup label="2024">
+<option value="2024-01">Janeiro / 2024</option>
+<option value="2024-02">Fevereiro / 2024</option>
+<option value="2024-03">Março / 2024</option>
+<option value="2024-04">Abril / 2024</option>
+<option value="2024-05">Maio / 2024</option>
+<option value="2024-06">Junho / 2024</option>
+<option value="2024-07">Julho / 2024</option>
+<option value="2024-08">Agosto / 2024</option>
+<option value="2024-09">Setembro / 2024</option>
+<option value="2024-10">Outubro / 2024</option>
+<option value="2024-11">Novembro / 2024</option>
+<option value="2024-12">Dezembro / 2024</option>
+</optgroup>
+<optgroup label="2023">
+<option value="2023-01">Janeiro / 2023</option>
+<option value="2023-02">Fevereiro / 2023</option>
+<option value="2023-03">Março / 2023</option>
+<option value="2023-04">Abril / 2023</option>
+<option value="2023-05">Maio / 2023</option>
+<option value="2023-06">Junho / 2023</option>
+<option value="2023-07">Julho / 2023</option>
+<option value="2023-08">Agosto / 2023</option>
+<option value="2023-09">Setembro / 2023</option>
+<option value="2023-10">Outubro / 2023</option>
+<option value="2023-11">Novembro / 2023</option>
+<option value="2023-12">Dezembro / 2023</option>
+</optgroup>
+</select>
+<p id="mes-andamento-dica" class="form-hint">Dica do mês.</p>
+</div>
+<div class="field">
+<label class="field-label" for="campo-corte">Totais acumulados até</label>
+<select id="campo-corte" name="corte" class="control" aria-describedby="corte-dica">
+<option value="13">13/12 (ontem)</option>
+<option value="12">12/12</option>
+<option value="11" selected="">11/12</option>
+<option value="10">10/12</option>
+<option value="9">09/12</option>
+<option value="8">08/12</option>
+<option value="7">07/12</option>
+<option value="6">06/12</option>
+<option value="5">05/12</option>
+<option value="4">04/12</option>
+<option value="3">03/12</option>
+<option value="2">02/12</option>
+<option value="1">01/12</option>
+</select>
+<p id="corte-dica" class="form-hint">Salvo com totais até 11/12. Escolha o dia do último relatório que você tem: média, projeção e teto dividem por esses dias.</p>
+</div>
+<div class="field">
+<label class="field-label" for="campo-pares">Total de Pares Vendidos</label>
+<input id="campo-pares" required="" class="control" type="text" inputMode="numeric" autoComplete="off" spellCheck="false" placeholder="Ex.: 1.250" aria-describedby="mes-andamento-dica formato-valores" name="pairs" value="120"/>
+<div aria-live="polite">
+</div>
+</div>
+<div class="field">
+<label class="field-label" for="campo-faturamento">Faturamento (R$)</label>
+<input id="campo-faturamento" required="" class="control" type="text" inputMode="decimal" autoComplete="off" spellCheck="false" placeholder="Ex.: 81.250,00" aria-describedby="mes-andamento-dica formato-valores" name="revenue" value="8.000,00"/>
+<div aria-live="polite">
+</div>
+</div>
+<div class="field">
+<label class="field-label" for="campo-ads">Gasto em Ads (R$)</label>
+<input id="campo-ads" required="" class="control" type="text" inputMode="decimal" autoComplete="off" spellCheck="false" placeholder="Ex.: 10.625,00" aria-invalid="true" aria-describedby="campo-ads-erro" name="ads" value="abc"/>
+<div aria-live="polite">
+<p id="campo-ads-erro" class="field-error">
+<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M12 8v4.5M12 16h.01">
+</path>
+</svg>Informe um valor válido.</p>
+</div>
+</div>
+<div class="form-actions">
+<button type="submit" class="btn-primary">Atualizar Mês</button>
+<p class="unsaved">Alterações não salvas</p>
+</div>
+</form>
+</section>

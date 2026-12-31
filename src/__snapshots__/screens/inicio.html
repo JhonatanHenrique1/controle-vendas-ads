@@ -1,0 +1,359 @@
+<div class="page">
+<header class="home-header">
+<div>
+<div class="help-row">
+<h1 class="page-title">Todos os clientes</h1>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_4l_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como ler os cartões dos clientes</span>
+</button>
+<p id="_R_4l_" class="help-note__text" hidden="">Variação contra novembro de 2026. ≈ é estimativa: o mês anterior é contado pelos mesmos dias. Barra vazada é mês ainda sem todos os dias. Marketplace que não vendeu no mês: lance zero para ele sair das pendências.</p>
+</div>
+<p class="page-role">Como cada cliente está no mês e o que ainda falta lançar. Totais até 13/12.</p>
+</div>
+<div class="home-period">
+<button type="button" class="btn-secondary btn-compact">Cadastro de clientes</button>
+<div class="field">
+<label class="field-label" for="inicio-periodo">Mês/Ano</label>
+<select id="inicio-periodo" class="control">
+<optgroup label="2027">
+<option value="2027-01">Janeiro / 2027</option>
+<option value="2027-02">Fevereiro / 2027</option>
+<option value="2027-03">Março / 2027</option>
+<option value="2027-04">Abril / 2027</option>
+<option value="2027-05">Maio / 2027</option>
+<option value="2027-06">Junho / 2027</option>
+<option value="2027-07">Julho / 2027</option>
+<option value="2027-08">Agosto / 2027</option>
+<option value="2027-09">Setembro / 2027</option>
+<option value="2027-10">Outubro / 2027</option>
+<option value="2027-11">Novembro / 2027</option>
+<option value="2027-12">Dezembro / 2027</option>
+</optgroup>
+<optgroup label="2026">
+<option value="2026-01">Janeiro / 2026</option>
+<option value="2026-02">Fevereiro / 2026</option>
+<option value="2026-03">Março / 2026</option>
+<option value="2026-04">Abril / 2026</option>
+<option value="2026-05">Maio / 2026</option>
+<option value="2026-06">Junho / 2026</option>
+<option value="2026-07">Julho / 2026</option>
+<option value="2026-08">Agosto / 2026</option>
+<option value="2026-09">Setembro / 2026</option>
+<option value="2026-10">Outubro / 2026</option>
+<option value="2026-11">Novembro / 2026</option>
+<option value="2026-12" selected="">Dezembro / 2026</option>
+</optgroup>
+<optgroup label="2025">
+<option value="2025-01">Janeiro / 2025</option>
+<option value="2025-02">Fevereiro / 2025</option>
+<option value="2025-03">Março / 2025</option>
+<option value="2025-04">Abril / 2025</option>
+<option value="2025-05">Maio / 2025</option>
+<option value="2025-06">Junho / 2025</option>
+<option value="2025-07">Julho / 2025</option>
+<option value="2025-08">Agosto / 2025</option>
+<option value="2025-09">Setembro / 2025</option>
+<option value="2025-10">Outubro / 2025</option>
+<option value="2025-11">Novembro / 2025</option>
+<option value="2025-12">Dezembro / 2025</option>
+</optgroup>
+<optgroup label="2024">
+<option value="2024-01">Janeiro / 2024</option>
+<option value="2024-02">Fevereiro / 2024</option>
+<option value="2024-03">Março / 2024</option>
+<option value="2024-04">Abril / 2024</option>
+<option value="2024-05">Maio / 2024</option>
+<option value="2024-06">Junho / 2024</option>
+<option value="2024-07">Julho / 2024</option>
+<option value="2024-08">Agosto / 2024</option>
+<option value="2024-09">Setembro / 2024</option>
+<option value="2024-10">Outubro / 2024</option>
+<option value="2024-11">Novembro / 2024</option>
+<option value="2024-12">Dezembro / 2024</option>
+</optgroup>
+<optgroup label="2023">
+<option value="2023-01">Janeiro / 2023</option>
+<option value="2023-02">Fevereiro / 2023</option>
+<option value="2023-03">Março / 2023</option>
+<option value="2023-04">Abril / 2023</option>
+<option value="2023-05">Maio / 2023</option>
+<option value="2023-06">Junho / 2023</option>
+<option value="2023-07">Julho / 2023</option>
+<option value="2023-08">Agosto / 2023</option>
+<option value="2023-09">Setembro / 2023</option>
+<option value="2023-10">Outubro / 2023</option>
+<option value="2023-11">Novembro / 2023</option>
+<option value="2023-12">Dezembro / 2023</option>
+</optgroup>
+</select>
+</div>
+<div class="field">
+<label class="field-label" for="inicio-ordem">Ordenar por</label>
+<select id="inicio-ordem" class="control">
+<option value="registered" selected="">Ordem do cadastro</option>
+<option value="urgency">Maior urgência</option>
+<option value="revenue">Maior faturamento</option>
+<option value="drop">Maior queda %</option>
+<option value="adsShare">Maior Ads %</option>
+</select>
+</div>
+</div>
+</header>
+<main class="home" tabindex="-1" aria-label="Todos os clientes">
+<dl class="home-totals">
+<div>
+<dt>Faturamento</dt>
+<dd class="metric__value--lavender">R$ 36.218,35</dd>
+</div>
+<div>
+<dt>Pares vendidos</dt>
+<dd class="metric__value--mint">545</dd>
+</div>
+<div>
+<dt>Gasto em Ads</dt>
+<dd>R$ 1.915,87</dd>
+</div>
+<div>
+<dt>Ads por par</dt>
+<dd>R$ 3,52</dd>
+</div>
+<div>
+<dt>Ads em % do faturamento</dt>
+<dd>5,3%</dd>
+</div>
+</dl>
+<section class="home-client" aria-label="Loja Alfa" data-status="ok">
+<div class="home-client__row">
+<div class="home-client__name">
+<h2>
+<button type="button">Loja Alfa</button>
+</h2>
+<p class="home-note">Até 13/12</p>
+<p class="home-status home-status--ok">
+<strong>Dentro do combinado</strong>
+</p>
+</div>
+<div>
+<p class="home-note">Faturamento</p>
+<p class="home-client__value">R$ 22.323,30</p>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +1,8% contra novembro de 2026. Melhorou. Conta: R$ 50.619,30 ÷ 30 × 13 dias = R$ 21.935,03; (R$ 22.323,30 − R$ 21.935,03) ÷ R$ 21.935,03 = +1,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ +1,8%</span>
+<span class="sr-only">Estimativa. Alta +1,8% contra novembro de 2026. Melhorou.</span>
+</span>
+</div>
+<div>
+<p class="home-note">Pares/dia</p>
+<p class="home-client__value">25,4</p>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +0,1% contra novembro de 2026. Melhorou. Conta: (25,38 − 25,37) ÷ 25,37 = +0,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+0,1%</span>
+<span class="sr-only">Alta +0,1% contra novembro de 2026. Melhorou.</span>
+</span>
+</div>
+<div>
+<p class="home-note">Ads por par</p>
+<p class="home-client__value">R$ 3,56</p>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -7,7% contra novembro de 2026. Melhorou. Conta: (R$ 3,56 − R$ 3,86) ÷ R$ 3,86 = -7,7%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,7%</span>
+<span class="sr-only">Queda -7,7% contra novembro de 2026. Melhorou.</span>
+</span>
+</div>
+<div>
+<p class="home-note" title="Ads em % do faturamento">Ads em %<span class="sr-only"> do faturamento</span>
+</p>
+<p class="home-client__value">5,3%</p>
+<p class="home-note">5,8% em Nov/2026</p>
+</div>
+<div class="home-bars" role="img" aria-label="Faturamento por mês. Jul/2026: R$ 49.276,45; Ago/2026: R$ 48.153,80; Set/2026: R$ 44.674,60; Out/2026: R$ 52.277,10; Nov/2026: R$ 50.619,30; Dez/2026: R$ 22.323,30, parcial.">
+<div title="Jul/2026: R$ 49.276,45">
+<div class="home-bars__track">
+<span style="height:94.26010624154745%">
+</span>
+</div>
+<span>Jul</span>
+</div>
+<div title="Ago/2026: R$ 48.153,80">
+<div class="home-bars__track">
+<span style="height:92.11260762360574%">
+</span>
+</div>
+<span>Ago</span>
+</div>
+<div title="Set/2026: R$ 44.674,60">
+<div class="home-bars__track">
+<span style="height:85.45730348469979%">
+</span>
+</div>
+<span>Set</span>
+</div>
+<div title="Out/2026: R$ 52.277,10">
+<div class="home-bars__track">
+<span style="height:100%">
+</span>
+</div>
+<span>Out</span>
+</div>
+<div title="Nov/2026: R$ 50.619,30">
+<div class="home-bars__track">
+<span style="height:96.82882179768963%">
+</span>
+</div>
+<span>Nov</span>
+</div>
+<div title="Dez/2026: R$ 22.323,30, parcial">
+<div class="home-bars__track">
+<span class="is-partial" style="height:42.701871373890285%">
+</span>
+</div>
+<span>Dez</span>
+</div>
+</div>
+</div>
+<div class="home-extra">
+<button type="button" class="btn-link" aria-label="Definir meta do mês de Loja Alfa">Definir meta do mês</button>
+<div class="home-report-actions">
+<button type="button" class="btn-secondary btn-compact" aria-busy="false" aria-label="PDF do mês de Loja Alfa" aria-describedby="_R_1sq_">PDF do mês</button>
+<span id="_R_1sq_" class="sr-only">Relatório do mês e marketplace selecionados, apenas com valores salvos. Na Visão geral, reúne todos os marketplaces do cliente. Salve as alterações antes de gerar.</span>
+<button type="button" class="btn-secondary btn-compact" aria-label="Resumo para WhatsApp de Loja Alfa">Resumo para WhatsApp</button>
+</div>
+</div>
+</section>
+<section class="home-client" aria-label="Loja Beta &amp; Filhos" data-status="neutral">
+<div class="home-client__row">
+<div class="home-client__name">
+<h2>
+<button type="button">Loja Beta &amp; Filhos</button>
+</h2>
+<p class="home-note">Até 13/12</p>
+</div>
+<div>
+<p class="home-note">Faturamento</p>
+<p class="home-client__value">R$ 13.895,05</p>
+<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -36,1% contra novembro de 2026. Piorou. Conta: R$ 50.152,40 ÷ 30 × 13 dias = R$ 21.732,71; (R$ 13.895,05 − R$ 21.732,71) ÷ R$ 21.732,71 = -36,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ -36,1%</span>
+<span class="sr-only">Estimativa. Queda -36,1% contra novembro de 2026. Piorou.</span>
+</span>
+</div>
+<div>
+<p class="home-note">Pares/dia</p>
+<p class="home-client__value">16,5</p>
+<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -34,2% contra novembro de 2026. Piorou. Conta: (16,54 − 25,13) ÷ 25,13 = -34,2%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-34,2%</span>
+<span class="sr-only">Queda -34,2% contra novembro de 2026. Piorou.</span>
+</span>
+</div>
+<div>
+<p class="home-note">Ads por par</p>
+<p class="home-client__value">R$ 3,44</p>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -8,6% contra novembro de 2026. Melhorou. Conta: (R$ 3,44 − R$ 3,76) ÷ R$ 3,76 = -8,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-8,6%</span>
+<span class="sr-only">Queda -8,6% contra novembro de 2026. Melhorou.</span>
+</span>
+</div>
+<div>
+<p class="home-note" title="Ads em % do faturamento">Ads em %<span class="sr-only"> do faturamento</span>
+</p>
+<p class="home-client__value">5,3%</p>
+<p class="home-note">5,7% em Nov/2026</p>
+</div>
+<div class="home-bars" role="img" aria-label="Faturamento por mês. Jul/2026: R$ 48.807,10; Ago/2026: R$ 47.108,00; Set/2026: R$ 53.452,60; Out/2026: R$ 52.386,65; Nov/2026: R$ 50.152,40; Dez/2026: R$ 13.895,05, parcial.">
+<div title="Jul/2026: R$ 48.807,10">
+<div class="home-bars__track">
+<span style="height:91.30912247486557%">
+</span>
+</div>
+<span>Jul</span>
+</div>
+<div title="Ago/2026: R$ 47.108,00">
+<div class="home-bars__track">
+<span style="height:88.13041835196043%">
+</span>
+</div>
+<span>Ago</span>
+</div>
+<div title="Set/2026: R$ 53.452,60">
+<div class="home-bars__track">
+<span style="height:100%">
+</span>
+</div>
+<span>Set</span>
+</div>
+<div title="Out/2026: R$ 52.386,65">
+<div class="home-bars__track">
+<span style="height:98.00580327243202%">
+</span>
+</div>
+<span>Out</span>
+</div>
+<div title="Nov/2026: R$ 50.152,40">
+<div class="home-bars__track">
+<span style="height:93.82593176010148%">
+</span>
+</div>
+<span>Nov</span>
+</div>
+<div title="Dez/2026: R$ 13.895,05, parcial">
+<div class="home-bars__track">
+<span class="is-partial" style="height:25.995087236168118%">
+</span>
+</div>
+<span>Dez</span>
+</div>
+</div>
+</div>
+<div class="home-extra">
+<button type="button" class="btn-link" aria-label="Definir meta do mês de Loja Beta &amp; Filhos">Definir meta do mês</button>
+<div class="home-report-actions">
+<button type="button" class="btn-secondary btn-compact" aria-busy="false" aria-label="PDF do mês de Loja Beta &amp; Filhos" aria-describedby="_R_1ta_">PDF do mês</button>
+<span id="_R_1ta_" class="sr-only">Relatório do mês e marketplace selecionados, apenas com valores salvos. Na Visão geral, reúne todos os marketplaces do cliente. Salve as alterações antes de gerar.</span>
+<dialog class="dialog" aria-labelledby="_R_15ta_" aria-describedby="_R_15taH1_">
+<h2 id="_R_15ta_" class="dialog-title">Confirmar ação</h2>
+<p id="_R_15taH1_" class="dialog-text">
+</p>
+<div class="dialog-actions">
+<button type="button" class="btn-secondary">Cancelar</button>
+<button type="button" class="btn-secondary">Confirmar</button>
+</div>
+</dialog>
+<button type="button" class="btn-secondary btn-compact" aria-label="Resumo para WhatsApp de Loja Beta &amp; Filhos">Resumo para WhatsApp</button>
+</div>
+</div>
+<div class="home-client__pending">
+<p>
+<strong>1 pendente:</strong> Dezembro de 2026 sem lançamento (TikTok Shop)</p>
+<button type="button" class="btn-secondary btn-compact" aria-label="Lançar dezembro de 2026 de Loja Beta &amp; Filhos">Lançar dezembro</button>
+</div>
+</section>
+</main>
+</div>

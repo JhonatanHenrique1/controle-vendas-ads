@@ -1,0 +1,643 @@
+/* Tela inicial: todos os clientes lado a lado. */
+.home-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+/* Os botões em cima e o campo do mês embaixo, com respiro: o rótulo Mês/Ano não encosta no botão. */
+/* Botão em cima; mês e ordenação lado a lado, para o cabeçalho não crescer em altura. */
+.home-period {
+  flex: 0 1 440px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 12px;
+}
+.home-period > button {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+.home-period > .field {
+  align-self: stretch;
+}
+.home {
+  display: grid;
+  gap: 16px;
+  margin-top: var(--space-gap);
+  outline: none;
+}
+.home-note {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-caption);
+  line-height: 1.5;
+}
+.home-totals {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 16px 24px;
+  margin: 0;
+  padding: 4px 0 8px;
+}
+.home-totals dt {
+  color: var(--color-text-muted);
+  font-size: var(--text-caption);
+}
+.home-totals dd {
+  margin: 4px 0 0;
+  color: var(--color-text-strong);
+  font-size: 24px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.home-totals dd.metric__value--mint {
+  color: var(--color-text-strong);
+}
+.home-totals dd.metric__value--lavender {
+  color: var(--color-text-strong);
+}
+.home-client {
+  position: relative;
+  padding: 18px var(--space-panel);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-panel);
+  background: var(--color-surface);
+  overflow: hidden;
+}
+/* Barra fina de status à esquerda: verde, amarelo ou vermelho; neutro não tem barra. */
+.home-client[data-status]:not([data-status="neutral"])::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 4px;
+  background: var(--home-status, var(--color-favorable));
+}
+.home-client[data-status="attention"] {
+  --home-status: var(--color-warning);
+}
+.home-client[data-status="critical"] {
+  --home-status: var(--color-unfavorable);
+}
+.home-status {
+  margin: 4px 0 0;
+  font-size: var(--text-variation);
+  line-height: 1.4;
+  color: var(--color-text-muted);
+}
+.home-status strong {
+  color: var(--color-favorable);
+}
+.home-status--attention strong {
+  color: var(--color-warning);
+}
+.home-status--critical strong {
+  color: var(--color-unfavorable);
+}
+/* Com o lucro são seis totais: duas linhas de três, sem deixar um sozinho. */
+@media (min-width: 641px) {
+  .home-totals.home-totals--six {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.home-totals dd.home-totals__note {
+  margin-top: 2px;
+  font-size: var(--text-variation);
+  font-weight: 400;
+  color: var(--color-text-muted);
+  white-space: normal;
+}
+.home-totals dd.home-totals__note--warn {
+  color: var(--color-warning);
+}
+.home-client__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.3fr) repeat(3, minmax(0, 1fr)) 190px;
+  gap: 16px 20px;
+  align-items: center;
+}
+/* Os indicadores começam na mesma altura em todas as colunas e em todos os cartões: rótulo, valor e
+   variação ficam na mesma linha, mesmo quando uma coluna tem uma linha a menos ou o nome é comprido. */
+.home-client__row > :not(.home-client__name, .home-bars) {
+  align-self: start;
+}
+.home-client__name h2 {
+  margin: 0;
+}
+.home-client__name button {
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-text-strong);
+  font-size: var(--text-heading);
+  font-weight: 600;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.home-client__name button:hover {
+  color: var(--color-mint);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.home-client__value {
+  margin: 2px 0;
+  color: var(--color-text-strong);
+  font-size: 18px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.home-client__pending {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-divider);
+  font-size: var(--text-caption);
+}
+.home-client__pending p {
+  flex: 1 1 320px;
+  min-width: 0;
+  margin: 0;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+.home-client__pending strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+.home-bars {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+  color: var(--color-text-muted);
+  font-size: var(--text-variation);
+  text-align: center;
+}
+.home-bars__track {
+  display: flex;
+  align-items: flex-end;
+  height: 48px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--color-divider);
+}
+.home-bars__track span {
+  flex: 1;
+  min-height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: var(--color-lavender);
+}
+.home-bars__track .is-partial {
+  border: 1px solid var(--color-lavender);
+  border-bottom: 0;
+  background: transparent;
+}
+@media (max-width: 1080px) {
+  .home-client__row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+/* Onde os cinco totais não cabem numa linha, três em cima e dois embaixo, na mesma ordem de leitura:
+   o quinto não fica sozinho. Abaixo de 641 px vale a grade automática de antes. */
+@media (min-width: 641px) and (max-width: 1080px) {
+  .home-totals {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .home-client__row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Lançamento rápido: um marketplace por linha. */
+.quick {
+  margin-top: var(--space-gap);
+  outline: none;
+}
+.quick-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 260px));
+  gap: 16px;
+  margin-bottom: 12px;
+}
+.quick-empty {
+  margin: 20px 0 4px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+.quick-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) repeat(3, minmax(0, 1fr)) minmax(0, 1fr);
+  gap: 8px 16px;
+  align-items: center;
+  min-width: 0;
+  margin: 0;
+  padding: 14px 0;
+  border: 0;
+  border-top: 1px solid var(--color-divider);
+}
+.quick-row__name strong {
+  display: block;
+  color: var(--color-text-strong);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.quick-row[data-changed] .quick-row__name strong {
+  color: var(--color-mint);
+}
+.quick-field {
+  min-width: 0;
+}
+.quick-field .control {
+  width: 100%;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+.quick-row__side {
+  display: grid;
+  justify-items: start;
+}
+.quick-row__side .btn-link {
+  text-align: start;
+}
+.quick-warning {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--color-danger-border);
+  border-radius: var(--radius-field);
+  background: var(--color-alert-surface);
+  color: var(--color-text-strong);
+  font-size: var(--text-caption);
+  line-height: 1.5;
+}
+.quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 18px;
+  border-top: 1px solid var(--color-divider);
+}
+.quick-actions .btn-primary {
+  width: auto;
+  padding-inline: 24px;
+}
+.overview-form .quick-open {
+  width: 100%;
+  margin-top: 14px;
+}
+@media (min-width: 901px) {
+  /* Os nomes das colunas aparecem só na primeira linha; nas outras, para leitores de tela. */
+  .quick-row:not(:first-of-type) .field-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .quick-field .field-label {
+    display: block;
+    text-align: end;
+  }
+  .quick-row:first-of-type > .quick-row__name,
+  .quick-row:first-of-type > .quick-row__side {
+    align-self: end;
+  }
+}
+@media (max-width: 900px) {
+  .quick-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+  }
+  .quick-row__name {
+    grid-column: 1 / 3;
+  }
+  .quick-row__side {
+    grid-row: 1;
+    grid-column: 3;
+    justify-items: end;
+  }
+}
+@media (max-width: 560px) {
+  .quick-filters,
+  .quick-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .quick-row__name,
+  .quick-row__side {
+    grid-column: auto;
+    grid-row: auto;
+    justify-items: start;
+  }
+}
+
+/* Meta, lucro estimado e resumo do cliente. */
+.home-extra {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) auto;
+  gap: 12px 28px;
+  align-items: start;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-divider);
+}
+.home-extra > .btn-link {
+  justify-self: start;
+}
+.home-extra > .btn-compact {
+  grid-column: 3;
+}
+.goal {
+  min-width: 0;
+}
+.goal__title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+  color: var(--color-text);
+  font-size: var(--text-caption);
+}
+.goal__title strong {
+  color: var(--color-text-strong);
+  font-weight: 600;
+}
+.goal__track {
+  position: relative;
+  height: 6px;
+  margin: 6px 0 10px;
+  border-radius: 3px;
+  background: var(--color-field);
+}
+.goal__track span {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--color-neutral);
+}
+/* Meta: verde batida ou no ritmo, amarelo atrás do ritmo, vermelho quando o mês fechou sem bater. */
+.goal[data-state="reached"] .goal__track span,
+.goal[data-state="onTrack"] .goal__track span {
+  background: var(--color-favorable);
+}
+.goal[data-state="behind"] .goal__track span {
+  background: var(--color-warning);
+}
+.goal[data-state="missed"] .goal__track span {
+  background: var(--color-unfavorable);
+}
+/* Ritmo: o traço marca onde a barra deveria estar hoje. Até 10 pontos atrás, amarelo; mais que isso, vermelho. */
+.goal[data-pace="far"] .goal__track span {
+  background: var(--color-unfavorable);
+}
+.goal__pace {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 2px;
+  margin-left: -1px;
+  border-radius: 1px;
+  background: var(--color-text-strong);
+  box-shadow: 0 0 0 2px var(--color-surface);
+}
+.goal__edit {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.goal__edit .control {
+  flex: 1 1 140px;
+  width: auto;
+  min-width: 0;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+.goal__edit .btn-primary {
+  width: auto;
+}
+.profit {
+  min-width: 0;
+  color: var(--color-text);
+  font-size: var(--text-caption);
+}
+.profit summary {
+  padding: 12px 0;
+  cursor: pointer;
+}
+.profit summary strong {
+  color: var(--color-text-strong);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.profit ul {
+  margin: 8px 0;
+  padding-left: 18px;
+  line-height: 1.6;
+}
+.text-dialog.dialog {
+  width: min(620px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+}
+.text-dialog .dialog-text {
+  display: block;
+}
+.text-dialog textarea {
+  width: 100%;
+  height: auto;
+  margin-top: 12px;
+  max-height: 60vh;
+  padding: 12px;
+  font-family: inherit;
+  line-height: 1.5;
+  resize: vertical;
+}
+.text-dialog .form-hint {
+  min-height: 1.5em;
+  margin: 8px 0 0;
+}
+.text-dialog .btn-primary {
+  width: auto;
+}
+@media (max-width: 900px) {
+  .home-extra {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .home-extra > .btn-compact {
+    grid-column: auto;
+    justify-self: start;
+  }
+}
+
+/* Menu com as ações menos usadas. */
+.menu {
+  position: relative;
+}
+.menu > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  cursor: pointer;
+}
+.menu > summary::-webkit-details-marker {
+  display: none;
+}
+.menu > summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  margin-top: -4px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.menu__items {
+  position: absolute;
+  inset-inline-end: 0;
+  top: calc(100% + 6px);
+  z-index: 20;
+  display: grid;
+  min-width: 210px;
+  padding: 6px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-field);
+  background: var(--color-surface);
+  box-shadow: 0 12px 28px var(--color-scroll-shadow);
+}
+.menu__items--start {
+  inset-inline: 0 auto;
+}
+.menu__items button {
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  text-align: start;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.menu__items button:hover:not(:disabled) {
+  background: var(--color-row-hover);
+}
+.menu__items button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.menu__items .menu__danger {
+  color: var(--color-unfavorable);
+}
+
+.home-backup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  padding: 12px 20px 18px;
+  font-size: 0.875rem;
+}
+.home-backup .backup-note--problem {
+  color: var(--color-error);
+  font-weight: 600;
+}
+.home-backup button {
+  background: transparent;
+  color: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.home-report-actions,
+.pdf-templates__choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.pdf-templates {
+  margin-block: 12px;
+}
+.pdf-templates summary {
+  cursor: pointer;
+}
+.pdf-templates label {
+  display: grid;
+  gap: 4px;
+  margin-block: 8px;
+}
+.pdf-templates__choices {
+  margin-block: 8px;
+}
+.pdf-batch {
+  width: min(680px, calc(100vw - 32px));
+}
+.pdf-batch__list {
+  max-height: 28vh;
+  overflow: auto;
+  padding-inline-start: 20px;
+  overflow-wrap: anywhere;
+}
+.pdf-batch__list li {
+  margin-block: 6px;
+}
+.pdf-batch__list input {
+  margin-inline-end: 8px;
+}
+
+/* Lançamento rápido: contas ao vivo por canal e total do cliente preso ao rodapé da lista. */
+.quick-live {
+  font-variant-numeric: tabular-nums;
+}
+.quick-total {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  border-top: 2px solid var(--color-border);
+  background: var(--color-surface);
+}
+.quick-total__value {
+  display: block;
+  padding-inline: 12px;
+  color: var(--color-text-strong);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .quick-total .quick-row__name {
+    grid-column: 1 / 3;
+  }
+}
+.summary-option {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+  color: var(--color-text);
+  font-size: var(--text-caption);
+}
+.summary-option small {
+  color: var(--color-text-muted);
+  font-size: inherit;
+}
+.summary-option input:disabled + span {
+  color: var(--color-text-muted);
+}

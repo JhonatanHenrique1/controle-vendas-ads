@@ -1,0 +1,56 @@
+<div>
+<div>
+<div class="page">
+<header class="page-header">
+<div class="header-main">
+<div class="page-heading">
+<h1 class="page-title">Controle de Vendas &amp; Ads Mensal</h1>
+<p class="page-role">Lance e acompanhe o mês de um cliente, por marketplace.</p>
+</div>
+<div class="client-controls" role="group" aria-label="Gestão de clientes">
+<div class="client-select">
+<label class="sr-only" for="cliente-ativo">Cliente ativo</label>
+<select id="cliente-ativo" class="control" disabled="">
+<option value="" selected="">Nenhum cliente</option>
+</select>
+</div>
+<button id="cadastrar-cliente" type="button" class="btn-secondary btn-compact client-add" aria-expanded="false" aria-controls="novo-cliente">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M12 5v14M5 12h14">
+</path>
+</svg> Novo Cliente</button>
+<details class="menu">
+<summary id="mais-opcoes" class="btn-secondary btn-compact" aria-label="Mais opções">Mais</summary>
+<div class="menu__items">
+<button type="button" disabled="" aria-label="Renomear cliente">Renomear cliente</button>
+<button type="button" class="menu__danger" disabled="" aria-label="Excluir cliente">Excluir cliente</button>
+</div>
+</details>
+</div>
+</div>
+</header>
+<main class="workspace" tabindex="-1" aria-label="Controle mensal">
+<section class="panel empty-clients">
+<h2 class="panel-title">Comece pelo seu primeiro cliente</h2>
+<p>Cada cliente terá seus marketplaces, lançamentos e tetos de Ads.</p>
+<div class="action-note">
+<button type="button" class="btn-primary">Cadastrar cliente</button>
+</div>
+</section>
+</main>
+</div>
+</div>
+</div>
+<div class="app-toast" role="alert" aria-atomic="true">
+</div>
+<div class="app-toast" role="status" aria-atomic="true">
+</div>
+<dialog class="dialog" aria-labelledby="_R_3_" aria-describedby="_R_3H1_">
+<h2 id="_R_3_" class="dialog-title">Confirmar ação</h2>
+<p id="_R_3H1_" class="dialog-text">
+</p>
+<div class="dialog-actions">
+<button type="button" class="btn-secondary">Cancelar</button>
+<button type="button" class="btn-secondary">Confirmar</button>
+</div>
+</dialog>

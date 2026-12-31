@@ -1,0 +1,79 @@
+<dialog class="dialog annual-dialog" aria-labelledby="relatorio-anual-titulo">
+<h2 id="relatorio-anual-titulo" class="dialog-title">Relatório anual em PDF</h2>
+<p class="dialog-text">Loja Alfa. Desmarque o que não deve aparecer no arquivo.</p>
+<div class="annual-dialog__filters">
+<div class="field">
+<label class="field-label" for="relatorio-anual-ano">Ano</label>
+<select id="relatorio-anual-ano" class="control">
+<option value="2026" selected="">2026</option>
+<option value="2025">2025</option>
+</select>
+</div>
+<div class="field">
+<label class="field-label" for="relatorio-anual-escopo">Marketplace</label>
+<select id="relatorio-anual-escopo" class="control">
+<option value="geral" selected="">Geral (todos)</option>
+<option value="alfa-0">Shopee</option>
+<option value="alfa-1">Mercado Livre</option>
+<option value="alfa-2">TikTok Shop</option>
+</select>
+</div>
+</div>
+<fieldset>
+<legend>Indicadores</legend>
+<div class="annual-dialog__choices">
+<label>
+<input type="checkbox" name="revenue" checked=""/>Faturamento</label>
+<label>
+<input type="checkbox" name="pairs" checked=""/>Pares vendidos</label>
+<label>
+<input type="checkbox" name="ticketPerPair" checked=""/>Ticket médio por par</label>
+<label>
+<input type="checkbox" name="ads" checked=""/>Gasto em Ads</label>
+<label>
+<input type="checkbox" name="roas" checked=""/>Retorno s/ Ads</label>
+<label>
+<input type="checkbox" name="adsPerPair" checked=""/>Ads por par</label>
+<label>
+<input type="checkbox" name="revenuePerDay" checked=""/>Faturamento/dia</label>
+<label>
+<input type="checkbox" name="avgPerDay" checked=""/>Pares/dia</label>
+<label>
+<input type="checkbox" name="adsPerDay" checked=""/>Ads/dia</label>
+</div>
+</fieldset>
+<fieldset>
+<legend>Aumento ou queda</legend>
+<div class="annual-dialog__choices annual-dialog__choices--wide">
+<label>
+<input type="checkbox" name="vsMonth" checked=""/>Contra o mês anterior</label>
+<label>
+<input type="checkbox" name="vsYear" checked=""/>Contra 2025 (cada mês e o total do ano)</label>
+</div>
+</fieldset>
+<fieldset>
+<legend>Partes do relatório</legend>
+<div class="annual-dialog__choices">
+<label>
+<input type="checkbox" name="cards" checked=""/>Totais do ano</label>
+<label>
+<input type="checkbox" name="chart" checked=""/>Gráfico mês a mês (Faturamento)</label>
+<label>
+<input type="checkbox" name="months" checked=""/>Tabela mês a mês</label>
+<label>
+<input type="checkbox" name="markets" checked=""/>Ano por marketplace</label>
+<label>
+<input type="checkbox" name="notes" checked=""/>Observações e critérios</label>
+</div>
+</fieldset>
+<p class="form-hint">A escolha fica guardada neste computador e vale para todos os clientes. O arquivo usa apenas valores salvos.</p>
+<div role="status" aria-atomic="true">
+</div>
+<div role="alert" aria-atomic="true">
+</div>
+<div class="dialog-actions">
+<button type="button" class="btn-link annual-dialog__all">Marcar tudo</button>
+<button type="button" class="btn-secondary">Fechar</button>
+<button type="button" class="btn-primary" aria-busy="false">Gerar PDF</button>
+</div>
+</dialog>

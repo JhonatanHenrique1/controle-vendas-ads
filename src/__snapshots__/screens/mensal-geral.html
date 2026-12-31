@@ -1,0 +1,2892 @@
+<div>
+<div>
+<div class="page">
+<header class="page-header">
+<div class="header-main">
+<div class="page-heading">
+<h1 class="page-title">Controle de Vendas &amp; Ads Mensal</h1>
+<p class="page-role">Lance e acompanhe o mês de um cliente, por marketplace.</p>
+</div>
+<div class="client-controls" role="group" aria-label="Gestão de clientes">
+<div class="client-select">
+<label class="sr-only" for="cliente-ativo">Cliente ativo</label>
+<select id="cliente-ativo" class="control" title="Loja Alfa">
+<option value="*">Todas as lojas</option>
+<option value="alfa" selected="">Loja Alfa</option>
+<option value="beta">Loja Beta &amp; Filhos</option>
+</select>
+</div>
+<button id="cadastrar-cliente" type="button" class="btn-secondary btn-compact client-add" aria-expanded="false" aria-controls="novo-cliente">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M12 5v14M5 12h14">
+</path>
+</svg> Novo Cliente</button>
+<details class="menu">
+<summary id="mais-opcoes" class="btn-secondary btn-compact" aria-label="Mais opções">Mais</summary>
+<div class="menu__items">
+<button type="button" aria-label="Renomear cliente Loja Alfa">Renomear cliente</button>
+<button type="button" class="menu__danger" aria-label="Excluir cliente Loja Alfa">Excluir cliente</button>
+</div>
+</details>
+</div>
+</div>
+</header>
+<main class="workspace" tabindex="-1" aria-label="Controle de Loja Alfa">
+<section class="market-navigation" aria-label="Marketplaces do cliente">
+<div class="market-filters" role="group" aria-label="Visão por marketplace">
+<button id="filtro-visao-geral" type="button" class="market-filter is-active" aria-pressed="true" title="Visão geral">Visão geral</button>
+<button type="button" class="market-filter" aria-pressed="false" title="Shopee">Shopee</button>
+<button type="button" class="market-filter" aria-pressed="false" title="Mercado Livre">Mercado Livre</button>
+<button type="button" class="market-filter" aria-pressed="false" title="TikTok Shop">TikTok Shop</button>
+<button id="cadastrar-marketplace" type="button" class="btn-link" aria-expanded="false" aria-controls="novo-marketplace">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M12 5v14M5 12h14">
+</path>
+</svg> Marketplace</button>
+</div>
+<div class="market-scope-line">
+<div class="summary-actions">
+<button type="button" class="btn-secondary btn-compact" aria-busy="false" aria-describedby="_R_2o5i9_">PDF do mês</button>
+<span id="_R_2o5i9_" class="sr-only">Relatório do mês e marketplace selecionados, apenas com valores salvos. Na Visão geral, reúne todos os marketplaces do cliente. Salve as alterações antes de gerar.</span>
+<button type="button" class="btn-secondary btn-compact">Resumo para WhatsApp</button>
+<details class="menu">
+<summary id="abrir-relatorios" class="btn-secondary btn-compact" aria-label="Mais relatórios">Mais relatórios</summary>
+<div class="menu__items">
+<button type="button">Resumo do ano</button>
+<button type="button">Relatório anual</button>
+<button type="button">Consolidado de lojas</button>
+<button type="button">Controle semanal</button>
+</div>
+</details>
+</div>
+</div>
+</section>
+<div class="top-grid">
+<section class="panel overview-form" aria-labelledby="lancar-marketplace-titulo">
+<div class="help-row">
+<h2 id="lancar-marketplace-titulo" class="panel-title">Lançar por marketplace</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_4ali9_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como lançar por marketplace</span>
+</button>
+<p id="_R_4ali9_" class="help-note__text" hidden="">Lance todos de uma vez ou abra um marketplace da lista para ver e preencher só ele. A visão geral soma todos sozinha.</p>
+</div>
+<div class="field">
+<label class="field-label" for="campo-periodo">Mês/Ano</label>
+<select id="campo-periodo" class="control">
+<optgroup label="2027">
+<option value="2027-01">Janeiro / 2027</option>
+<option value="2027-02">Fevereiro / 2027</option>
+<option value="2027-03">Março / 2027</option>
+<option value="2027-04">Abril / 2027</option>
+<option value="2027-05">Maio / 2027</option>
+<option value="2027-06">Junho / 2027</option>
+<option value="2027-07">Julho / 2027</option>
+<option value="2027-08">Agosto / 2027</option>
+<option value="2027-09">Setembro / 2027</option>
+<option value="2027-10">Outubro / 2027</option>
+<option value="2027-11">Novembro / 2027</option>
+<option value="2027-12">Dezembro / 2027</option>
+</optgroup>
+<optgroup label="2026">
+<option value="2026-01">Janeiro / 2026</option>
+<option value="2026-02">Fevereiro / 2026</option>
+<option value="2026-03">Março / 2026</option>
+<option value="2026-04">Abril / 2026</option>
+<option value="2026-05">Maio / 2026</option>
+<option value="2026-06">Junho / 2026</option>
+<option value="2026-07">Julho / 2026</option>
+<option value="2026-08">Agosto / 2026</option>
+<option value="2026-09">Setembro / 2026</option>
+<option value="2026-10">Outubro / 2026</option>
+<option value="2026-11">Novembro / 2026</option>
+<option value="2026-12" selected="">Dezembro / 2026</option>
+</optgroup>
+<optgroup label="2025">
+<option value="2025-01">Janeiro / 2025</option>
+<option value="2025-02">Fevereiro / 2025</option>
+<option value="2025-03">Março / 2025</option>
+<option value="2025-04">Abril / 2025</option>
+<option value="2025-05">Maio / 2025</option>
+<option value="2025-06">Junho / 2025</option>
+<option value="2025-07">Julho / 2025</option>
+<option value="2025-08">Agosto / 2025</option>
+<option value="2025-09">Setembro / 2025</option>
+<option value="2025-10">Outubro / 2025</option>
+<option value="2025-11">Novembro / 2025</option>
+<option value="2025-12">Dezembro / 2025</option>
+</optgroup>
+<optgroup label="2024">
+<option value="2024-01">Janeiro / 2024</option>
+<option value="2024-02">Fevereiro / 2024</option>
+<option value="2024-03">Março / 2024</option>
+<option value="2024-04">Abril / 2024</option>
+<option value="2024-05">Maio / 2024</option>
+<option value="2024-06">Junho / 2024</option>
+<option value="2024-07">Julho / 2024</option>
+<option value="2024-08">Agosto / 2024</option>
+<option value="2024-09">Setembro / 2024</option>
+<option value="2024-10">Outubro / 2024</option>
+<option value="2024-11">Novembro / 2024</option>
+<option value="2024-12">Dezembro / 2024</option>
+</optgroup>
+<optgroup label="2023">
+<option value="2023-01">Janeiro / 2023</option>
+<option value="2023-02">Fevereiro / 2023</option>
+<option value="2023-03">Março / 2023</option>
+<option value="2023-04">Abril / 2023</option>
+<option value="2023-05">Maio / 2023</option>
+<option value="2023-06">Junho / 2023</option>
+<option value="2023-07">Julho / 2023</option>
+<option value="2023-08">Agosto / 2023</option>
+<option value="2023-09">Setembro / 2023</option>
+<option value="2023-10">Outubro / 2023</option>
+<option value="2023-11">Novembro / 2023</option>
+<option value="2023-12">Dezembro / 2023</option>
+</optgroup>
+</select>
+</div>
+<button type="button" id="abrir-rapido" class="btn-primary quick-open">Lançar todos de uma vez</button>
+<div class="market-breakdown">
+<button type="button" class="market-row">
+<span class="market-row__name">Shopee</span>
+<span class="market-row__pairs">86 pares</span>
+<span class="market-row__caption">R$ 5.413,70 · Ads R$ 289,82 · Ticket/par R$ 62,95</span>
+<span class="market-row__budget budget--within">Dentro do teto por par</span>
+</button>
+<button type="button" class="market-row">
+<span class="market-row__name">Mercado Livre</span>
+<span class="market-row__pairs">110 pares</span>
+<span class="market-row__caption">R$ 7.375,50 · Ads R$ 389,40 · Ticket/par R$ 67,05</span>
+<span class="market-row__budget budget--within">Dentro do teto por par</span>
+</button>
+<button type="button" class="market-row">
+<span class="market-row__name">TikTok Shop</span>
+<span class="market-row__pairs">134 pares</span>
+<span class="market-row__caption">R$ 9.534,10 · Ads R$ 497,14 · Ticket/par R$ 71,15</span>
+<span class="market-row__budget budget--within">Dentro do teto por par</span>
+</button>
+</div>
+</section>
+<section class="panel metrics-panel" aria-labelledby="painel-titulo">
+<div class="metrics-heading">
+<h2 id="painel-titulo" class="panel-title" tabindex="-1">Mês de Referência: Dezembro 2026</h2>
+<span class="badge badge--current">Em andamento</span>
+</div>
+<p class="panel-context">Mês em andamento até 13/12, contra novembro de 2026 proporcional a 13 dos 30 dias (≈).</p>
+<hr class="divider"/>
+<dl class="metrics" style="--metric-columns:3;--metric-value-size:32px" data-variation-layout="stacked">
+<div class="metric" data-metric="true">
+<dt class="metric__label">
+<span>Pares vendidos</span>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_5sli9_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como é calculado: Pares vendidos</span>
+</button>
+</dt>
+<dd class="metric__value-group">
+<span data-metric-value="true" class="metric__value metric__value--mint">
+<span class="animated-value" data-final-value="330">
+<span class="animated-value__measure" aria-hidden="true">330</span>
+<span class="animated-value__visual" aria-hidden="true">330</span>
+<span class="sr-only">330</span>
+</span>
+</span>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +0,1% vs novembro de 2026 proporcional a 13 dos 30 dias. Melhorou. Conta: 761 pares ÷ 30 × 13 dias = 330 pares; (330 − 330) ÷ 330 = +0,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ +0,1%</span>
+<span class="sr-only">Estimativa. Alta +0,1% vs novembro de 2026 proporcional a 13 dos 30 dias. Melhorou.</span>
+</span>
+</dd>
+<dd class="metric__caption">No mês</dd>
+<dd>
+<div id="_R_5sli9_" role="status">
+</div>
+</dd>
+</div>
+<div class="metric" data-metric="true">
+<dt class="metric__label">
+<span>Faturamento</span>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_9sli9_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como é calculado: Faturamento</span>
+</button>
+</dt>
+<dd class="metric__value-group">
+<span data-metric-value="true" class="metric__value metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 22.323,30">
+<span class="animated-value__measure" aria-hidden="true">R$ 22.323,30</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 22.323,30</span>
+<span class="sr-only">R$ 22.323,30</span>
+</span>
+</span>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +1,8% vs novembro de 2026 proporcional a 13 dos 30 dias. Melhorou. Conta: R$ 50.619,30 ÷ 30 × 13 dias = R$ 21.935,03; (R$ 22.323,30 − R$ 21.935,03) ÷ R$ 21.935,03 = +1,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ +1,8%</span>
+<span class="sr-only">Estimativa. Alta +1,8% vs novembro de 2026 proporcional a 13 dos 30 dias. Melhorou.</span>
+</span>
+</dd>
+<dd class="metric__caption">No mês<span class="metric__daily" data-daily-metric="revenue">
+<span>Média/dia</span>
+<strong>
+<span class="animated-value" data-final-value="R$ 1.717,18">
+<span class="animated-value__measure" aria-hidden="true">R$ 1.717,18</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 1.717,18</span>
+<span class="sr-only">R$ 1.717,18</span>
+</span>
+</strong>
+</span>
+<span class="metric__daily metric__ticket" data-ticket-per-pair="true">
+<span>Ticket médio por par</span>
+<strong>
+<span class="animated-value" data-final-value="R$ 67,65">
+<span class="animated-value__measure" aria-hidden="true">R$ 67,65</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 67,65</span>
+<span class="sr-only">R$ 67,65</span>
+</span>
+</strong>
+</span>
+</dd>
+<dd>
+<div id="_R_9sli9_" role="status">
+</div>
+</dd>
+</div>
+<div class="metric" data-metric="true">
+<dt class="metric__label">
+<span>Pares/dia</span>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_dsli9_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como é calculado: Pares/dia</span>
+</button>
+</dt>
+<dd class="metric__value-group">
+<span data-metric-value="true" class="metric__value metric__value--mint">
+<span class="animated-value" data-final-value="25,4">
+<span class="animated-value__measure" aria-hidden="true">25,4</span>
+<span class="animated-value__visual" aria-hidden="true">25,4</span>
+<span class="sr-only">25,4</span>
+</span>
+</span>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +0,1% vs novembro de 2026. Melhorou. Conta: (25,38 − 25,37) ÷ 25,37 = +0,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+0,1%</span>
+<span class="sr-only">Alta +0,1% vs novembro de 2026. Melhorou.</span>
+</span>
+</dd>
+<dd class="metric__caption">Pares ÷ 13 dias (até 13/12)</dd>
+<dd>
+<div id="_R_dsli9_" role="status">
+</div>
+</dd>
+</div>
+<div class="metric" data-metric="true">
+<dt class="metric__label">
+<span>Gasto em Ads</span>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_hsli9_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como é calculado: Gasto em Ads</span>
+</button>
+</dt>
+<dd class="metric__value-group">
+<span data-metric-value="true" class="metric__value metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 1.176,36">
+<span class="animated-value__measure" aria-hidden="true">R$ 1.176,36</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 1.176,36</span>
+<span class="sr-only">R$ 1.176,36</span>
+</span>
+</span>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -7,6% vs novembro de 2026 proporcional a 13 dos 30 dias. Gastou menos e faturou igual ou mais. Conta: R$ 2.937,87 ÷ 30 × 13 dias = R$ 1.273,08; (R$ 1.176,36 − R$ 1.273,08) ÷ R$ 1.273,08 = -7,6%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ -7,6%</span>
+<span class="sr-only">Estimativa. Queda -7,6% vs novembro de 2026 proporcional a 13 dos 30 dias. Gastou menos e faturou igual ou mais.</span>
+</span>
+<span class="metric__reason variation--favorable" aria-hidden="true">gastou menos e faturou igual ou mais</span>
+</dd>
+<dd class="metric__caption">No mês<span class="metric__daily" data-daily-metric="ads">
+<span>Média/dia</span>
+<strong>
+<span class="animated-value" data-final-value="R$ 90,49">
+<span class="animated-value__measure" aria-hidden="true">R$ 90,49</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 90,49</span>
+<span class="sr-only">R$ 90,49</span>
+</span>
+</strong>
+</span>
+</dd>
+<dd>
+<div id="_R_hsli9_" role="status">
+</div>
+</dd>
+</div>
+<div class="metric" data-metric="true">
+<dt class="metric__label">
+<span>Retorno s/ Ads</span>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_lsli9_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como é calculado: Retorno s/ Ads</span>
+</button>
+</dt>
+<dd class="metric__value-group">
+<span data-metric-value="true" class="metric__value metric__value--lavender">
+<span class="animated-value" data-final-value="18,98x">
+<span class="animated-value__measure" aria-hidden="true">18,98x</span>
+<span class="animated-value__visual" aria-hidden="true">18,98x</span>
+<span class="sr-only">18,98x</span>
+</span>
+<small class="metric__share" title="Ads em % do faturamento">(5,3%)</small>
+</span>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +10,1% vs novembro de 2026. Melhorou. Conta: (18,98x − 17,23x) ÷ 17,23x = +10,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+10,1%</span>
+<span class="sr-only">Alta +10,1% vs novembro de 2026. Melhorou.</span>
+</span>
+</dd>
+<dd class="metric__caption">Faturamento ÷ Ads</dd>
+<dd>
+<div id="_R_lsli9_" role="status">
+</div>
+</dd>
+</div>
+<div class="metric" data-metric="true">
+<dt class="metric__label">
+<span>Ads por par</span>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_psli9_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como é calculado: Ads por par</span>
+</button>
+</dt>
+<dd class="metric__value-group">
+<span data-metric-value="true" class="metric__value metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 3,56">
+<span class="animated-value__measure" aria-hidden="true">R$ 3,56</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 3,56</span>
+<span class="sr-only">R$ 3,56</span>
+</span>
+</span>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -7,7% vs novembro de 2026. Melhorou. Conta: (R$ 3,56 − R$ 3,86) ÷ R$ 3,86 = -7,7%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,7%</span>
+<span class="sr-only">Queda -7,7% vs novembro de 2026. Melhorou.</span>
+</span>
+</dd>
+<dd class="metric__caption">Gasto em Ads ÷ pares</dd>
+<dd>
+<div id="_R_psli9_" role="status">
+</div>
+</dd>
+</div>
+</dl>
+<section class="projection" aria-labelledby="_R_24li9_">
+<div class="projection__heading">
+<div class="help-row">
+<h3 id="_R_24li9_">Projeção para 31/12</h3>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_9e4li9_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como a projeção é calculada</span>
+</button>
+<p id="_R_9e4li9_" class="help-note__text" hidden="">
+<span class="help-math">Pares vendidos: 330 pares ÷ 13 × 31 dias = 787 pares</span>
+<span class="help-math">Faturamento: R$ 22.323,30 ÷ 13 × 31 dias = R$ 53.232,48</span>
+<span class="help-math">Gasto em Ads: R$ 1.176,36 ÷ 13 × 31 dias = R$ 2.805,17</span>Estimativa se o ritmo até 13/12 continuar. Atualiza ao salvar.</p>
+</div>
+<span>13 de 31 dias encerrados</span>
+</div>
+<div class="projection__grid">
+<div class="projection__metric" data-projection-metric="pairs">
+<h4>Pares vendidos</h4>
+<p class="projection__value metric__value--mint">
+<span class="sr-only">Estimativa de fechamento: </span>
+<span class="animated-value" data-final-value="787">
+<span class="animated-value__measure" aria-hidden="true">787</span>
+<span class="animated-value__visual" aria-hidden="true">787</span>
+<span class="sr-only">787</span>
+</span>
+</p>
+<p class="projection__daily">25,4 pares/dia</p>
+<dl class="projection__comparisons">
+<dt>Ritmo vs Nov/2026</dt>
+<dd>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +0,1% vs Nov/2026. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+0,1%</span>
+<span class="sr-only">Alta +0,1% vs Nov/2026. Melhorou.</span>
+</span>
+</dd>
+<dt>vs histórico <span>(23 meses)</span>
+</dt>
+<dd>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +3,5% vs histórico. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+3,5%</span>
+<span class="sr-only">Alta +3,5% vs histórico. Melhorou.</span>
+</span>
+</dd>
+</dl>
+</div>
+<div class="projection__metric" data-projection-metric="revenue">
+<h4>Faturamento</h4>
+<p class="projection__value metric__value--lavender">
+<span class="sr-only">Estimativa de fechamento: </span>
+<span class="animated-value" data-final-value="R$ 53.232,48">
+<span class="animated-value__measure" aria-hidden="true">R$ 53.232,48</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 53.232,48</span>
+<span class="sr-only">R$ 53.232,48</span>
+</span>
+</p>
+<p class="projection__daily">R$ 1.717,18/dia</p>
+<dl class="projection__comparisons">
+<dt>Ritmo vs Nov/2026</dt>
+<dd>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +1,8% vs Nov/2026. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+1,8%</span>
+<span class="sr-only">Alta +1,8% vs Nov/2026. Melhorou.</span>
+</span>
+</dd>
+<dt>vs histórico <span>(23 meses)</span>
+</dt>
+<dd>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +5,0% vs histórico. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+5,0%</span>
+<span class="sr-only">Alta +5,0% vs histórico. Melhorou.</span>
+</span>
+</dd>
+</dl>
+</div>
+<div class="projection__metric" data-projection-metric="ads">
+<h4>Gasto em Ads</h4>
+<p class="projection__value metric__value--lavender">
+<span class="sr-only">Estimativa de fechamento: </span>
+<span class="animated-value" data-final-value="R$ 2.805,17">
+<span class="animated-value__measure" aria-hidden="true">R$ 2.805,17</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 2.805,17</span>
+<span class="sr-only">R$ 2.805,17</span>
+</span>
+</p>
+<p class="projection__daily">R$ 90,49/dia</p>
+<dl class="projection__comparisons">
+<dt>Ritmo vs Nov/2026</dt>
+<dd>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -7,6% vs Nov/2026. Gastou menos e faturou igual ou mais. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,6%</span>
+<span class="sr-only">Queda -7,6% vs Nov/2026. Gastou menos e faturou igual ou mais.</span>
+</span>
+</dd>
+<dt>vs histórico <span>(23 meses)</span>
+</dt>
+<dd>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -4,6% vs histórico. Gastou menos e faturou igual ou mais. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-4,6%</span>
+<span class="sr-only">Queda -4,6% vs histórico. Gastou menos e faturou igual ou mais.</span>
+</span>
+</dd>
+</dl>
+</div>
+</div>
+<details class="projection__help">
+<summary>Entenda a projeção e as comparações</summary>
+<p>Projeção = total salvo ÷ 13 dias até a data de corte × 31 dias do mês. Os totais valem do dia 1 até 13/12. A estimativa não considera sazonalidade nem garante o resultado.</p>
+<p>Os percentuais comparam médias por dia, para meses de durações diferentes serem comparáveis. Meses salvos só até uma data de corte usam os dias salvos. No faturamento e nos pares, positivo significa ritmo acima da base e negativo, abaixo. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.</p>
+<p>Histórico = totais dos 23 meses anteriores salvos deste cliente ÷ 699 dias. Inclui Nov/2026 se estiver salvo; lacunas e meses futuros ficam de fora.</p>
+<p>O traço (—) indica ausência de base ou base zero. A projeção é informativa e não altera os totais do histórico.</p>
+</details>
+</section>
+<section class="ads-budget" aria-labelledby="limite-ads-titulo">
+<div class="ads-budget__heading">
+<h3 id="limite-ads-titulo">Limite de Ads</h3>
+<form class="ads-target" data-unsaved="false" noValidate="">
+<label for="teto-unidade">Unidade do teto</label>
+<select id="teto-unidade" class="control">
+<option value="pair" selected="">R$/par</option>
+<option value="percent">% do faturamento</option>
+</select>
+<label for="teto-por-par" class="sr-only">Valor do teto</label>
+<div class="ads-target__field">
+<span aria-hidden="true">R$</span>
+<input id="teto-por-par" class="control" type="text" inputMode="decimal" placeholder="Sem teto" aria-describedby="teto-escopo" value="5,00"/>
+</div>
+<button type="submit" class="btn-secondary btn-compact">Aplicar</button>
+</form>
+</div>
+<p id="teto-escopo" class="ads-budget__note">Padrão deste mês. Tetos específicos por marketplace têm prioridade.<button class="budget-reset" type="button">Remover teto</button>
+</p>
+<div class="ads-budget__consumption">
+<label for="teto-consumo">75,3% do teto consumido</label>
+<progress id="teto-consumo" max="1000" value="753">
+</progress>
+</div>
+<div class="ads-budget__grid">
+<div>
+<h4>Teto até agora</h4>
+<p class="ads-budget__value" data-budget="allowed">
+<span class="animated-value" data-final-value="R$ 1.562,00">
+<span class="animated-value__measure" aria-hidden="true">R$ 1.562,00</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 1.562,00</span>
+<span class="sr-only">R$ 1.562,00</span>
+</span>
+</p>
+<p class="ads-budget__caption">Sobre os lançamentos realizados</p>
+</div>
+<div>
+<h4>Saldo até agora</h4>
+<p class="ads-budget__value budget--within" data-budget="balance">
+<span class="animated-value" data-final-value="R$ 385,64">
+<span class="animated-value__measure" aria-hidden="true">R$ 385,64</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 385,64</span>
+<span class="sr-only">R$ 385,64</span>
+</span>
+</p>
+<p class="ads-budget__caption">R$ 1.176,36 já gastos em Ads</p>
+</div>
+<div>
+<h4>Ainda cabe no mês <span class="ads-budget__estimated">estimado</span>
+</h4>
+<p class="ads-budget__value metric__value--mint" data-budget="remaining">
+<span class="animated-value" data-final-value="R$ 2.548,40">
+<span class="animated-value__measure" aria-hidden="true">R$ 2.548,40</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 2.548,40</span>
+<span class="sr-only">R$ 2.548,40</span>
+</span>
+</p>
+<p class="ads-budget__caption">R$ 141,57/dia nos 18 dias restantes<span class="ads-budget__conditional">Depende de manter a projeção de vendas.</span>
+</p>
+</div>
+</div>
+<p class="ads-budget__outlook">Teto de Ads no fechamento: <strong>R$ 3.724,76</strong>. O gasto projetado está dentro desse teto.</p>
+<details class="projection__help ads-budget__help">
+<summary>Como usar este limite</summary>
+<p class="help-math">Saldo: R$ 1.562,00 de teto − R$ 1.176,36 de Ads = R$ 385,64</p>
+<p class="help-math">Ainda cabe: R$ 3.724,76 de teto projetado − R$ 1.176,36 de Ads = R$ 2.548,40</p>
+<p>O teto usa os pares vendidos ou o faturamento realizado, conforme a unidade de cada marketplace. O saldo desconta o Ads já gasto. Estar abaixo do teto não significa que você deva gastar a diferença.</p>
+<p>Ainda cabe no mês = teto calculado pela projeção − Ads já gasto, com mínimo de zero. Cada marketplace é projetado pela própria data de corte e, na visão geral, somamos os limites. Tetos e saldos são arredondados para baixo no centavo, uma única vez.</p>
+<p>A verba estimada depende de manter o ritmo de vendas até a data de corte informada. Ela não é verba já disponível: reavalie os acumulados ao longo do mês. O valor não representa lucro nem custo total do produto.</p>
+</details>
+</section>
+</section>
+</div>
+<section class="panel trend-panel" aria-labelledby="_R_pi9_">
+<div class="trend-heading">
+<div class="help-row">
+<h2 id="_R_pi9_" class="panel-title">Faturamento e eficiência de Ads</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_i6pi9_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como ler o gráfico de faturamento e Ads</span>
+</button>
+<p id="_R_i6pi9_" class="help-note__text" hidden="">As barras mostram o volume de cada mês e a parte hachurada é a projeção do mês em andamento pelo ritmo atual. A linha de cima mostra a eficiência, com escala própria. A tracejada é o teto de Ads configurado. Passe o mouse para ler cada mês; clique para travar um mês no rodapé e clique de novo para soltar. No teclado, use as setas, Enter e Esc. No ticket médio a escala da linha não começa no zero. Com o ano anterior ligado, a barra só de contorno é o mesmo mês do ano passado; no mês em andamento ela conta os mesmos dias.</p>
+</div>
+<div class="trend-extras">
+<label class="check-option">
+<input type="checkbox"/>Comparar ano anterior (YoY)</label>
+<label class="check-option">
+<input type="checkbox"/>Média do período</label>
+</div>
+</div>
+<div class="trend-insight">
+<p>Nos últimos 11 meses fechados, o faturamento cresceu +1,7% vs. o período anterior, com pico em Abr/2026 e nenhum mês acima do teto de R$ 5,00/par.</p>
+<button type="button" class="btn-ghost trend-insight__copy" aria-live="polite">Copiar</button>
+</div>
+<div class="trend-controls control-layer">
+<div class="trend-options">
+<span id="_R_2epi9_" class="trend-options__name">
+<i class="trend-key trend-key--bar" aria-hidden="true">
+</i>Barras</span>
+<div class="segmented segmented--compact" role="group" aria-labelledby="_R_2epi9_">
+<button type="button" class="segmented__item" aria-pressed="true">Faturamento</button>
+<button type="button" class="segmented__item" aria-pressed="false">Pares vendidos</button>
+<button type="button" class="segmented__item" aria-pressed="false">Gasto em Ads</button>
+<button type="button" class="segmented__item" aria-pressed="false">Ticket médio</button>
+</div>
+</div>
+<div class="trend-options">
+<span id="_R_4epi9_" class="trend-options__name">
+<i class="trend-key trend-key--line" aria-hidden="true">
+</i>Linha</span>
+<div class="segmented segmented--compact" role="group" aria-labelledby="_R_4epi9_">
+<button type="button" class="segmented__item" aria-pressed="true">Ads por par</button>
+<button type="button" class="segmented__item" aria-pressed="false">Ads em %</button>
+<button type="button" class="segmented__item" aria-pressed="false">Retorno s/ Ads</button>
+<button type="button" class="segmented__item" aria-pressed="false">Ticket médio</button>
+<button type="button" class="segmented__item" aria-pressed="false">Ocultar</button>
+</div>
+</div>
+</div>
+<div class="trend-wrap">
+<svg class="trend-chart" role="group" viewBox="0 0 1000 306" style="min-width:760px" aria-label="Faturamento e Ads por par de Loja Alfa · Todos os marketplaces, Jan/2026 a Dez/2026">
+<defs>
+<pattern id="_R_ipi9_" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+<line class="trend-hatch" x1="0" y1="0" x2="0" y2="6">
+</line>
+</pattern>
+<clipPath id="_R_ipi9H1_">
+<rect x="-73.16666666666667" y="0" width="146.33333333333334" height="266">
+</rect>
+</clipPath>
+</defs>
+<line class="trend-axis" x1="12" x2="890" y1="98" y2="98">
+</line>
+<g class="trend-month" style="transform:translate(48.58px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Jan/2026, Faturamento R$ 51.860,30, Ads por par R$ 3,57">
+<rect class="trend-hit" x="-36.583333333333336" y="0" width="73.16666666666667" height="306">
+</rect>
+<rect class="trend-column" x="-35.083333333333336" y="2" width="70.16666666666667" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_ipi9H1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:157.01px;--bar-height:112.99px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Jan</text>
+<text class="trend-year" y="300" text-anchor="middle">2026</text>
+</g>
+<g class="trend-month" style="transform:translate(121.75px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Fev/2026, Faturamento R$ 49.611,70, Ads por par R$ 3,83">
+<rect class="trend-hit" x="-36.583333333333336" y="0" width="73.16666666666667" height="306">
+</rect>
+<rect class="trend-column" x="-35.083333333333336" y="2" width="70.16666666666667" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_ipi9H1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:161.74px;--bar-height:108.26px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Fev</text>
+</g>
+<g class="trend-month" style="transform:translate(194.92px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Mar/2026, Faturamento R$ 47.916,80, Ads por par R$ 4,12">
+<rect class="trend-hit" x="-36.583333333333336" y="0" width="73.16666666666667" height="306">
+</rect>
+<rect class="trend-column" x="-35.083333333333336" y="2" width="70.16666666666667" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_ipi9H1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:165.30px;--bar-height:104.70px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Mar</text>
+</g>
+<g class="trend-month" style="transform:translate(268.08px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Abr/2026, Faturamento R$ 54.244,60, Ads por par R$ 4,41">
+<rect class="trend-hit" x="-36.583333333333336" y="0" width="73.16666666666667" height="306">
+</rect>
+<rect class="trend-column" x="-35.083333333333336" y="2" width="70.16666666666667" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_ipi9H1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:152.00px;--bar-height:118.00px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Abr</text>
+</g>
+<g class="trend-month" style="transform:translate(341.25px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Mai/2026, Faturamento R$ 53.182,85, Ads por par R$ 3,56">
+<rect class="trend-hit" x="-36.583333333333336" y="0" width="73.16666666666667" height="306">
+</rect>
+<rect class="trend-column" x="-35.083333333333336" y="2" width="70.16666666666667" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_ipi9H1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:154.23px;--bar-height:115.77px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Mai</text>
+</g>
+<g class="trend-month" style="transform:translate(414.42px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Jun/2026, Faturamento R$ 50.952,80, Ads por par R$ 3,39">
+<rect class="trend-hit" x="-36.583333333333336" y="0" width="73.16666666666667" height="306">
+</rect>
+<rect class="trend-column" x="-35.083333333333336" y="2" width="70.16666666666667" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_ipi9H1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:158.92px;--bar-height:111.08px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Jun</text>
+</g>
+<g class="trend-month" style="transform:translate(487.58px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Jul/2026, Faturamento R$ 49.276,45, Ads por par R$ 3,68">
+<rect class="trend-hit" x="-36.583333333333336" y="0" width="73.16666666666667" height="306">
+</rect>
+<rect class="trend-column" x="-35.083333333333336" y="2" width="70.16666666666667" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_ipi9H1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:162.44px;--bar-height:107.56px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Jul</text>
+</g>
+<g class="trend-month" style="transform:translate(560.75px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Ago/2026, Faturamento R$ 48.153,80, Ads por par R$ 4,01">
+<rect class="trend-hit" x="-36.583333333333336" y="0" width="73.16666666666667" height="306">
+</rect>
+<rect class="trend-column" x="-35.083333333333336" y="2" width="70.16666666666667" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_ipi9H1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:164.80px;--bar-height:105.20px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Ago</text>
+</g>
+<g class="trend-month" style="transform:translate(633.92px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Set/2026, Faturamento R$ 44.674,60, Ads por par R$ 4,26">
+<rect class="trend-hit" x="-36.583333333333336" y="0" width="73.16666666666667" height="306">
+</rect>
+<rect class="trend-column" x="-35.083333333333336" y="2" width="70.16666666666667" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_ipi9H1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:172.11px;--bar-height:97.89px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Set</text>
+</g>
+<g class="trend-month" style="transform:translate(707.08px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Out/2026, Faturamento R$ 52.277,10, Ads por par R$ 4,10">
+<rect class="trend-hit" x="-36.583333333333336" y="0" width="73.16666666666667" height="306">
+</rect>
+<rect class="trend-column" x="-35.083333333333336" y="2" width="70.16666666666667" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_ipi9H1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:156.13px;--bar-height:113.87px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Out</text>
+</g>
+<g class="trend-month" style="transform:translate(780.25px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Nov/2026, Faturamento R$ 50.619,30, Ads por par R$ 3,86">
+<rect class="trend-hit" x="-36.583333333333336" y="0" width="73.16666666666667" height="306">
+</rect>
+<rect class="trend-column" x="-35.083333333333336" y="2" width="70.16666666666667" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_ipi9H1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:159.62px;--bar-height:110.38px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Nov</text>
+</g>
+<g class="trend-month trend-month--detail" style="transform:translate(853.42px, 0.00px)" role="button" tabindex="0" aria-pressed="false" aria-label="Dez/2026, Faturamento R$ 22.323,30, Ads por par R$ 3,56, mês em andamento">
+<rect class="trend-hit" x="-36.583333333333336" y="0" width="73.16666666666667" height="306">
+</rect>
+<rect class="trend-column" x="-35.083333333333336" y="2" width="70.16666666666667" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_ipi9H1_)">
+<rect class="trend-projection" rx="4" fill="url(#_R_ipi9_)" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:154.13px;--bar-height:68.96px">
+</rect>
+<rect class="trend-bar trend-bar--partial" rx="4" style="--bar-x:-19.76px;--bar-width:39.51px;--bar-y:219.09px;--bar-height:50.91px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Dez</text>
+</g>
+<g class="trend-overlay" aria-hidden="true">
+<line class="trend-axis" x1="12" x2="890" y1="266" y2="266">
+</line>
+<g class="trend-ceiling" style="transform:translate(0.00px, 36.89px)">
+<line x1="12" x2="894">
+</line>
+<text x="899" y="-3">Teto </text>
+<text x="899" y="12">R$ 5,00</text>
+</g>
+<path class="trend-line" pathLength="1" d="M48.58 54.33 L121.75 51.16 L194.92 47.62 L268.08 44.06 L341.25 54.50 L414.42 56.54 L487.58 53.00 L560.75 49.04 L633.92 45.92 L707.08 47.88 L780.25 50.82 L853.42 54.43" style="d:path(&quot;M48.58 54.33 L121.75 51.16 L194.92 47.62 L268.08 44.06 L341.25 54.50 L414.42 56.54 L487.58 53.00 L560.75 49.04 L633.92 45.92 L707.08 47.88 L780.25 50.82 L853.42 54.43&quot;)">
+</path>
+<circle r="1" style="transform:translate(48.58px, 54.33px);r:4px" class="trend-point trend-point--within">
+</circle>
+<circle r="1" style="transform:translate(121.75px, 51.16px);r:4px" class="trend-point trend-point--within">
+</circle>
+<circle r="1" style="transform:translate(194.92px, 47.62px);r:4px" class="trend-point trend-point--within">
+</circle>
+<circle r="1" style="transform:translate(268.08px, 44.06px);r:4px" class="trend-point trend-point--within">
+</circle>
+<circle r="1" style="transform:translate(341.25px, 54.50px);r:4px" class="trend-point trend-point--within">
+</circle>
+<circle r="1" style="transform:translate(414.42px, 56.54px);r:4px" class="trend-point trend-point--within">
+</circle>
+<circle r="1" style="transform:translate(487.58px, 53.00px);r:4px" class="trend-point trend-point--within">
+</circle>
+<circle r="1" style="transform:translate(560.75px, 49.04px);r:4px" class="trend-point trend-point--within">
+</circle>
+<circle r="1" style="transform:translate(633.92px, 45.92px);r:4px" class="trend-point trend-point--within">
+</circle>
+<circle r="1" style="transform:translate(707.08px, 47.88px);r:4px" class="trend-point trend-point--within">
+</circle>
+<circle r="1" style="transform:translate(780.25px, 50.82px);r:4px" class="trend-point trend-point--within">
+</circle>
+<circle r="1" style="transform:translate(853.42px, 54.43px);r:5.5px" class="trend-point trend-point--within">
+</circle>
+<g class="trend-label" style="transform:translate(853.42px, 62.43px)">
+<rect class="trend-halo" x="-28.83000000000004" width="57.66000000000008" height="16.999999999999993" rx="4">
+</rect>
+<text class="trend-value" y="12.499999999999993" text-anchor="middle">R$ 3,56</text>
+</g>
+<g class="trend-readout" style="transform:translate(838.97px, 136.00px)">
+<rect x="-51.03" y="-10.5" width="102.06" height="21" rx="5">
+</rect>
+<text class="trend-value" y="4.5" text-anchor="middle">R$ 22.323,30</text>
+</g>
+</g>
+</svg>
+</div>
+<ul class="trend-legend">
+<li>
+<i class="trend-key trend-key--projection" aria-hidden="true">
+</i>Projeção do mês em andamento</li>
+</ul>
+<div class="trend-detail">
+<div class="trend-detail__head">
+<p>
+<strong>Dez/2026</strong> <span class="trend-detail__state">em andamento</span>
+<span title="R$ 22.323,30 ÷ 13 × 31 dias = R$ 53.232,48">fecha em <b>≈ R$ 53.232,48</b> no ritmo atual</span>
+</p>
+</div>
+<p class="trend-detail__changes">
+<span>Faturamento:</span>
+<span title="Um dos meses é parcial: Nov/2026 entra reduzido aos mesmos dias. (R$ 22.323,30 − R$ 21.935,03) ÷ R$ 21.935,03 = +1,8%">
+<b class="variation--favorable">≈ +1,8%</b> vs Nov/2026</span>
+<span title="Um dos meses é parcial: Dez/2025 entra reduzido aos mesmos dias. (R$ 22.323,30 − R$ 22.200,90) ÷ R$ 22.200,90 = +0,6%">
+<b class="variation--favorable">≈ +0,6%</b> vs Dez/2025</span>
+</p>
+<dl class="trend-detail__values">
+<div>
+<dt>Faturamento</dt>
+<dd>R$ 22.323,30</dd>
+</div>
+<div>
+<dt>Pares vendidos</dt>
+<dd>330</dd>
+</div>
+<div>
+<dt>Ticket médio</dt>
+<dd>R$ 67,65</dd>
+</div>
+<div>
+<dt>Gasto em Ads</dt>
+<dd>R$ 1.176,36</dd>
+</div>
+<div>
+<dt>Ads em %</dt>
+<dd>5,3%</dd>
+</div>
+<div>
+<dt>Ads por par</dt>
+<dd>R$ 3,56</dd>
+</div>
+<div>
+<dt>Retorno s/ Ads</dt>
+<dd>18,98x</dd>
+</div>
+</dl>
+</div>
+<div class="trend-records" role="group" aria-label="Recordes e extremos do período">
+<button type="button" class="trend-record" aria-pressed="false">
+<span class="trend-record__label">Maior faturamento </span>
+<strong>R$ 54.244,60</strong>
+<span>Abr/2026</span>
+</button>
+<button type="button" class="trend-record" aria-pressed="false">
+<span class="trend-record__label">Menor faturamento </span>
+<strong>R$ 44.674,60</strong>
+<span>Set/2026</span>
+</button>
+<button type="button" class="trend-record" aria-pressed="false">
+<span class="trend-record__label">Menor Ads/par <small>mais eficiente</small>
+</span>
+<strong>R$ 3,39</strong>
+<span>Jun/2026</span>
+</button>
+<button type="button" class="trend-record" aria-pressed="false">
+<span class="trend-record__label">Maior Ads/par <small>mais caro</small>
+</span>
+<strong>R$ 4,41</strong>
+<span>Abr/2026</span>
+</button>
+</div>
+</section>
+<div class="window-links" role="group" aria-label="Ver Loja Alfa no Consolidado">
+<span>Ver Loja Alfa no Consolidado:</span>
+<button type="button" class="btn-ghost">3 meses</button>
+<button type="button" class="btn-ghost">6 meses</button>
+<button type="button" class="btn-ghost">12 meses</button>
+</div>
+<section class="panel month-compare" aria-labelledby="_R_11i9_-titulo">
+<div class="help-row">
+<h2 id="_R_11i9_-titulo" class="panel-title">Comparar meses</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_171i9_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como ler a comparação entre meses</span>
+</button>
+<p id="_R_171i9_" class="help-note__text" hidden="">Faturamento é pares vezes ticket médio. O efeito volume é o quanto o faturamento mudou só por vender mais ou menos pares; o efeito ticket é o resto. Os dois somam a variação do faturamento. Variações abaixo de 2% contam como estável. Quando um dos lados é um mês em andamento, faturamento, pares e Ads comparam o ritmo diário (≈).</p>
+</div>
+<div class="month-compare__pick">
+<label for="_R_11i9_-a">Mês</label>
+<select id="_R_11i9_-a" class="control">
+<option value="2026-12" selected="">Dezembro / 2026</option>
+<option value="2026-11">Novembro / 2026</option>
+<option value="2026-10">Outubro / 2026</option>
+<option value="2026-09">Setembro / 2026</option>
+<option value="2026-08">Agosto / 2026</option>
+<option value="2026-07">Julho / 2026</option>
+<option value="2026-06">Junho / 2026</option>
+<option value="2026-05">Maio / 2026</option>
+<option value="2026-04">Abril / 2026</option>
+<option value="2026-03">Março / 2026</option>
+<option value="2026-02">Fevereiro / 2026</option>
+<option value="2026-01">Janeiro / 2026</option>
+<option value="2025-12">Dezembro / 2025</option>
+<option value="2025-11">Novembro / 2025</option>
+<option value="2025-10">Outubro / 2025</option>
+<option value="2025-09">Setembro / 2025</option>
+<option value="2025-08">Agosto / 2025</option>
+<option value="2025-07">Julho / 2025</option>
+<option value="2025-06">Junho / 2025</option>
+<option value="2025-05">Maio / 2025</option>
+<option value="2025-04">Abril / 2025</option>
+<option value="2025-03">Março / 2025</option>
+<option value="2025-02">Fevereiro / 2025</option>
+<option value="2025-01">Janeiro / 2025</option>
+</select>
+<label for="_R_11i9_-b">comparado com</label>
+<select id="_R_11i9_-b" class="control">
+<option value="anterior" selected="">Mês anterior (Nov/2026)</option>
+<option value="media3">Média dos 3 meses anteriores</option>
+<optgroup label="Outro mês">
+<option value="2026-11">Novembro / 2026</option>
+<option value="2026-10">Outubro / 2026</option>
+<option value="2026-09">Setembro / 2026</option>
+<option value="2026-08">Agosto / 2026</option>
+<option value="2026-07">Julho / 2026</option>
+<option value="2026-06">Junho / 2026</option>
+<option value="2026-05">Maio / 2026</option>
+<option value="2026-04">Abril / 2026</option>
+<option value="2026-03">Março / 2026</option>
+<option value="2026-02">Fevereiro / 2026</option>
+<option value="2026-01">Janeiro / 2026</option>
+<option value="2025-12">Dezembro / 2025</option>
+<option value="2025-11">Novembro / 2025</option>
+<option value="2025-10">Outubro / 2025</option>
+<option value="2025-09">Setembro / 2025</option>
+<option value="2025-08">Agosto / 2025</option>
+<option value="2025-07">Julho / 2025</option>
+<option value="2025-06">Junho / 2025</option>
+<option value="2025-05">Maio / 2025</option>
+<option value="2025-04">Abril / 2025</option>
+<option value="2025-03">Março / 2025</option>
+<option value="2025-02">Fevereiro / 2025</option>
+<option value="2025-01">Janeiro / 2025</option>
+</optgroup>
+</select>
+</div>
+<p class="month-compare__diagnosis" role="status">Pelo ritmo diário, faturamento estável (+1,8%): volume estável (+0,1% pares) e ticket médio estável (R$ 67,65), e a eficiência de Ads melhorou (-7,7% no Ads/par).</p>
+<div class="month-compare__body">
+<div class="month-compare__effects" role="img" aria-label="Efeito volume +0,1 p.p., efeito ticket +1,7 p.p., faturamento +1,8%">
+<div class="month-compare__effect" title="Efeito volume: +0,1 p.p. do faturamento">
+<span>Efeito volume</span>
+<div class="month-compare__track">
+<i class="month-compare__bar month-compare__bar--up" style="width:2.941176470588235%">
+</i>
+</div>
+<b class="variation variation--favorable">+0,1 p.p.</b>
+</div>
+<div class="month-compare__effect" title="Efeito ticket: +1,7 p.p. do faturamento">
+<span>Efeito ticket</span>
+<div class="month-compare__track">
+<i class="month-compare__bar month-compare__bar--up" style="width:50%">
+</i>
+</div>
+<b class="variation variation--favorable">+1,7 p.p.</b>
+</div>
+<p class="month-compare__sum">Somados: faturamento <strong class="variation variation--favorable">≈ +1,8%</strong>
+</p>
+</div>
+<div class="month-compare__scroll">
+<table class="month-compare__table">
+<thead>
+<tr>
+<th scope="col">Indicador</th>
+<th scope="col">Dez/2026</th>
+<th scope="col">Nov/2026</th>
+<th scope="col">Variação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Faturamento</th>
+<td>R$ 22.323,30</td>
+<td>R$ 50.619,30</td>
+<td>
+<span class="variation variation--favorable" title="Média por dia: (R$ 1.717,18 − R$ 1.687,31) ÷ R$ 1.687,31 = +1,8%">≈ +1,8%</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Pares vendidos</th>
+<td>330</td>
+<td>761</td>
+<td>
+<span class="variation variation--favorable" title="Média por dia: (25,38 − 25,37) ÷ 25,37 = +0,1%">≈ +0,1%</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Ticket médio por par</th>
+<td>R$ 67,65</td>
+<td>R$ 66,52</td>
+<td>
+<span class="variation variation--favorable" title="(R$ 67,65 − R$ 66,52) ÷ R$ 66,52 = +1,7%">+1,7%</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Gasto em Ads</th>
+<td>R$ 1.176,36</td>
+<td>R$ 2.937,87</td>
+<td>
+<span class="variation variation--neutral" title="Média por dia: (R$ 90,49 − R$ 97,93) ÷ R$ 97,93 = -7,6%">≈ -7,6%</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Ads por par</th>
+<td>R$ 3,56</td>
+<td>R$ 3,86</td>
+<td>
+<span class="variation variation--favorable" title="(R$ 3,56 − R$ 3,86) ÷ R$ 3,86 = -7,7%">-7,7%</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Ads sobre faturamento</th>
+<td>5,3%</td>
+<td>5,8%</td>
+<td>
+<span class="variation variation--favorable">-9,2%</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="panel channel-mix" aria-labelledby="_R_15i9_">
+<div class="help-row">
+<h2 id="_R_15i9_" class="panel-title">Mix de canais</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_175i9_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como ler o mix de canais</span>
+</button>
+<p id="_R_175i9_" class="help-note__text" hidden="">Cada canal tem duas barras: a parte dele no faturamento e a parte dele no gasto em Ads de Loja Alfa. Barra de Ads maior que a de faturamento quer dizer que o canal consome mais verba do que entrega. A variação compara o faturamento vs mês anterior; ≈ indica comparação pelo ritmo diário de um período parcial.</p>
+</div>
+<div class="channel-mix__scroll" role="region" aria-labelledby="_R_15i9_" tabindex="0">
+<table class="channel-mix__table">
+<thead>
+<tr>
+<th scope="col">Canal</th>
+<th scope="col">
+<span class="channel-mix__key channel-mix__key--revenue">
+</span>% do faturamento<span class="channel-mix__key channel-mix__key--ads">
+</span>% do gasto em Ads</th>
+<th scope="col" class="channel-mix__number">Ads s/ faturamento</th>
+<th scope="col" class="channel-mix__number">Retorno s/ Ads</th>
+<th scope="col" class="channel-mix__number">Faturamento vs mês anterior</th>
+</tr>
+</thead>
+<tbody>
+<tr title="TikTok Shop: faturamento R$ 9.534,10, Ads R$ 497,14">
+<th scope="row">
+<span class="channel-mix__name">TikTok Shop</span>
+</th>
+<td class="channel-mix__bars">
+<div class="channel-mix__bar">
+<span class="channel-mix__fill channel-mix__fill--revenue" style="width:calc(var(--mix-room) * 1.0000)">
+</span>
+<b>42,7%</b>
+<i>R$ 9.534,10</i>
+</div>
+<div class="channel-mix__bar">
+<span class="channel-mix__fill channel-mix__fill--ads" style="width:calc(var(--mix-room) * 0.9895)">
+</span>
+<b>42,3%</b>
+<i>R$ 497,14</i>
+</div>
+</td>
+<td class="channel-mix__number">5,2%</td>
+<td class="channel-mix__number">19,18x</td>
+<td class="channel-mix__number">
+<span class="variation variation--favorable" title="Média por dia: (R$ 733,39 − R$ 613,60) ÷ R$ 613,60 = +19,5%">▲ ≈ +19,5%</span>
+</td>
+</tr>
+<tr title="Mercado Livre: faturamento R$ 7.375,50, Ads R$ 389,40">
+<th scope="row">
+<span class="channel-mix__name">Mercado Livre</span>
+</th>
+<td class="channel-mix__bars">
+<div class="channel-mix__bar">
+<span class="channel-mix__fill channel-mix__fill--revenue" style="width:calc(var(--mix-room) * 0.7736)">
+</span>
+<b>33,0%</b>
+<i>R$ 7.375,50</i>
+</div>
+<div class="channel-mix__bar">
+<span class="channel-mix__fill channel-mix__fill--ads" style="width:calc(var(--mix-room) * 0.7751)">
+</span>
+<b>33,1%</b>
+<i>R$ 389,40</i>
+</div>
+</td>
+<td class="channel-mix__number">5,3%</td>
+<td class="channel-mix__number">18,94x</td>
+<td class="channel-mix__number">
+<span class="variation variation--favorable" title="Média por dia: (R$ 567,35 − R$ 460,23) ÷ R$ 460,23 = +23,3%">▲ ≈ +23,3%</span>
+</td>
+</tr>
+<tr title="Shopee: faturamento R$ 5.413,70, Ads R$ 289,82">
+<th scope="row">
+<span class="channel-mix__name">Shopee</span>
+</th>
+<td class="channel-mix__bars">
+<div class="channel-mix__bar">
+<span class="channel-mix__fill channel-mix__fill--revenue" style="width:calc(var(--mix-room) * 0.5678)">
+</span>
+<b>24,3%</b>
+<i>R$ 5.413,70</i>
+</div>
+<div class="channel-mix__bar">
+<span class="channel-mix__fill channel-mix__fill--ads" style="width:calc(var(--mix-room) * 0.5769)">
+</span>
+<b>24,6%</b>
+<i>R$ 289,82</i>
+</div>
+</td>
+<td class="channel-mix__number">5,4%</td>
+<td class="channel-mix__number">18,68x</td>
+<td class="channel-mix__number">
+<span class="variation variation--unfavorable" title="Média por dia: (R$ 416,44 − R$ 613,48) ÷ R$ 613,48 = -32,1%">▼ ≈ -32,1%</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="panel history-panel" aria-labelledby="historico-titulo">
+<div class="history-heading">
+<div class="history-heading-copy">
+<div class="help-row">
+<h2 id="historico-titulo" class="panel-title" tabindex="-1">Histórico Mensal</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_9b9i9_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como ler as variações do histórico</span>
+</button>
+<p id="_R_9b9i9_" class="help-note__text" hidden="">Variação em relação ao mês anterior. ≈ indica comparação pelo ritmo diário. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.</p>
+</div>
+</div>
+<div class="history-toolbar">
+<p class="history-client" title="Loja Alfa · Todos os marketplaces">Loja Alfa · Todos os marketplaces</p>
+<label class="history-sum-toggle">
+<input type="checkbox" role="switch" class="history-sum-switch"/>
+<span>Somar meses</span>
+</label>
+</div>
+</div>
+<span class="sr-only" role="status" aria-atomic="true">
+</span>
+<div class="table-scroll" role="region" aria-label="Tabela do histórico" tabindex="0">
+<table class="history-table">
+<caption class="sr-only">Meses deste cliente, do mais recente para o mais antigo. O mês aberto está destacado. Use o botão do mês para abri-lo no formulário. Excluir pede confirmação.</caption>
+<thead>
+<tr>
+<th scope="col" class="history-period-cell">Mês/Ano</th>
+<th scope="col">Pares vendidos</th>
+<th scope="col">Faturamento</th>
+<th scope="col">Gasto em Ads</th>
+<th scope="col">Retorno s/ Ads</th>
+<th scope="col">Ads por par</th>
+<th scope="col">Pares/dia</th>
+<th scope="col">
+<span class="sr-only">Ações</span>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr class="is-selected">
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-current="true" aria-label="Abrir dezembro de 2026 (Dez/2026), até 13/12">Dez/2026<span class="row-current-mark" aria-hidden="true">
+</span>
+<span class="row-cutoff" aria-hidden="true">até 13/12</span>
+</button>
+</th>
+<td>330<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +0,1% vs novembro de 2026. Melhorou. Conta: 761 pares ÷ 30 × 13 dias = 330 pares; (330 − 330) ÷ 330 = +0,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ +0,1%</span>
+<span class="sr-only">Estimativa. Alta +0,1% vs novembro de 2026. Melhorou.</span>
+</span>
+</td>
+<td>R$ 22.323,30<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +1,8% vs novembro de 2026. Melhorou. Conta: R$ 50.619,30 ÷ 30 × 13 dias = R$ 21.935,03; (R$ 22.323,30 − R$ 21.935,03) ÷ R$ 21.935,03 = +1,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ +1,8%</span>
+<span class="sr-only">Estimativa. Alta +1,8% vs novembro de 2026. Melhorou.</span>
+</span>
+</td>
+<td>R$ 1.176,36<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -7,6% vs novembro de 2026. Gastou menos e faturou igual ou mais. Conta: R$ 2.937,87 ÷ 30 × 13 dias = R$ 1.273,08; (R$ 1.176,36 − R$ 1.273,08) ÷ R$ 1.273,08 = -7,6%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ -7,6%</span>
+<span class="sr-only">Estimativa. Queda -7,6% vs novembro de 2026. Gastou menos e faturou igual ou mais.</span>
+</span>
+</td>
+<td>18,98x (5,3%)<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +10,1% vs novembro de 2026. Melhorou. Conta: (18,98x − 17,23x) ÷ 17,23x = +10,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+10,1%</span>
+<span class="sr-only">Alta +10,1% vs novembro de 2026. Melhorou.</span>
+</span>
+</td>
+<td>R$ 3,56<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -7,7% vs novembro de 2026. Melhorou. Conta: (R$ 3,56 − R$ 3,86) ÷ R$ 3,86 = -7,7%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,7%</span>
+<span class="sr-only">Queda -7,7% vs novembro de 2026. Melhorou.</span>
+</span>
+</td>
+<td>25,4<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +0,1% vs novembro de 2026. Melhorou. Conta: (25,38 − 25,37) ÷ 25,37 = +0,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+0,1%</span>
+<span class="sr-only">Alta +0,1% vs novembro de 2026. Melhorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir dezembro de 2026" title="Excluir Dez/2026">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir novembro de 2026 (Nov/2026)">Nov/2026</button>
+</th>
+<td>761<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,7% vs outubro de 2026. Piorou. Conta: (761 − 790) ÷ 790 = -3,7%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,7%</span>
+<span class="sr-only">Queda -3,7% vs outubro de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 50.619,30<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,2% vs outubro de 2026. Piorou. Conta: (R$ 50.619,30 − R$ 52.277,10) ÷ R$ 52.277,10 = -3,2%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,2%</span>
+<span class="sr-only">Queda -3,2% vs outubro de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.937,87<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -9,3% vs outubro de 2026. Gasto caiu mais que o faturamento. Conta: (R$ 2.937,87 − R$ 3.239,82) ÷ R$ 3.239,82 = -9,3%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-9,3%</span>
+<span class="sr-only">Queda -9,3% vs outubro de 2026. Gasto caiu mais que o faturamento.</span>
+</span>
+</td>
+<td>17,23x (5,8%)<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +6,8% vs outubro de 2026. Melhorou. Conta: (17,23x − 16,14x) ÷ 16,14x = +6,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+6,8%</span>
+<span class="sr-only">Alta +6,8% vs outubro de 2026. Melhorou.</span>
+</span>
+</td>
+<td>R$ 3,86<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -5,9% vs outubro de 2026. Melhorou. Conta: (R$ 3,86 − R$ 4,10) ÷ R$ 4,10 = -5,9%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-5,9%</span>
+<span class="sr-only">Queda -5,9% vs outubro de 2026. Melhorou.</span>
+</span>
+</td>
+<td>25,4<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -0,5% vs outubro de 2026. Piorou. Conta: (25,37 − 25,48) ÷ 25,48 = -0,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-0,5%</span>
+<span class="sr-only">Queda -0,5% vs outubro de 2026. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir novembro de 2026" title="Excluir Nov/2026">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir outubro de 2026 (Out/2026)">Out/2026</button>
+</th>
+<td>790<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +16,3% vs setembro de 2026. Melhorou. Conta: (790 − 679) ÷ 679 = +16,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+16,3%</span>
+<span class="sr-only">Alta +16,3% vs setembro de 2026. Melhorou.</span>
+</span>
+</td>
+<td>R$ 52.277,10<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +17,0% vs setembro de 2026. Melhorou. Conta: (R$ 52.277,10 − R$ 44.674,60) ÷ R$ 44.674,60 = +17,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+17,0%</span>
+<span class="sr-only">Alta +17,0% vs setembro de 2026. Melhorou.</span>
+</span>
+</td>
+<td>R$ 3.239,82<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +12,0% vs setembro de 2026. Faturamento subiu mais que o gasto. Conta: (R$ 3.239,82 − R$ 2.893,55) ÷ R$ 2.893,55 = +12,0%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+12,0%</span>
+<span class="sr-only">Alta +12,0% vs setembro de 2026. Faturamento subiu mais que o gasto.</span>
+</span>
+</td>
+<td>16,14x (6,2%)<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +4,5% vs setembro de 2026. Melhorou. Conta: (16,14x − 15,44x) ÷ 15,44x = +4,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+4,5%</span>
+<span class="sr-only">Alta +4,5% vs setembro de 2026. Melhorou.</span>
+</span>
+</td>
+<td>R$ 4,10<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -3,8% vs setembro de 2026. Melhorou. Conta: (R$ 4,10 − R$ 4,26) ÷ R$ 4,26 = -3,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,8%</span>
+<span class="sr-only">Queda -3,8% vs setembro de 2026. Melhorou.</span>
+</span>
+</td>
+<td>25,5<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +12,6% vs setembro de 2026. Melhorou. Conta: (25,48 − 22,63) ÷ 22,63 = +12,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+12,6%</span>
+<span class="sr-only">Alta +12,6% vs setembro de 2026. Melhorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir outubro de 2026" title="Excluir Out/2026">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir setembro de 2026 (Set/2026)">Set/2026</button>
+</th>
+<td>679<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -4,1% vs agosto de 2026. Piorou. Conta: (679 − 708) ÷ 708 = -4,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-4,1%</span>
+<span class="sr-only">Queda -4,1% vs agosto de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 44.674,60<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -7,2% vs agosto de 2026. Piorou. Conta: (R$ 44.674,60 − R$ 48.153,80) ÷ R$ 48.153,80 = -7,2%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,2%</span>
+<span class="sr-only">Queda -7,2% vs agosto de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.893,55<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +2,0% vs agosto de 2026. Gasto subiu e o faturamento caiu. Conta: (R$ 2.893,55 − R$ 2.835,86) ÷ R$ 2.835,86 = +2,0%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+2,0%</span>
+<span class="sr-only">Alta +2,0% vs agosto de 2026. Gasto subiu e o faturamento caiu.</span>
+</span>
+</td>
+<td>15,44x (6,5%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -9,1% vs agosto de 2026. Piorou. Conta: (15,44x − 16,98x) ÷ 16,98x = -9,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-9,1%</span>
+<span class="sr-only">Queda -9,1% vs agosto de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 4,26<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +6,4% vs agosto de 2026. Piorou. Conta: (R$ 4,26 − R$ 4,01) ÷ R$ 4,01 = +6,4%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+6,4%</span>
+<span class="sr-only">Alta +6,4% vs agosto de 2026. Piorou.</span>
+</span>
+</td>
+<td>22,6<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -0,9% vs agosto de 2026. Piorou. Conta: (22,63 − 22,84) ÷ 22,84 = -0,9%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-0,9%</span>
+<span class="sr-only">Queda -0,9% vs agosto de 2026. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir setembro de 2026" title="Excluir Set/2026">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir agosto de 2026 (Ago/2026)">Ago/2026</button>
+</th>
+<td>708<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,9% vs julho de 2026. Piorou. Conta: (708 − 737) ÷ 737 = -3,9%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,9%</span>
+<span class="sr-only">Queda -3,9% vs julho de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 48.153,80<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -2,3% vs julho de 2026. Piorou. Conta: (R$ 48.153,80 − R$ 49.276,45) ÷ R$ 49.276,45 = -2,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-2,3%</span>
+<span class="sr-only">Queda -2,3% vs julho de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.835,86<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +4,5% vs julho de 2026. Gasto subiu e o faturamento caiu. Conta: (R$ 2.835,86 − R$ 2.713,75) ÷ R$ 2.713,75 = +4,5%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+4,5%</span>
+<span class="sr-only">Alta +4,5% vs julho de 2026. Gasto subiu e o faturamento caiu.</span>
+</span>
+</td>
+<td>16,98x (5,9%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -6,5% vs julho de 2026. Piorou. Conta: (16,98x − 18,16x) ÷ 18,16x = -6,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-6,5%</span>
+<span class="sr-only">Queda -6,5% vs julho de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 4,01<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +8,8% vs julho de 2026. Piorou. Conta: (R$ 4,01 − R$ 3,68) ÷ R$ 3,68 = +8,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+8,8%</span>
+<span class="sr-only">Alta +8,8% vs julho de 2026. Piorou.</span>
+</span>
+</td>
+<td>22,8<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,9% vs julho de 2026. Piorou. Conta: (22,84 − 23,77) ÷ 23,77 = -3,9%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,9%</span>
+<span class="sr-only">Queda -3,9% vs julho de 2026. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir agosto de 2026" title="Excluir Ago/2026">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir julho de 2026 (Jul/2026)">Jul/2026</button>
+</th>
+<td>737<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,8% vs junho de 2026. Piorou. Conta: (737 − 766) ÷ 766 = -3,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,8%</span>
+<span class="sr-only">Queda -3,8% vs junho de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 49.276,45<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,3% vs junho de 2026. Piorou. Conta: (R$ 49.276,45 − R$ 50.952,80) ÷ R$ 50.952,80 = -3,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,3%</span>
+<span class="sr-only">Queda -3,3% vs junho de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.713,75<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +4,4% vs junho de 2026. Gasto subiu e o faturamento caiu. Conta: (R$ 2.713,75 − R$ 2.598,62) ÷ R$ 2.598,62 = +4,4%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+4,4%</span>
+<span class="sr-only">Alta +4,4% vs junho de 2026. Gasto subiu e o faturamento caiu.</span>
+</span>
+</td>
+<td>18,16x (5,5%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -7,4% vs junho de 2026. Piorou. Conta: (18,16x − 19,61x) ÷ 19,61x = -7,4%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,4%</span>
+<span class="sr-only">Queda -7,4% vs junho de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 3,68<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +8,5% vs junho de 2026. Piorou. Conta: (R$ 3,68 − R$ 3,39) ÷ R$ 3,39 = +8,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+8,5%</span>
+<span class="sr-only">Alta +8,5% vs junho de 2026. Piorou.</span>
+</span>
+</td>
+<td>23,8<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -6,9% vs junho de 2026. Piorou. Conta: (23,77 − 25,53) ÷ 25,53 = -6,9%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-6,9%</span>
+<span class="sr-only">Queda -6,9% vs junho de 2026. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir julho de 2026" title="Excluir Jul/2026">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir junho de 2026 (Jun/2026)">Jun/2026</button>
+</th>
+<td>766<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,6% vs maio de 2026. Piorou. Conta: (766 − 795) ÷ 795 = -3,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,6%</span>
+<span class="sr-only">Queda -3,6% vs maio de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 50.952,80<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -4,2% vs maio de 2026. Piorou. Conta: (R$ 50.952,80 − R$ 53.182,85) ÷ R$ 53.182,85 = -4,2%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-4,2%</span>
+<span class="sr-only">Queda -4,2% vs maio de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.598,62<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -8,2% vs maio de 2026. Gasto caiu mais que o faturamento. Conta: (R$ 2.598,62 − R$ 2.829,67) ÷ R$ 2.829,67 = -8,2%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-8,2%</span>
+<span class="sr-only">Queda -8,2% vs maio de 2026. Gasto caiu mais que o faturamento.</span>
+</span>
+</td>
+<td>19,61x (5,1%)<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +4,3% vs maio de 2026. Melhorou. Conta: (19,61x − 18,79x) ÷ 18,79x = +4,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+4,3%</span>
+<span class="sr-only">Alta +4,3% vs maio de 2026. Melhorou.</span>
+</span>
+</td>
+<td>R$ 3,39<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -4,7% vs maio de 2026. Melhorou. Conta: (R$ 3,39 − R$ 3,56) ÷ R$ 3,56 = -4,7%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-4,7%</span>
+<span class="sr-only">Queda -4,7% vs maio de 2026. Melhorou.</span>
+</span>
+</td>
+<td>25,5<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -0,4% vs maio de 2026. Piorou. Conta: (25,53 − 25,65) ÷ 25,65 = -0,4%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-0,4%</span>
+<span class="sr-only">Queda -0,4% vs maio de 2026. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir junho de 2026" title="Excluir Jun/2026">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir maio de 2026 (Mai/2026)">Mai/2026</button>
+</th>
+<td>795<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,5% vs abril de 2026. Piorou. Conta: (795 − 824) ÷ 824 = -3,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,5%</span>
+<span class="sr-only">Queda -3,5% vs abril de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 53.182,85<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -2,0% vs abril de 2026. Piorou. Conta: (R$ 53.182,85 − R$ 54.244,60) ÷ R$ 54.244,60 = -2,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-2,0%</span>
+<span class="sr-only">Queda -2,0% vs abril de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.829,67<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -22,2% vs abril de 2026. Gasto caiu mais que o faturamento. Conta: (R$ 2.829,67 − R$ 3.636,30) ÷ R$ 3.636,30 = -22,2%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-22,2%</span>
+<span class="sr-only">Queda -22,2% vs abril de 2026. Gasto caiu mais que o faturamento.</span>
+</span>
+</td>
+<td>18,79x (5,3%)<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +26,0% vs abril de 2026. Melhorou. Conta: (18,79x − 14,92x) ÷ 14,92x = +26,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+26,0%</span>
+<span class="sr-only">Alta +26,0% vs abril de 2026. Melhorou.</span>
+</span>
+</td>
+<td>R$ 3,56<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -19,3% vs abril de 2026. Melhorou. Conta: (R$ 3,56 − R$ 4,41) ÷ R$ 4,41 = -19,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-19,3%</span>
+<span class="sr-only">Queda -19,3% vs abril de 2026. Melhorou.</span>
+</span>
+</td>
+<td>25,6<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -6,6% vs abril de 2026. Piorou. Conta: (25,65 − 27,47) ÷ 27,47 = -6,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-6,6%</span>
+<span class="sr-only">Queda -6,6% vs abril de 2026. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir maio de 2026" title="Excluir Mai/2026">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir abril de 2026 (Abr/2026)">Abr/2026</button>
+</th>
+<td>824<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +15,6% vs março de 2026. Melhorou. Conta: (824 − 713) ÷ 713 = +15,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+15,6%</span>
+<span class="sr-only">Alta +15,6% vs março de 2026. Melhorou.</span>
+</span>
+</td>
+<td>R$ 54.244,60<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +13,2% vs março de 2026. Melhorou. Conta: (R$ 54.244,60 − R$ 47.916,80) ÷ R$ 47.916,80 = +13,2%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+13,2%</span>
+<span class="sr-only">Alta +13,2% vs março de 2026. Melhorou.</span>
+</span>
+</td>
+<td>R$ 3.636,30<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +23,7% vs março de 2026. Gasto subiu mais que o faturamento. Conta: (R$ 3.636,30 − R$ 2.938,91) ÷ R$ 2.938,91 = +23,7%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+23,7%</span>
+<span class="sr-only">Alta +23,7% vs março de 2026. Gasto subiu mais que o faturamento.</span>
+</span>
+</td>
+<td>14,92x (6,7%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -8,5% vs março de 2026. Piorou. Conta: (14,92x − 16,30x) ÷ 16,30x = -8,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-8,5%</span>
+<span class="sr-only">Queda -8,5% vs março de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 4,41<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +7,1% vs março de 2026. Piorou. Conta: (R$ 4,41 − R$ 4,12) ÷ R$ 4,12 = +7,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+7,1%</span>
+<span class="sr-only">Alta +7,1% vs março de 2026. Piorou.</span>
+</span>
+</td>
+<td>27,5<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +19,4% vs março de 2026. Melhorou. Conta: (27,47 − 23,00) ÷ 23,00 = +19,4%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+19,4%</span>
+<span class="sr-only">Alta +19,4% vs março de 2026. Melhorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir abril de 2026" title="Excluir Abr/2026">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir março de 2026 (Mar/2026)">Mar/2026</button>
+</th>
+<td>713<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,9% vs fevereiro de 2026. Piorou. Conta: (713 − 742) ÷ 742 = -3,9%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,9%</span>
+<span class="sr-only">Queda -3,9% vs fevereiro de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 47.916,80<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,4% vs fevereiro de 2026. Piorou. Conta: (R$ 47.916,80 − R$ 49.611,70) ÷ R$ 49.611,70 = -3,4%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,4%</span>
+<span class="sr-only">Queda -3,4% vs fevereiro de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.938,91<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +3,4% vs fevereiro de 2026. Gasto subiu e o faturamento caiu. Conta: (R$ 2.938,91 − R$ 2.843,50) ÷ R$ 2.843,50 = +3,4%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+3,4%</span>
+<span class="sr-only">Alta +3,4% vs fevereiro de 2026. Gasto subiu e o faturamento caiu.</span>
+</span>
+</td>
+<td>16,30x (6,1%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -6,6% vs fevereiro de 2026. Piorou. Conta: (16,30x − 17,45x) ÷ 17,45x = -6,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-6,6%</span>
+<span class="sr-only">Queda -6,6% vs fevereiro de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 4,12<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +7,6% vs fevereiro de 2026. Piorou. Conta: (R$ 4,12 − R$ 3,83) ÷ R$ 3,83 = +7,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+7,6%</span>
+<span class="sr-only">Alta +7,6% vs fevereiro de 2026. Piorou.</span>
+</span>
+</td>
+<td>23,0<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -13,2% vs fevereiro de 2026. Piorou. Conta: (23,00 − 26,50) ÷ 26,50 = -13,2%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-13,2%</span>
+<span class="sr-only">Queda -13,2% vs fevereiro de 2026. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir março de 2026" title="Excluir Mar/2026">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir fevereiro de 2026 (Fev/2026)">Fev/2026</button>
+</th>
+<td>742<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,8% vs janeiro de 2026. Piorou. Conta: (742 − 771) ÷ 771 = -3,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,8%</span>
+<span class="sr-only">Queda -3,8% vs janeiro de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 49.611,70<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -4,3% vs janeiro de 2026. Piorou. Conta: (R$ 49.611,70 − R$ 51.860,30) ÷ R$ 51.860,30 = -4,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-4,3%</span>
+<span class="sr-only">Queda -4,3% vs janeiro de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.843,50<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +3,2% vs janeiro de 2026. Gasto subiu e o faturamento caiu. Conta: (R$ 2.843,50 − R$ 2.755,07) ÷ R$ 2.755,07 = +3,2%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+3,2%</span>
+<span class="sr-only">Alta +3,2% vs janeiro de 2026. Gasto subiu e o faturamento caiu.</span>
+</span>
+</td>
+<td>17,45x (5,7%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -7,3% vs janeiro de 2026. Piorou. Conta: (17,45x − 18,82x) ÷ 18,82x = -7,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,3%</span>
+<span class="sr-only">Queda -7,3% vs janeiro de 2026. Piorou.</span>
+</span>
+</td>
+<td>R$ 3,83<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +7,2% vs janeiro de 2026. Piorou. Conta: (R$ 3,83 − R$ 3,57) ÷ R$ 3,57 = +7,2%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+7,2%</span>
+<span class="sr-only">Alta +7,2% vs janeiro de 2026. Piorou.</span>
+</span>
+</td>
+<td>26,5<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +6,5% vs janeiro de 2026. Melhorou. Conta: (26,50 − 24,87) ÷ 24,87 = +6,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+6,5%</span>
+<span class="sr-only">Alta +6,5% vs janeiro de 2026. Melhorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir fevereiro de 2026" title="Excluir Fev/2026">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir janeiro de 2026 (Jan/2026)">Jan/2026</button>
+</th>
+<td>771<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,6% vs dezembro de 2025. Piorou. Conta: (771 − 800) ÷ 800 = -3,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,6%</span>
+<span class="sr-only">Queda -3,6% vs dezembro de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 51.860,30<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -2,0% vs dezembro de 2025. Piorou. Conta: (R$ 51.860,30 − R$ 52.940,60) ÷ R$ 52.940,60 = -2,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-2,0%</span>
+<span class="sr-only">Queda -2,0% vs dezembro de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.755,07<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -10,9% vs dezembro de 2025. Gasto caiu mais que o faturamento. Conta: (R$ 2.755,07 − R$ 3.093,42) ÷ R$ 3.093,42 = -10,9%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-10,9%</span>
+<span class="sr-only">Queda -10,9% vs dezembro de 2025. Gasto caiu mais que o faturamento.</span>
+</span>
+</td>
+<td>18,82x (5,3%)<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +10,0% vs dezembro de 2025. Melhorou. Conta: (18,82x − 17,11x) ÷ 17,11x = +10,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+10,0%</span>
+<span class="sr-only">Alta +10,0% vs dezembro de 2025. Melhorou.</span>
+</span>
+</td>
+<td>R$ 3,57<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -7,6% vs dezembro de 2025. Melhorou. Conta: (R$ 3,57 − R$ 3,87) ÷ R$ 3,87 = -7,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,6%</span>
+<span class="sr-only">Queda -7,6% vs dezembro de 2025. Melhorou.</span>
+</span>
+</td>
+<td>24,9<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,6% vs dezembro de 2025. Piorou. Conta: (24,87 − 25,81) ÷ 25,81 = -3,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,6%</span>
+<span class="sr-only">Queda -3,6% vs dezembro de 2025. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir janeiro de 2026" title="Excluir Jan/2026">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir dezembro de 2025 (Dez/2025)">Dez/2025</button>
+</th>
+<td>800<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +16,1% vs novembro de 2025. Melhorou. Conta: (800 − 689) ÷ 689 = +16,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+16,1%</span>
+<span class="sr-only">Alta +16,1% vs novembro de 2025. Melhorou.</span>
+</span>
+</td>
+<td>R$ 52.940,60<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +16,8% vs novembro de 2025. Melhorou. Conta: (R$ 52.940,60 − R$ 45.334,60) ÷ R$ 45.334,60 = +16,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+16,8%</span>
+<span class="sr-only">Alta +16,8% vs novembro de 2025. Melhorou.</span>
+</span>
+</td>
+<td>R$ 3.093,42<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +11,9% vs novembro de 2025. Faturamento subiu mais que o gasto. Conta: (R$ 3.093,42 − R$ 2.765,35) ÷ R$ 2.765,35 = +11,9%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+11,9%</span>
+<span class="sr-only">Alta +11,9% vs novembro de 2025. Faturamento subiu mais que o gasto.</span>
+</span>
+</td>
+<td>17,11x (5,8%)<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +4,4% vs novembro de 2025. Melhorou. Conta: (17,11x − 16,39x) ÷ 16,39x = +4,4%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+4,4%</span>
+<span class="sr-only">Alta +4,4% vs novembro de 2025. Melhorou.</span>
+</span>
+</td>
+<td>R$ 3,87<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -3,7% vs novembro de 2025. Melhorou. Conta: (R$ 3,87 − R$ 4,01) ÷ R$ 4,01 = -3,7%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,7%</span>
+<span class="sr-only">Queda -3,7% vs novembro de 2025. Melhorou.</span>
+</span>
+</td>
+<td>25,8<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +12,4% vs novembro de 2025. Melhorou. Conta: (25,81 − 22,97) ÷ 22,97 = +12,4%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+12,4%</span>
+<span class="sr-only">Alta +12,4% vs novembro de 2025. Melhorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir dezembro de 2025" title="Excluir Dez/2025">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir novembro de 2025 (Nov/2025)">Nov/2025</button>
+</th>
+<td>689<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -4,0% vs outubro de 2025. Piorou. Conta: (689 − 718) ÷ 718 = -4,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-4,0%</span>
+<span class="sr-only">Queda -4,0% vs outubro de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 45.334,60<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -6,0% vs outubro de 2025. Piorou. Conta: (R$ 45.334,60 − R$ 48.253,80) ÷ R$ 48.253,80 = -6,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-6,0%</span>
+<span class="sr-only">Queda -6,0% vs outubro de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.765,35<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -9,8% vs outubro de 2025. Gasto caiu mais que o faturamento. Conta: (R$ 2.765,35 − R$ 3.067,26) ÷ R$ 3.067,26 = -9,8%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-9,8%</span>
+<span class="sr-only">Queda -9,8% vs outubro de 2025. Gasto caiu mais que o faturamento.</span>
+</span>
+</td>
+<td>16,39x (6,1%)<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +4,2% vs outubro de 2025. Melhorou. Conta: (16,39x − 15,73x) ÷ 15,73x = +4,2%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+4,2%</span>
+<span class="sr-only">Alta +4,2% vs outubro de 2025. Melhorou.</span>
+</span>
+</td>
+<td>R$ 4,01<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -6,0% vs outubro de 2025. Melhorou. Conta: (R$ 4,01 − R$ 4,27) ÷ R$ 4,27 = -6,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-6,0%</span>
+<span class="sr-only">Queda -6,0% vs outubro de 2025. Melhorou.</span>
+</span>
+</td>
+<td>23,0<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -0,8% vs outubro de 2025. Piorou. Conta: (22,97 − 23,16) ÷ 23,16 = -0,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-0,8%</span>
+<span class="sr-only">Queda -0,8% vs outubro de 2025. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir novembro de 2025" title="Excluir Nov/2025">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir outubro de 2025 (Out/2025)">Out/2025</button>
+</th>
+<td>718<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,9% vs setembro de 2025. Piorou. Conta: (718 − 747) ÷ 747 = -3,9%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,9%</span>
+<span class="sr-only">Queda -3,9% vs setembro de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 48.253,80<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -4,5% vs setembro de 2025. Piorou. Conta: (R$ 48.253,80 − R$ 50.520,95) ÷ R$ 50.520,95 = -4,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-4,5%</span>
+<span class="sr-only">Queda -4,5% vs setembro de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 3.067,26<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +2,3% vs setembro de 2025. Gasto subiu e o faturamento caiu. Conta: (R$ 3.067,26 − R$ 2.998,55) ÷ R$ 2.998,55 = +2,3%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+2,3%</span>
+<span class="sr-only">Alta +2,3% vs setembro de 2025. Gasto subiu e o faturamento caiu.</span>
+</span>
+</td>
+<td>15,73x (6,4%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -6,6% vs setembro de 2025. Piorou. Conta: (15,73x − 16,85x) ÷ 16,85x = -6,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-6,6%</span>
+<span class="sr-only">Queda -6,6% vs setembro de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 4,27<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +6,4% vs setembro de 2025. Piorou. Conta: (R$ 4,27 − R$ 4,01) ÷ R$ 4,01 = +6,4%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+6,4%</span>
+<span class="sr-only">Alta +6,4% vs setembro de 2025. Piorou.</span>
+</span>
+</td>
+<td>23,2<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -7,0% vs setembro de 2025. Piorou. Conta: (23,16 − 24,90) ÷ 24,90 = -7,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,0%</span>
+<span class="sr-only">Queda -7,0% vs setembro de 2025. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir outubro de 2025" title="Excluir Out/2025">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir setembro de 2025 (Set/2025)">Set/2025</button>
+</th>
+<td>747<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,7% vs agosto de 2025. Piorou. Conta: (747 − 776) ÷ 776 = -3,7%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,7%</span>
+<span class="sr-only">Queda -3,7% vs agosto de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 50.520,95<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -2,1% vs agosto de 2025. Piorou. Conta: (R$ 50.520,95 − R$ 51.619,80) ÷ R$ 51.619,80 = -2,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-2,1%</span>
+<span class="sr-only">Queda -2,1% vs agosto de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.998,55<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +4,6% vs agosto de 2025. Gasto subiu e o faturamento caiu. Conta: (R$ 2.998,55 − R$ 2.865,42) ÷ R$ 2.865,42 = +4,6%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+4,6%</span>
+<span class="sr-only">Alta +4,6% vs agosto de 2025. Gasto subiu e o faturamento caiu.</span>
+</span>
+</td>
+<td>16,85x (5,9%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -6,5% vs agosto de 2025. Piorou. Conta: (16,85x − 18,01x) ÷ 18,01x = -6,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-6,5%</span>
+<span class="sr-only">Queda -6,5% vs agosto de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 4,01<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +8,7% vs agosto de 2025. Piorou. Conta: (R$ 4,01 − R$ 3,69) ÷ R$ 3,69 = +8,7%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+8,7%</span>
+<span class="sr-only">Alta +8,7% vs agosto de 2025. Piorou.</span>
+</span>
+</td>
+<td>24,9<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -0,5% vs agosto de 2025. Piorou. Conta: (24,90 − 25,03) ÷ 25,03 = -0,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-0,5%</span>
+<span class="sr-only">Queda -0,5% vs agosto de 2025. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir setembro de 2025" title="Excluir Set/2025">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir agosto de 2025 (Ago/2025)">Ago/2025</button>
+</th>
+<td>776<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,6% vs julho de 2025. Piorou. Conta: (776 − 805) ÷ 805 = -3,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,6%</span>
+<span class="sr-only">Queda -3,6% vs julho de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 51.619,80<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,1% vs julho de 2025. Piorou. Conta: (R$ 51.619,80 − R$ 53.272,35) ÷ R$ 53.272,35 = -3,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,1%</span>
+<span class="sr-only">Queda -3,1% vs julho de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.865,42<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +4,6% vs julho de 2025. Gasto subiu e o faturamento caiu. Conta: (R$ 2.865,42 − R$ 2.739,27) ÷ R$ 2.739,27 = +4,6%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+4,6%</span>
+<span class="sr-only">Alta +4,6% vs julho de 2025. Gasto subiu e o faturamento caiu.</span>
+</span>
+</td>
+<td>18,01x (5,6%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -7,4% vs julho de 2025. Piorou. Conta: (18,01x − 19,45x) ÷ 19,45x = -7,4%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,4%</span>
+<span class="sr-only">Queda -7,4% vs julho de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 3,69<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +8,5% vs julho de 2025. Piorou. Conta: (R$ 3,69 − R$ 3,40) ÷ R$ 3,40 = +8,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+8,5%</span>
+<span class="sr-only">Alta +8,5% vs julho de 2025. Piorou.</span>
+</span>
+</td>
+<td>25,0<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,6% vs julho de 2025. Piorou. Conta: (25,03 − 25,97) ÷ 25,97 = -3,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,6%</span>
+<span class="sr-only">Queda -3,6% vs julho de 2025. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir agosto de 2025" title="Excluir Ago/2025">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir julho de 2025 (Jul/2025)">Jul/2025</button>
+</th>
+<td>805<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +16,0% vs junho de 2025. Melhorou. Conta: (805 − 694) ÷ 694 = +16,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+16,0%</span>
+<span class="sr-only">Alta +16,0% vs junho de 2025. Melhorou.</span>
+</span>
+</td>
+<td>R$ 53.272,35<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +16,7% vs junho de 2025. Melhorou. Conta: (R$ 53.272,35 − R$ 45.664,60) ÷ R$ 45.664,60 = +16,7%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+16,7%</span>
+<span class="sr-only">Alta +16,7% vs junho de 2025. Melhorou.</span>
+</span>
+</td>
+<td>R$ 2.739,27<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +8,7% vs junho de 2025. Faturamento subiu mais que o gasto. Conta: (R$ 2.739,27 − R$ 2.519,50) ÷ R$ 2.519,50 = +8,7%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+8,7%</span>
+<span class="sr-only">Alta +8,7% vs junho de 2025. Faturamento subiu mais que o gasto.</span>
+</span>
+</td>
+<td>19,45x (5,1%)<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +7,3% vs junho de 2025. Melhorou. Conta: (19,45x − 18,12x) ÷ 18,12x = +7,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+7,3%</span>
+<span class="sr-only">Alta +7,3% vs junho de 2025. Melhorou.</span>
+</span>
+</td>
+<td>R$ 3,40<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -6,3% vs junho de 2025. Melhorou. Conta: (R$ 3,40 − R$ 3,63) ÷ R$ 3,63 = -6,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-6,3%</span>
+<span class="sr-only">Queda -6,3% vs junho de 2025. Melhorou.</span>
+</span>
+</td>
+<td>26,0<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +12,3% vs junho de 2025. Melhorou. Conta: (25,97 − 23,13) ÷ 23,13 = +12,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+12,3%</span>
+<span class="sr-only">Alta +12,3% vs junho de 2025. Melhorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir julho de 2025" title="Excluir Jul/2025">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir junho de 2025 (Jun/2025)">Jun/2025</button>
+</th>
+<td>694<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -4,0% vs maio de 2025. Piorou. Conta: (694 − 723) ÷ 723 = -4,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-4,0%</span>
+<span class="sr-only">Queda -4,0% vs maio de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 45.664,60<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -7,1% vs maio de 2025. Piorou. Conta: (R$ 45.664,60 − R$ 49.164,80) ÷ R$ 49.164,80 = -7,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,1%</span>
+<span class="sr-only">Queda -7,1% vs maio de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.519,50<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -21,8% vs maio de 2025. Gasto caiu mais que o faturamento. Conta: (R$ 2.519,50 − R$ 3.220,91) ÷ R$ 3.220,91 = -21,8%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-21,8%</span>
+<span class="sr-only">Queda -21,8% vs maio de 2025. Gasto caiu mais que o faturamento.</span>
+</span>
+</td>
+<td>18,12x (5,5%)<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +18,7% vs maio de 2025. Melhorou. Conta: (18,12x − 15,26x) ÷ 15,26x = +18,7%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+18,7%</span>
+<span class="sr-only">Alta +18,7% vs maio de 2025. Melhorou.</span>
+</span>
+</td>
+<td>R$ 3,63<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -18,5% vs maio de 2025. Melhorou. Conta: (R$ 3,63 − R$ 4,45) ÷ R$ 4,45 = -18,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-18,5%</span>
+<span class="sr-only">Queda -18,5% vs maio de 2025. Melhorou.</span>
+</span>
+</td>
+<td>23,1<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -0,8% vs maio de 2025. Piorou. Conta: (23,13 − 23,32) ÷ 23,32 = -0,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-0,8%</span>
+<span class="sr-only">Queda -0,8% vs maio de 2025. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir junho de 2025" title="Excluir Jun/2025">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir maio de 2025 (Mai/2025)">Mai/2025</button>
+</th>
+<td>723<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,9% vs abril de 2025. Piorou. Conta: (723 − 752) ÷ 752 = -3,9%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,9%</span>
+<span class="sr-only">Queda -3,9% vs abril de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 49.164,80<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -2,2% vs abril de 2025. Piorou. Conta: (R$ 49.164,80 − R$ 50.282,20) ÷ R$ 50.282,20 = -2,2%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-2,2%</span>
+<span class="sr-only">Queda -2,2% vs abril de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 3.220,91<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +3,6% vs abril de 2025. Gasto subiu e o faturamento caiu. Conta: (R$ 3.220,91 − R$ 3.107,50) ÷ R$ 3.107,50 = +3,6%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+3,6%</span>
+<span class="sr-only">Alta +3,6% vs abril de 2025. Gasto subiu e o faturamento caiu.</span>
+</span>
+</td>
+<td>15,26x (6,6%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -5,7% vs abril de 2025. Piorou. Conta: (15,26x − 16,18x) ÷ 16,18x = -5,7%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-5,7%</span>
+<span class="sr-only">Queda -5,7% vs abril de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 4,45<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +7,8% vs abril de 2025. Piorou. Conta: (R$ 4,45 − R$ 4,13) ÷ R$ 4,13 = +7,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+7,8%</span>
+<span class="sr-only">Alta +7,8% vs abril de 2025. Piorou.</span>
+</span>
+</td>
+<td>23,3<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -7,0% vs abril de 2025. Piorou. Conta: (23,32 − 25,07) ÷ 25,07 = -7,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,0%</span>
+<span class="sr-only">Queda -7,0% vs abril de 2025. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir maio de 2025" title="Excluir Mai/2025">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir abril de 2025 (Abr/2025)">Abr/2025</button>
+</th>
+<td>752<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,7% vs março de 2025. Piorou. Conta: (752 − 781) ÷ 781 = -3,7%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,7%</span>
+<span class="sr-only">Queda -3,7% vs março de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 50.282,20<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,2% vs março de 2025. Piorou. Conta: (R$ 50.282,20 − R$ 51.953,30) ÷ R$ 51.953,30 = -3,2%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,2%</span>
+<span class="sr-only">Queda -3,2% vs março de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 3.107,50<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +3,5% vs março de 2025. Gasto subiu e o faturamento caiu. Conta: (R$ 3.107,50 − R$ 3.001,07) ÷ R$ 3.001,07 = +3,5%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+3,5%</span>
+<span class="sr-only">Alta +3,5% vs março de 2025. Gasto subiu e o faturamento caiu.</span>
+</span>
+</td>
+<td>16,18x (6,2%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -6,5% vs março de 2025. Piorou. Conta: (16,18x − 17,31x) ÷ 17,31x = -6,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-6,5%</span>
+<span class="sr-only">Queda -6,5% vs março de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 4,13<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +7,5% vs março de 2025. Piorou. Conta: (R$ 4,13 − R$ 3,84) ÷ R$ 3,84 = +7,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+7,5%</span>
+<span class="sr-only">Alta +7,5% vs março de 2025. Piorou.</span>
+</span>
+</td>
+<td>25,1<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -0,5% vs março de 2025. Piorou. Conta: (25,07 − 25,19) ÷ 25,19 = -0,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-0,5%</span>
+<span class="sr-only">Queda -0,5% vs março de 2025. Piorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir abril de 2025" title="Excluir Abr/2025">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir março de 2025 (Mar/2025)">Mar/2025</button>
+</th>
+<td>781<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +16,6% vs fevereiro de 2025. Melhorou. Conta: (781 − 670) ÷ 670 = +16,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+16,6%</span>
+<span class="sr-only">Alta +16,6% vs fevereiro de 2025. Melhorou.</span>
+</span>
+</td>
+<td>R$ 51.953,30<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +17,2% vs fevereiro de 2025. Melhorou. Conta: (R$ 51.953,30 − R$ 44.315,10) ÷ R$ 44.315,10 = +17,2%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+17,2%</span>
+<span class="sr-only">Alta +17,2% vs fevereiro de 2025. Melhorou.</span>
+</span>
+</td>
+<td>R$ 3.001,07<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +26,1% vs fevereiro de 2025. Gasto subiu mais que o faturamento. Conta: (R$ 3.001,07 − R$ 2.379,42) ÷ R$ 2.379,42 = +26,1%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+26,1%</span>
+<span class="sr-only">Alta +26,1% vs fevereiro de 2025. Gasto subiu mais que o faturamento.</span>
+</span>
+</td>
+<td>17,31x (5,8%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -7,0% vs fevereiro de 2025. Piorou. Conta: (17,31x − 18,62x) ÷ 18,62x = -7,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,0%</span>
+<span class="sr-only">Queda -7,0% vs fevereiro de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 3,84<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +8,2% vs fevereiro de 2025. Piorou. Conta: (R$ 3,84 − R$ 3,55) ÷ R$ 3,55 = +8,2%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+8,2%</span>
+<span class="sr-only">Alta +8,2% vs fevereiro de 2025. Piorou.</span>
+</span>
+</td>
+<td>25,2<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +5,3% vs fevereiro de 2025. Melhorou. Conta: (25,19 − 23,93) ÷ 23,93 = +5,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+5,3%</span>
+<span class="sr-only">Alta +5,3% vs fevereiro de 2025. Melhorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir março de 2025" title="Excluir Mar/2025">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir fevereiro de 2025 (Fev/2025)">Fev/2025</button>
+</th>
+<td>670<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -4,1% vs janeiro de 2025. Piorou. Conta: (670 − 699) ÷ 699 = -4,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-4,1%</span>
+<span class="sr-only">Queda -4,1% vs janeiro de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 44.315,10<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -4,8% vs janeiro de 2025. Piorou. Conta: (R$ 44.315,10 − R$ 46.568,60) ÷ R$ 46.568,60 = -4,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-4,8%</span>
+<span class="sr-only">Queda -4,8% vs janeiro de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 2.379,42<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +3,3% vs janeiro de 2025. Gasto subiu e o faturamento caiu. Conta: (R$ 2.379,42 − R$ 2.303,75) ÷ R$ 2.303,75 = +3,3%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+3,3%</span>
+<span class="sr-only">Alta +3,3% vs janeiro de 2025. Gasto subiu e o faturamento caiu.</span>
+</span>
+</td>
+<td>18,62x (5,4%)<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -7,9% vs janeiro de 2025. Piorou. Conta: (18,62x − 20,21x) ÷ 20,21x = -7,9%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-7,9%</span>
+<span class="sr-only">Queda -7,9% vs janeiro de 2025. Piorou.</span>
+</span>
+</td>
+<td>R$ 3,55<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Alta +7,8% vs janeiro de 2025. Piorou. Conta: (R$ 3,55 − R$ 3,30) ÷ R$ 3,30 = +7,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+7,8%</span>
+<span class="sr-only">Alta +7,8% vs janeiro de 2025. Piorou.</span>
+</span>
+</td>
+<td>23,9<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +6,1% vs janeiro de 2025. Melhorou. Conta: (23,93 − 22,55) ÷ 22,55 = +6,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+6,1%</span>
+<span class="sr-only">Alta +6,1% vs janeiro de 2025. Melhorou.</span>
+</span>
+</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir fevereiro de 2025" title="Excluir Fev/2025">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+<tr>
+<th scope="row" class="history-period-cell">
+<button type="button" class="row-button" aria-label="Abrir janeiro de 2025 (Jan/2025)">Jan/2025</button>
+</th>
+<td>699</td>
+<td>R$ 46.568,60</td>
+<td>R$ 2.303,75</td>
+<td>20,21x (4,9%)</td>
+<td>R$ 3,30</td>
+<td>22,5</td>
+<td class="history-actions">
+<button type="button" class="icon-button icon-button--danger" aria-label="Excluir janeiro de 2025" title="Excluir Jan/2025">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6">
+</path>
+</svg>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+</div>
+</div>
+</div>
+<div class="app-toast" role="alert" aria-atomic="true">
+</div>
+<div class="app-toast" role="status" aria-atomic="true">
+</div>
+<dialog class="dialog" aria-labelledby="_R_3_" aria-describedby="_R_3H1_">
+<h2 id="_R_3_" class="dialog-title">Confirmar ação</h2>
+<p id="_R_3H1_" class="dialog-text">
+</p>
+<div class="dialog-actions">
+<button type="button" class="btn-secondary">Cancelar</button>
+<button type="button" class="btn-secondary">Confirmar</button>
+</div>
+</dialog>

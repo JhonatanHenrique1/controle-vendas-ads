@@ -1,0 +1,1891 @@
+<main class="page consolidated-page">
+<header class="weekly-page-head">
+<div>
+<h1 class="page-title" tabindex="-1">Consolidado de lojas</h1>
+<p class="page-role">Some e compare lojas e clientes no período que você escolher.</p>
+</div>
+<div class="client-controls">
+<div class="client-select">
+<label class="sr-only" for="cliente-ativo">Abrir cliente no mensal</label>
+<select id="cliente-ativo" class="control">
+<option value="*" selected="">Abrir cliente no mensal</option>
+<option value="alfa">Loja Alfa</option>
+<option value="beta">Loja Beta &amp; Filhos</option>
+</select>
+</div>
+<button type="button" class="btn-secondary">Voltar ao mensal</button>
+</div>
+</header>
+<section class="panel consolidated-filters" aria-labelledby="lojas-filtros">
+<div class="weekly-section-heading">
+<h2 class="panel-title" id="lojas-filtros">Período e lojas</h2>
+<span class="badge" role="status">7 de 7 selecionadas</span>
+</div>
+<div class="control-layer consolidated-controls">
+<div class="field">
+<label class="field-label" for="lojas-cliente">Cliente</label>
+<select id="lojas-cliente" class="control">
+<option value="*" selected="">Todos os clientes</option>
+<option value="alfa">Loja Alfa</option>
+<option value="beta">Loja Beta &amp; Filhos</option>
+</select>
+</div>
+<div class="field">
+<label class="field-label" for="lojas-periodo">Mês/Ano</label>
+<select id="lojas-periodo" class="control">
+<optgroup label="2027">
+<option value="2027-01">Janeiro / 2027</option>
+<option value="2027-02">Fevereiro / 2027</option>
+<option value="2027-03">Março / 2027</option>
+<option value="2027-04">Abril / 2027</option>
+<option value="2027-05">Maio / 2027</option>
+<option value="2027-06">Junho / 2027</option>
+<option value="2027-07">Julho / 2027</option>
+<option value="2027-08">Agosto / 2027</option>
+<option value="2027-09">Setembro / 2027</option>
+<option value="2027-10">Outubro / 2027</option>
+<option value="2027-11">Novembro / 2027</option>
+<option value="2027-12">Dezembro / 2027</option>
+</optgroup>
+<optgroup label="2026">
+<option value="2026-01">Janeiro / 2026</option>
+<option value="2026-02">Fevereiro / 2026</option>
+<option value="2026-03">Março / 2026</option>
+<option value="2026-04">Abril / 2026</option>
+<option value="2026-05">Maio / 2026</option>
+<option value="2026-06">Junho / 2026</option>
+<option value="2026-07">Julho / 2026</option>
+<option value="2026-08">Agosto / 2026</option>
+<option value="2026-09">Setembro / 2026</option>
+<option value="2026-10">Outubro / 2026</option>
+<option value="2026-11">Novembro / 2026</option>
+<option value="2026-12" selected="">Dezembro / 2026</option>
+</optgroup>
+<optgroup label="2025">
+<option value="2025-01">Janeiro / 2025</option>
+<option value="2025-02">Fevereiro / 2025</option>
+<option value="2025-03">Março / 2025</option>
+<option value="2025-04">Abril / 2025</option>
+<option value="2025-05">Maio / 2025</option>
+<option value="2025-06">Junho / 2025</option>
+<option value="2025-07">Julho / 2025</option>
+<option value="2025-08">Agosto / 2025</option>
+<option value="2025-09">Setembro / 2025</option>
+<option value="2025-10">Outubro / 2025</option>
+<option value="2025-11">Novembro / 2025</option>
+<option value="2025-12">Dezembro / 2025</option>
+</optgroup>
+<optgroup label="2024">
+<option value="2024-01">Janeiro / 2024</option>
+<option value="2024-02">Fevereiro / 2024</option>
+<option value="2024-03">Março / 2024</option>
+<option value="2024-04">Abril / 2024</option>
+<option value="2024-05">Maio / 2024</option>
+<option value="2024-06">Junho / 2024</option>
+<option value="2024-07">Julho / 2024</option>
+<option value="2024-08">Agosto / 2024</option>
+<option value="2024-09">Setembro / 2024</option>
+<option value="2024-10">Outubro / 2024</option>
+<option value="2024-11">Novembro / 2024</option>
+<option value="2024-12">Dezembro / 2024</option>
+</optgroup>
+<optgroup label="2023">
+<option value="2023-01">Janeiro / 2023</option>
+<option value="2023-02">Fevereiro / 2023</option>
+<option value="2023-03">Março / 2023</option>
+<option value="2023-04">Abril / 2023</option>
+<option value="2023-05">Maio / 2023</option>
+<option value="2023-06">Junho / 2023</option>
+<option value="2023-07">Julho / 2023</option>
+<option value="2023-08">Agosto / 2023</option>
+<option value="2023-09">Setembro / 2023</option>
+<option value="2023-10">Outubro / 2023</option>
+<option value="2023-11">Novembro / 2023</option>
+<option value="2023-12">Dezembro / 2023</option>
+</optgroup>
+</select>
+</div>
+<div class="segmented" role="group" aria-label="Intervalo do consolidado">
+<button type="button" class="segmented__item" aria-pressed="true">Mês</button>
+<button type="button" class="segmented__item" aria-pressed="false">30 dias</button>
+<button type="button" class="segmented__item" aria-pressed="false">3 meses</button>
+<button type="button" class="segmented__item" aria-pressed="false">6 meses</button>
+<button type="button" class="segmented__item" aria-pressed="false">12 meses</button>
+<button type="button" class="segmented__item" aria-pressed="false">Ano inteiro</button>
+<button type="button" class="segmented__item" aria-pressed="false">Todo o período</button>
+</div>
+</div>
+<div class="collapse-group">
+<button type="button" class="collapse-toggle" id="_R_1i_" aria-expanded="false" aria-controls="lojas-escolha">
+<svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false">
+<path d="m4 2 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>Escolher clientes e marketplaces</button>
+<div id="lojas-escolha" class="collapse" data-open="false" inert="" role="region" aria-labelledby="_R_1i_">
+<div class="collapse__body">
+<div class="summary-actions">
+<button type="button" class="btn-ghost" disabled="">Selecionar todas</button>
+<button type="button" class="btn-ghost">Limpar seleção</button>
+</div>
+<div class="consolidated-groups">
+<fieldset>
+<legend>Loja Alfa</legend>
+<div class="consolidated-options">
+<label>
+<input type="checkbox" checked=""/>
+<span>Shopee</span>
+</label>
+<label>
+<input type="checkbox" checked=""/>
+<span>Mercado Livre</span>
+</label>
+<label>
+<input type="checkbox" checked=""/>
+<span>TikTok Shop</span>
+</label>
+</div>
+</fieldset>
+<fieldset>
+<legend>Loja Beta &amp; Filhos</legend>
+<div class="consolidated-options">
+<label>
+<input type="checkbox" checked=""/>
+<span>Lançamentos anteriores</span>
+</label>
+<label>
+<input type="checkbox" checked=""/>
+<span>Shopee</span>
+</label>
+<label>
+<input type="checkbox" checked=""/>
+<span>Mercado Livre</span>
+</label>
+<label>
+<input type="checkbox" checked=""/>
+<span>TikTok Shop</span>
+</label>
+</div>
+</fieldset>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="panel store-totals" aria-labelledby="lojas-indicadores">
+<div class="weekly-section-heading">
+<div class="help-row">
+<h2 class="panel-title" id="lojas-indicadores">Totais e médias</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_14j_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como ler os totais e as médias</span>
+</button>
+<p id="_R_14j_" class="help-note__text" hidden="">Os totais incluem todos os lançamentos do intervalo escolhido. Retorno s/ Ads e Ads por par do grupo são calculados pelos totais e não têm média por marketplace. Nos outros indicadores, a média considera apenas marketplaces com lançamento e valor disponível. As médias diárias consolidadas usam 13 dias em comum.</p>
+</div>
+<div class="badges">
+<span class="badge" title="A variação usa só as lojas com lançamento nos dois períodos. Os totais incluem todas as lojas escolhidas.">Variação: mesmas lojas</span>
+<span class="badge">5 com lançamento</span>
+</div>
+</div>
+<dl class="totals-main">
+<div class="total-card">
+<dt>Faturamento</dt>
+<dd class="total-card__value">
+<span class="animated-value" data-final-value="R$ 36.218,35">
+<span class="animated-value__measure" aria-hidden="true">R$ 36.218,35</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 36.218,35</span>
+<span class="sr-only">R$ 36.218,35</span>
+</span>
+</dd>
+<dd class="total-card__note">
+<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -2,6% vs mês anterior. Piorou. Conta: (R$ 2.786,03 − R$ 2.861,10) ÷ R$ 2.861,10 = -2,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ -2,6%</span>
+<span class="sr-only">Estimativa. Queda -2,6% vs mês anterior. Piorou.</span>
+</span>
+<span class="comparison-baseline">Período anterior, média/dia: <span class="animated-value" data-final-value="R$ 2.861,10">
+<span class="animated-value__measure" aria-hidden="true">R$ 2.861,10</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 2.861,10</span>
+<span class="sr-only">R$ 2.861,10</span>
+</span>
+</span>
+<span class="comparison-baseline">Base comparável: <span class="animated-value" data-final-value="R$ 2.786,03">
+<span class="animated-value__measure" aria-hidden="true">R$ 2.786,03</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 2.786,03</span>
+<span class="sr-only">R$ 2.786,03</span>
+</span>
+</span>
+</dd>
+<dd class="total-card__note">Média por marketplace <strong>
+<span class="animated-value" data-final-value="R$ 7.243,67">
+<span class="animated-value__measure" aria-hidden="true">R$ 7.243,67</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 7.243,67</span>
+<span class="sr-only">R$ 7.243,67</span>
+</span>
+</strong>
+</dd>
+</div>
+<div class="total-card">
+<dt>Gasto em Ads</dt>
+<dd class="total-card__value">
+<span class="animated-value" data-final-value="R$ 1.915,87">
+<span class="animated-value__measure" aria-hidden="true">R$ 1.915,87</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 1.915,87</span>
+<span class="sr-only">R$ 1.915,87</span>
+</span>
+</dd>
+<dd class="total-card__note">
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -12,5% vs mês anterior. Gasto caiu mais que o faturamento. Conta: (R$ 147,37 − R$ 168,43) ÷ R$ 168,43 = -12,5%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ -12,5%</span>
+<span class="sr-only">Estimativa. Queda -12,5% vs mês anterior. Gasto caiu mais que o faturamento.</span>
+</span>
+<span class="comparison-baseline">Período anterior, média/dia: <span class="animated-value" data-final-value="R$ 168,43">
+<span class="animated-value__measure" aria-hidden="true">R$ 168,43</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 168,43</span>
+<span class="sr-only">R$ 168,43</span>
+</span>
+</span>
+<span class="comparison-baseline">Base comparável: <span class="animated-value" data-final-value="R$ 147,37">
+<span class="animated-value__measure" aria-hidden="true">R$ 147,37</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 147,37</span>
+<span class="sr-only">R$ 147,37</span>
+</span>
+</span>
+</dd>
+<dd class="total-card__note">Média por marketplace <strong>
+<span class="animated-value" data-final-value="R$ 383,17">
+<span class="animated-value__measure" aria-hidden="true">R$ 383,17</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 383,17</span>
+<span class="sr-only">R$ 383,17</span>
+</span>
+</strong>
+</dd>
+</div>
+<div class="total-card">
+<dt>Retorno s/ Ads</dt>
+<dd class="total-card__value">
+<span class="animated-value" data-final-value="18,90x">
+<span class="animated-value__measure" aria-hidden="true">18,90x</span>
+<span class="animated-value__visual" aria-hidden="true">18,90x</span>
+<span class="sr-only">18,90x</span>
+</span>
+<small class="metric__share" title="Ads em % do faturamento">(5,3%)</small>
+</dd>
+<dd class="total-card__note">
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +11,3% vs mês anterior. Melhorou. Conta: (18,90x − 16,99x) ÷ 16,99x = +11,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+11,3%</span>
+<span class="sr-only">Alta +11,3% vs mês anterior. Melhorou.</span>
+</span>
+<span class="comparison-baseline">Período anterior: <span class="animated-value" data-final-value="16,99x">
+<span class="animated-value__measure" aria-hidden="true">16,99x</span>
+<span class="animated-value__visual" aria-hidden="true">16,99x</span>
+<span class="sr-only">16,99x</span>
+</span>
+</span>
+</dd>
+</div>
+<div class="total-card">
+<dt>Pares vendidos</dt>
+<dd class="total-card__value">
+<span class="animated-value" data-final-value="545">
+<span class="animated-value__measure" aria-hidden="true">545</span>
+<span class="animated-value__visual" aria-hidden="true">545</span>
+<span class="sr-only">545</span>
+</span>
+</dd>
+<dd class="total-card__note">
+<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,6% vs mês anterior. Piorou. Conta: (41,92 − 43,47) ÷ 43,47 = -3,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ -3,6%</span>
+<span class="sr-only">Estimativa. Queda -3,6% vs mês anterior. Piorou.</span>
+</span>
+<span class="comparison-baseline">Período anterior, média/dia: <span class="animated-value" data-final-value="43">
+<span class="animated-value__measure" aria-hidden="true">43</span>
+<span class="animated-value__visual" aria-hidden="true">43</span>
+<span class="sr-only">43</span>
+</span>
+</span>
+<span class="comparison-baseline">Base comparável: <span class="animated-value" data-final-value="42">
+<span class="animated-value__measure" aria-hidden="true">42</span>
+<span class="animated-value__visual" aria-hidden="true">42</span>
+<span class="sr-only">42</span>
+</span>
+</span>
+</dd>
+<dd class="total-card__note">Média por marketplace <strong>109,0</strong>
+</dd>
+</div>
+</dl>
+<dl class="totals-daily" aria-label="Médias operacionais">
+<div class="total-card">
+<dt>Faturamento/dia</dt>
+<dd class="total-card__value">
+<span class="animated-value" data-final-value="R$ 2.786,03">
+<span class="animated-value__measure" aria-hidden="true">R$ 2.786,03</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 2.786,03</span>
+<span class="sr-only">R$ 2.786,03</span>
+</span>
+</dd>
+<dd class="total-card__note">
+<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -2,6% vs mês anterior. Piorou. Conta: (R$ 2.786,03 − R$ 2.861,10) ÷ R$ 2.861,10 = -2,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-2,6%</span>
+<span class="sr-only">Queda -2,6% vs mês anterior. Piorou.</span>
+</span>
+<span class="comparison-baseline">Período anterior: <span class="animated-value" data-final-value="R$ 2.861,10">
+<span class="animated-value__measure" aria-hidden="true">R$ 2.861,10</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 2.861,10</span>
+<span class="sr-only">R$ 2.861,10</span>
+</span>
+</span>
+</dd>
+<dd class="total-card__note">Média por marketplace <strong>
+<span class="animated-value" data-final-value="R$ 557,21">
+<span class="animated-value__measure" aria-hidden="true">R$ 557,21</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 557,21</span>
+<span class="sr-only">R$ 557,21</span>
+</span>
+</strong>
+</dd>
+</div>
+<div class="total-card">
+<dt>Pares/dia</dt>
+<dd class="total-card__value">
+<span class="animated-value" data-final-value="41,9">
+<span class="animated-value__measure" aria-hidden="true">41,9</span>
+<span class="animated-value__visual" aria-hidden="true">41,9</span>
+<span class="sr-only">41,9</span>
+</span>
+</dd>
+<dd class="total-card__note">
+<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -3,6% vs mês anterior. Piorou. Conta: (41,92 − 43,47) ÷ 43,47 = -3,6%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-3,6%</span>
+<span class="sr-only">Queda -3,6% vs mês anterior. Piorou.</span>
+</span>
+<span class="comparison-baseline">Período anterior: <span class="animated-value" data-final-value="43,5">
+<span class="animated-value__measure" aria-hidden="true">43,5</span>
+<span class="animated-value__visual" aria-hidden="true">43,5</span>
+<span class="sr-only">43,5</span>
+</span>
+</span>
+</dd>
+<dd class="total-card__note">Média por marketplace <strong>
+<span class="animated-value" data-final-value="8,4">
+<span class="animated-value__measure" aria-hidden="true">8,4</span>
+<span class="animated-value__visual" aria-hidden="true">8,4</span>
+<span class="sr-only">8,4</span>
+</span>
+</strong>
+</dd>
+</div>
+<div class="total-card">
+<dt>Ads/dia</dt>
+<dd class="total-card__value">
+<span class="animated-value" data-final-value="R$ 147,37">
+<span class="animated-value__measure" aria-hidden="true">R$ 147,37</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 147,37</span>
+<span class="sr-only">R$ 147,37</span>
+</span>
+</dd>
+<dd class="total-card__note">
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -12,5% vs mês anterior. Gasto caiu mais que o faturamento. Conta: (R$ 147,37 − R$ 168,43) ÷ R$ 168,43 = -12,5%. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-12,5%</span>
+<span class="sr-only">Queda -12,5% vs mês anterior. Gasto caiu mais que o faturamento.</span>
+</span>
+<span class="comparison-baseline">Período anterior: <span class="animated-value" data-final-value="R$ 168,43">
+<span class="animated-value__measure" aria-hidden="true">R$ 168,43</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 168,43</span>
+<span class="sr-only">R$ 168,43</span>
+</span>
+</span>
+</dd>
+<dd class="total-card__note">Média por marketplace <strong>
+<span class="animated-value" data-final-value="R$ 29,47">
+<span class="animated-value__measure" aria-hidden="true">R$ 29,47</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 29,47</span>
+<span class="sr-only">R$ 29,47</span>
+</span>
+</strong>
+</dd>
+</div>
+<div class="total-card">
+<dt>Ads por par</dt>
+<dd class="total-card__value">
+<span class="animated-value" data-final-value="R$ 3,52">
+<span class="animated-value__measure" aria-hidden="true">R$ 3,52</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 3,52</span>
+<span class="sr-only">R$ 3,52</span>
+</span>
+</dd>
+<dd class="total-card__note">
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -9,3% vs mês anterior. Melhorou. Conta: (R$ 3,52 − R$ 3,87) ÷ R$ 3,87 = -9,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-9,3%</span>
+<span class="sr-only">Queda -9,3% vs mês anterior. Melhorou.</span>
+</span>
+<span class="comparison-baseline">Período anterior: <span class="animated-value" data-final-value="R$ 3,87">
+<span class="animated-value__measure" aria-hidden="true">R$ 3,87</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 3,87</span>
+<span class="sr-only">R$ 3,87</span>
+</span>
+</span>
+</dd>
+</div>
+<div class="total-card">
+<dt>Ticket médio por par</dt>
+<dd class="total-card__value">
+<span class="animated-value" data-final-value="R$ 66,46">
+<span class="animated-value__measure" aria-hidden="true">R$ 66,46</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 66,46</span>
+<span class="sr-only">R$ 66,46</span>
+</span>
+</dd>
+<dd class="total-card__note">
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +1,0% vs mês anterior. Melhorou. Conta: (R$ 66,46 − R$ 65,82) ÷ R$ 65,82 = +1,0%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+1,0%</span>
+<span class="sr-only">Alta +1,0% vs mês anterior. Melhorou.</span>
+</span>
+<span class="comparison-baseline">Período anterior: <span class="animated-value" data-final-value="R$ 65,82">
+<span class="animated-value__measure" aria-hidden="true">R$ 65,82</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 65,82</span>
+<span class="sr-only">R$ 65,82</span>
+</span>
+</span>
+</dd>
+<dd class="total-card__note">Faturamento total ÷ pares totais</dd>
+</div>
+</dl>
+<p class="form-hint" data-testid="lojas-fora-da-variacao">
+<strong>Variação calculada só com lojas lançadas nos dois períodos: 5 de 6.</strong> Sem lançamento no período atual: Loja Beta &amp; Filhos · TikTok Shop. Os totais acima incluem todas as lojas selecionadas.</p>
+</section>
+<section class="panel trend-panel" aria-labelledby="_R_4_">
+<div class="trend-heading">
+<div class="help-row">
+<h2 id="_R_4_" class="panel-title">Faturamento e eficiência de Ads</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_4hk_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como ler o gráfico de faturamento e Ads</span>
+</button>
+<p id="_R_4hk_" class="help-note__text" hidden="">As barras mostram o volume de cada mês e a parte hachurada é a projeção do mês em andamento pelo ritmo atual. A linha de cima mostra a eficiência, com escala própria. A tracejada é o teto de Ads configurado. Passe o mouse para ler cada mês; clique para travar um mês no rodapé e clique de novo para soltar. No teclado, use as setas, Enter e Esc. No ticket médio a escala da linha não começa no zero. Com o ano anterior ligado, a barra só de contorno é o mesmo mês do ano passado; no mês em andamento ela conta os mesmos dias.</p>
+</div>
+<div class="trend-extras">
+<label class="check-option">
+<input type="checkbox"/>Comparar ano anterior (YoY)</label>
+<label class="check-option">
+<input type="checkbox"/>Média do período</label>
+</div>
+</div>
+<div class="trend-insight">
+<p>Nos últimos 11 meses fechados, o faturamento cresceu +0,8% vs. o período anterior, com pico em Abr/2026.</p>
+<button type="button" class="btn-ghost trend-insight__copy" aria-live="polite">Copiar</button>
+</div>
+<div class="trend-controls control-layer">
+<div class="trend-options">
+<span id="_R_jk_" class="trend-options__name">
+<i class="trend-key trend-key--bar" aria-hidden="true">
+</i>Barras</span>
+<div class="segmented segmented--compact" role="group" aria-labelledby="_R_jk_">
+<button type="button" class="segmented__item" aria-pressed="true">Faturamento</button>
+<button type="button" class="segmented__item" aria-pressed="false">Pares vendidos</button>
+<button type="button" class="segmented__item" aria-pressed="false">Gasto em Ads</button>
+<button type="button" class="segmented__item" aria-pressed="false">Ticket médio</button>
+</div>
+</div>
+<div class="trend-options">
+<span id="_R_13k_" class="trend-options__name">
+<i class="trend-key trend-key--line" aria-hidden="true">
+</i>Linha</span>
+<div class="segmented segmented--compact" role="group" aria-labelledby="_R_13k_">
+<button type="button" class="segmented__item" aria-pressed="false">Ads por par</button>
+<button type="button" class="segmented__item" aria-pressed="true">Ads em %</button>
+<button type="button" class="segmented__item" aria-pressed="false">Retorno s/ Ads</button>
+<button type="button" class="segmented__item" aria-pressed="false">Ticket médio</button>
+<button type="button" class="segmented__item" aria-pressed="false">Ocultar</button>
+</div>
+</div>
+</div>
+<div class="trend-wrap">
+<svg class="trend-chart" role="group" viewBox="0 0 1000 306" style="min-width:760px" aria-label="Faturamento e Ads em % de todas as lojas, Jan/2026 a Dez/2026">
+<defs>
+<pattern id="_R_4k_" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+<line class="trend-hatch" x1="0" y1="0" x2="0" y2="6">
+</line>
+</pattern>
+<clipPath id="_R_4kH1_">
+<rect x="-81.33333333333333" y="0" width="162.66666666666666" height="266">
+</rect>
+</clipPath>
+</defs>
+<line class="trend-axis" x1="12" x2="988" y1="98" y2="98">
+</line>
+<g class="trend-month" style="transform:translate(52.67px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Jan/2026, Faturamento R$ 102.679,70, Ads em % 5,3%">
+<rect class="trend-hit" x="-40.666666666666664" y="0" width="81.33333333333333" height="306">
+</rect>
+<rect class="trend-column" x="-39.166666666666664" y="2" width="78.33333333333333" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_4kH1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:157.64px;--bar-height:112.36px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Jan</text>
+<text class="trend-year" y="300" text-anchor="middle">2026</text>
+</g>
+<g class="trend-month" style="transform:translate(134.00px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Fev/2026, Faturamento R$ 99.328,05, Ads em % 5,7%">
+<rect class="trend-hit" x="-40.666666666666664" y="0" width="81.33333333333333" height="306">
+</rect>
+<rect class="trend-column" x="-39.166666666666664" y="2" width="78.33333333333333" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_4kH1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:161.18px;--bar-height:108.82px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Fev</text>
+</g>
+<g class="trend-month" style="transform:translate(215.33px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Mar/2026, Faturamento R$ 95.361,80, Ads em % 6,1%">
+<rect class="trend-hit" x="-40.666666666666664" y="0" width="81.33333333333333" height="306">
+</rect>
+<rect class="trend-column" x="-39.166666666666664" y="2" width="78.33333333333333" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_4kH1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:165.37px;--bar-height:104.63px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Mar</text>
+</g>
+<g class="trend-month" style="transform:translate(296.67px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Abr/2026, Faturamento R$ 108.027,20, Ads em % 6,7%">
+<rect class="trend-hit" x="-40.666666666666664" y="0" width="81.33333333333333" height="306">
+</rect>
+<rect class="trend-column" x="-39.166666666666664" y="2" width="78.33333333333333" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_4kH1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:152.00px;--bar-height:118.00px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Abr</text>
+</g>
+<g class="trend-month" style="transform:translate(378.00px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Mai/2026, Faturamento R$ 105.327,25, Ads em % 5,5%">
+<rect class="trend-hit" x="-40.666666666666664" y="0" width="81.33333333333333" height="306">
+</rect>
+<rect class="trend-column" x="-39.166666666666664" y="2" width="78.33333333333333" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_4kH1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:154.85px;--bar-height:115.15px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Mai</text>
+</g>
+<g class="trend-month" style="transform:translate(459.33px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Jun/2026, Faturamento R$ 102.012,70, Ads em % 5,1%">
+<rect class="trend-hit" x="-40.666666666666664" y="0" width="81.33333333333333" height="306">
+</rect>
+<rect class="trend-column" x="-39.166666666666664" y="2" width="78.33333333333333" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_4kH1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:158.35px;--bar-height:111.65px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Jun</text>
+</g>
+<g class="trend-month" style="transform:translate(540.67px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Jul/2026, Faturamento R$ 98.083,55, Ads em % 5,5%">
+<rect class="trend-hit" x="-40.666666666666664" y="0" width="81.33333333333333" height="306">
+</rect>
+<rect class="trend-column" x="-39.166666666666664" y="2" width="78.33333333333333" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_4kH1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:162.49px;--bar-height:107.51px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Jul</text>
+</g>
+<g class="trend-month" style="transform:translate(622.00px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Ago/2026, Faturamento R$ 95.261,80, Ads em % 5,9%">
+<rect class="trend-hit" x="-40.666666666666664" y="0" width="81.33333333333333" height="306">
+</rect>
+<rect class="trend-column" x="-39.166666666666664" y="2" width="78.33333333333333" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_4kH1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:165.47px;--bar-height:104.53px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Ago</text>
+</g>
+<g class="trend-month" style="transform:translate(703.33px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Set/2026, Faturamento R$ 98.127,20, Ads em % 6,5%">
+<rect class="trend-hit" x="-40.666666666666664" y="0" width="81.33333333333333" height="306">
+</rect>
+<rect class="trend-column" x="-39.166666666666664" y="2" width="78.33333333333333" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_4kH1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:162.45px;--bar-height:107.55px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Set</text>
+</g>
+<g class="trend-month" style="transform:translate(784.67px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Out/2026, Faturamento R$ 104.663,75, Ads em % 6,0%">
+<rect class="trend-hit" x="-40.666666666666664" y="0" width="81.33333333333333" height="306">
+</rect>
+<rect class="trend-column" x="-39.166666666666664" y="2" width="78.33333333333333" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_4kH1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:155.55px;--bar-height:114.45px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Out</text>
+</g>
+<g class="trend-month" style="transform:translate(866.00px, 0.00px)" role="button" tabindex="-1" aria-pressed="false" aria-label="Nov/2026, Faturamento R$ 100.771,70, Ads em % 5,7%">
+<rect class="trend-hit" x="-40.666666666666664" y="0" width="81.33333333333333" height="306">
+</rect>
+<rect class="trend-column" x="-39.166666666666664" y="2" width="78.33333333333333" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_4kH1_)">
+<rect class="trend-bar" rx="4" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:159.66px;--bar-height:110.34px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Nov</text>
+</g>
+<g class="trend-month trend-month--detail" style="transform:translate(947.33px, 0.00px)" role="button" tabindex="0" aria-pressed="false" aria-label="Dez/2026, Faturamento R$ 36.218,35, Ads em % 5,3%, mês em andamento">
+<rect class="trend-hit" x="-40.666666666666664" y="0" width="81.33333333333333" height="306">
+</rect>
+<rect class="trend-column" x="-39.166666666666664" y="2" width="78.33333333333333" height="302" rx="6">
+</rect>
+<g clip-path="url(#_R_4kH1_)">
+<rect class="trend-projection" rx="4" fill="url(#_R_4k_)" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:174.86px;--bar-height:56.92px">
+</rect>
+<rect class="trend-bar trend-bar--partial" rx="4" style="--bar-x:-21.96px;--bar-width:43.92px;--bar-y:227.78px;--bar-height:42.22px">
+</rect>
+</g>
+<text class="trend-name" y="284" text-anchor="middle">Dez</text>
+</g>
+<g class="trend-overlay" aria-hidden="true">
+<line class="trend-axis" x1="12" x2="988" y1="266" y2="266">
+</line>
+<path class="trend-line" pathLength="1" d="M52.67 49.51 L134.00 45.83 L215.33 42.09 L296.67 36.89 L378.00 48.15 L459.33 51.56 L540.67 47.79 L622.00 44.22 L703.33 38.96 L784.67 42.90 L866.00 45.76 L947.33 49.78" style="d:path(&quot;M52.67 49.51 L134.00 45.83 L215.33 42.09 L296.67 36.89 L378.00 48.15 L459.33 51.56 L540.67 47.79 L622.00 44.22 L703.33 38.96 L784.67 42.90 L866.00 45.76 L947.33 49.78&quot;)">
+</path>
+<circle r="1" style="transform:translate(52.67px, 49.51px);r:4px" class="trend-point">
+</circle>
+<circle r="1" style="transform:translate(134.00px, 45.83px);r:4px" class="trend-point">
+</circle>
+<circle r="1" style="transform:translate(215.33px, 42.09px);r:4px" class="trend-point">
+</circle>
+<circle r="1" style="transform:translate(296.67px, 36.89px);r:4px" class="trend-point">
+</circle>
+<circle r="1" style="transform:translate(378.00px, 48.15px);r:4px" class="trend-point">
+</circle>
+<circle r="1" style="transform:translate(459.33px, 51.56px);r:4px" class="trend-point">
+</circle>
+<circle r="1" style="transform:translate(540.67px, 47.79px);r:4px" class="trend-point">
+</circle>
+<circle r="1" style="transform:translate(622.00px, 44.22px);r:4px" class="trend-point">
+</circle>
+<circle r="1" style="transform:translate(703.33px, 38.96px);r:4px" class="trend-point">
+</circle>
+<circle r="1" style="transform:translate(784.67px, 42.90px);r:4px" class="trend-point">
+</circle>
+<circle r="1" style="transform:translate(866.00px, 45.76px);r:4px" class="trend-point">
+</circle>
+<circle r="1" style="transform:translate(947.33px, 49.78px);r:5.5px" class="trend-point">
+</circle>
+<g class="trend-label" style="transform:translate(947.33px, 24.78px)">
+<rect class="trend-halo" x="-20.120000000000005" width="40.24000000000001" height="17" rx="4">
+</rect>
+<text class="trend-value" y="12.5" text-anchor="middle">5,3%</text>
+</g>
+<g class="trend-readout" style="transform:translate(936.97px, 136.00px)">
+<rect x="-51.03" y="-10.5" width="102.06" height="21" rx="5">
+</rect>
+<text class="trend-value" y="4.5" text-anchor="middle">R$ 36.218,35</text>
+</g>
+</g>
+</svg>
+</div>
+<ul class="trend-legend">
+<li>
+<i class="trend-key trend-key--projection" aria-hidden="true">
+</i>Projeção do mês em andamento</li>
+</ul>
+<div class="trend-detail">
+<div class="trend-detail__head">
+<p>
+<strong>Dez/2026</strong> <span class="trend-detail__state">em andamento</span>
+<span title="R$ 36.218,35 ÷ 13 × 31 dias = R$ 86.366,83">fecha em <b>≈ R$ 86.366,83</b> no ritmo atual</span>
+</p>
+</div>
+<p class="trend-detail__changes">
+<span>Faturamento:</span>
+<span title="Um dos meses é parcial: Nov/2026 entra reduzido aos mesmos dias. (R$ 36.218,35 − R$ 43.667,74) ÷ R$ 43.667,74 = -17,1%">
+<b class="variation--unfavorable">≈ -17,1%</b> vs Nov/2026 (6 lojas lançadas, contra 5 agora)</span>
+<span title="Um dos meses é parcial: Dez/2025 entra reduzido aos mesmos dias. (R$ 36.218,35 − R$ 44.207,02) ÷ R$ 44.207,02 = -18,1%">
+<b class="variation--unfavorable">≈ -18,1%</b> vs Dez/2025 (6 lojas lançadas, contra 5 agora)</span>
+</p>
+<dl class="trend-detail__values">
+<div>
+<dt>Faturamento</dt>
+<dd>R$ 36.218,35</dd>
+</div>
+<div>
+<dt>Pares vendidos</dt>
+<dd>545</dd>
+</div>
+<div>
+<dt>Ticket médio</dt>
+<dd>R$ 66,46</dd>
+</div>
+<div>
+<dt>Gasto em Ads</dt>
+<dd>R$ 1.915,87</dd>
+</div>
+<div>
+<dt>Ads em %</dt>
+<dd>5,3%</dd>
+</div>
+<div>
+<dt>Ads por par</dt>
+<dd>R$ 3,52</dd>
+</div>
+<div>
+<dt>Retorno s/ Ads</dt>
+<dd>18,90x</dd>
+</div>
+</dl>
+</div>
+<div class="trend-records" role="group" aria-label="Recordes e extremos do período">
+<button type="button" class="trend-record" aria-pressed="false">
+<span class="trend-record__label">Maior faturamento </span>
+<strong>R$ 108.027,20</strong>
+<span>Abr/2026</span>
+</button>
+<button type="button" class="trend-record" aria-pressed="false">
+<span class="trend-record__label">Menor faturamento </span>
+<strong>R$ 95.261,80</strong>
+<span>Ago/2026</span>
+</button>
+<button type="button" class="trend-record" aria-pressed="false">
+<span class="trend-record__label">Menor Ads/par <small>mais eficiente</small>
+</span>
+<strong>R$ 3,41</strong>
+<span>Jun/2026</span>
+</button>
+<button type="button" class="trend-record" aria-pressed="false">
+<span class="trend-record__label">Maior Ads/par <small>mais caro</small>
+</span>
+<strong>R$ 4,41</strong>
+<span>Abr/2026</span>
+</button>
+</div>
+</section>
+<section class="panel month-compare" aria-labelledby="_R_6_-titulo">
+<div class="help-row">
+<h2 id="_R_6_-titulo" class="panel-title">Comparar meses</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_9m_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como ler a comparação entre meses</span>
+</button>
+<p id="_R_9m_" class="help-note__text" hidden="">Faturamento é pares vezes ticket médio. O efeito volume é o quanto o faturamento mudou só por vender mais ou menos pares; o efeito ticket é o resto. Os dois somam a variação do faturamento. Variações abaixo de 2% contam como estável. Quando um dos lados é um mês em andamento, faturamento, pares e Ads comparam o ritmo diário (≈).</p>
+</div>
+<div class="month-compare__pick">
+<label for="_R_6_-a">Mês</label>
+<select id="_R_6_-a" class="control">
+<option value="2026-12" selected="">Dezembro / 2026</option>
+<option value="2026-11">Novembro / 2026</option>
+<option value="2026-10">Outubro / 2026</option>
+<option value="2026-09">Setembro / 2026</option>
+<option value="2026-08">Agosto / 2026</option>
+<option value="2026-07">Julho / 2026</option>
+<option value="2026-06">Junho / 2026</option>
+<option value="2026-05">Maio / 2026</option>
+<option value="2026-04">Abril / 2026</option>
+<option value="2026-03">Março / 2026</option>
+<option value="2026-02">Fevereiro / 2026</option>
+<option value="2026-01">Janeiro / 2026</option>
+<option value="2025-12">Dezembro / 2025</option>
+<option value="2025-11">Novembro / 2025</option>
+<option value="2025-10">Outubro / 2025</option>
+<option value="2025-09">Setembro / 2025</option>
+<option value="2025-08">Agosto / 2025</option>
+<option value="2025-07">Julho / 2025</option>
+<option value="2025-06">Junho / 2025</option>
+<option value="2025-05">Maio / 2025</option>
+<option value="2025-04">Abril / 2025</option>
+<option value="2025-03">Março / 2025</option>
+<option value="2025-02">Fevereiro / 2025</option>
+<option value="2025-01">Janeiro / 2025</option>
+<option value="2024-12">Dezembro / 2024</option>
+</select>
+<label for="_R_6_-b">comparado com</label>
+<select id="_R_6_-b" class="control">
+<option value="anterior" selected="">Mês anterior (Nov/2026)</option>
+<option value="media3">Média dos 3 meses anteriores</option>
+<optgroup label="Outro mês">
+<option value="2026-11">Novembro / 2026</option>
+<option value="2026-10">Outubro / 2026</option>
+<option value="2026-09">Setembro / 2026</option>
+<option value="2026-08">Agosto / 2026</option>
+<option value="2026-07">Julho / 2026</option>
+<option value="2026-06">Junho / 2026</option>
+<option value="2026-05">Maio / 2026</option>
+<option value="2026-04">Abril / 2026</option>
+<option value="2026-03">Março / 2026</option>
+<option value="2026-02">Fevereiro / 2026</option>
+<option value="2026-01">Janeiro / 2026</option>
+<option value="2025-12">Dezembro / 2025</option>
+<option value="2025-11">Novembro / 2025</option>
+<option value="2025-10">Outubro / 2025</option>
+<option value="2025-09">Setembro / 2025</option>
+<option value="2025-08">Agosto / 2025</option>
+<option value="2025-07">Julho / 2025</option>
+<option value="2025-06">Junho / 2025</option>
+<option value="2025-05">Maio / 2025</option>
+<option value="2025-04">Abril / 2025</option>
+<option value="2025-03">Março / 2025</option>
+<option value="2025-02">Fevereiro / 2025</option>
+<option value="2025-01">Janeiro / 2025</option>
+<option value="2024-12">Dezembro / 2024</option>
+</optgroup>
+</select>
+</div>
+<p class="month-compare__diagnosis" role="status">Pelo ritmo diário, faturamento caiu -17,1%: puxado por volume (-17,0% pares), com ticket médio estável (R$ 66,46), e a eficiência de Ads melhorou (-7,8% no Ads/par).</p>
+<div class="month-compare__body">
+<div class="month-compare__effects" role="img" aria-label="Efeito volume -17,0 p.p., efeito ticket -0,1 p.p., faturamento -17,1%">
+<div class="month-compare__effect" title="Efeito volume: -17,0 p.p. do faturamento">
+<span>Efeito volume</span>
+<div class="month-compare__track">
+<i class="month-compare__bar month-compare__bar--down" style="width:50%">
+</i>
+</div>
+<b class="variation variation--unfavorable">-17,0 p.p.</b>
+</div>
+<div class="month-compare__effect" title="Efeito ticket: -0,1 p.p. do faturamento">
+<span>Efeito ticket</span>
+<div class="month-compare__track">
+<i class="month-compare__bar month-compare__bar--down" style="width:0.29411764705882354%">
+</i>
+</div>
+<b class="variation variation--unfavorable">-0,1 p.p.</b>
+</div>
+<p class="month-compare__sum">Somados: faturamento <strong class="variation variation--unfavorable">≈ -17,1%</strong>
+</p>
+</div>
+<div class="month-compare__scroll">
+<table class="month-compare__table">
+<thead>
+<tr>
+<th scope="col">Indicador</th>
+<th scope="col">Dez/2026</th>
+<th scope="col">Nov/2026</th>
+<th scope="col">Variação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Faturamento</th>
+<td>R$ 36.218,35</td>
+<td>R$ 100.771,70</td>
+<td>
+<span class="variation variation--unfavorable" title="Média por dia: (R$ 2.786,03 − R$ 3.359,06) ÷ R$ 3.359,06 = -17,1%">≈ -17,1%</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Pares vendidos</th>
+<td>545</td>
+<td>1.515</td>
+<td>
+<span class="variation variation--unfavorable" title="Média por dia: (41,92 − 50,50) ÷ 50,50 = -17,0%">≈ -17,0%</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Ticket médio por par</th>
+<td>R$ 66,46</td>
+<td>R$ 66,52</td>
+<td>
+<span class="variation variation--unfavorable" title="(R$ 66,46 − R$ 66,52) ÷ R$ 66,52 = -0,1%">-0,1%</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Gasto em Ads</th>
+<td>R$ 1.915,87</td>
+<td>R$ 5.774,59</td>
+<td>
+<span class="variation variation--neutral" title="Média por dia: (R$ 147,37 − R$ 192,49) ÷ R$ 192,49 = -23,4%">≈ -23,4%</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Ads por par</th>
+<td>R$ 3,52</td>
+<td>R$ 3,81</td>
+<td>
+<span class="variation variation--favorable" title="(R$ 3,52 − R$ 3,81) ÷ R$ 3,81 = -7,8%">-7,8%</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Ads sobre faturamento</th>
+<td>5,3%</td>
+<td>5,7%</td>
+<td>
+<span class="variation variation--favorable">-7,7%</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="panel channel-mix" aria-labelledby="_R_7_">
+<div class="help-row">
+<h2 id="_R_7_" class="panel-title">Mix de canais</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_9n_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como ler o mix de canais</span>
+</button>
+<p id="_R_9n_" class="help-note__text" hidden="">Cada canal tem duas barras: a parte dele no faturamento e a parte dele no gasto em Ads de todas as lojas escolhidas. Barra de Ads maior que a de faturamento quer dizer que o canal consome mais verba do que entrega. A variação compara o faturamento vs mês anterior; ≈ indica comparação pelo ritmo diário de um período parcial.</p>
+</div>
+<div class="channel-mix__scroll" role="region" aria-labelledby="_R_7_" tabindex="0">
+<table class="channel-mix__table">
+<thead>
+<tr>
+<th scope="col">Canal</th>
+<th scope="col">
+<span class="channel-mix__key channel-mix__key--revenue">
+</span>% do faturamento<span class="channel-mix__key channel-mix__key--ads">
+</span>% do gasto em Ads</th>
+<th scope="col" class="channel-mix__number">Ads s/ faturamento</th>
+<th scope="col" class="channel-mix__number">Retorno s/ Ads</th>
+<th scope="col" class="channel-mix__number">Faturamento vs mês anterior</th>
+</tr>
+</thead>
+<tbody>
+<tr title="Shopee: faturamento R$ 13.408,35, Ads R$ 717,81">
+<th scope="row">
+<span class="channel-mix__name">Shopee</span>
+</th>
+<td class="channel-mix__bars">
+<div class="channel-mix__bar">
+<span class="channel-mix__fill channel-mix__fill--revenue" style="width:calc(var(--mix-room) * 0.9881)">
+</span>
+<b>37,0%</b>
+<i>R$ 13.408,35</i>
+</div>
+<div class="channel-mix__bar">
+<span class="channel-mix__fill channel-mix__fill--ads" style="width:calc(var(--mix-room) * 1.0000)">
+</span>
+<b>37,5%</b>
+<i>R$ 717,81</i>
+</div>
+</td>
+<td class="channel-mix__number">5,4%</td>
+<td class="channel-mix__number">18,68x</td>
+<td class="channel-mix__number">
+<span class="variation variation--unfavorable" title="Média por dia: (R$ 1.031,41 − R$ 1.124,71) ÷ R$ 1.124,71 = -8,3%">▼ ≈ -8,3%</span>
+</td>
+</tr>
+<tr title="Mercado Livre: faturamento R$ 13.275,90, Ads R$ 700,92">
+<th scope="row">
+<span class="channel-mix__name">Mercado Livre</span>
+</th>
+<td class="channel-mix__bars">
+<div class="channel-mix__bar">
+<span class="channel-mix__fill channel-mix__fill--revenue" style="width:calc(var(--mix-room) * 0.9783)">
+</span>
+<b>36,7%</b>
+<i>R$ 13.275,90</i>
+</div>
+<div class="channel-mix__bar">
+<span class="channel-mix__fill channel-mix__fill--ads" style="width:calc(var(--mix-room) * 0.9765)">
+</span>
+<b>36,6%</b>
+<i>R$ 700,92</i>
+</div>
+</td>
+<td class="channel-mix__number">5,3%</td>
+<td class="channel-mix__number">18,94x</td>
+<td class="channel-mix__number">
+<span class="variation variation--unfavorable" title="Média por dia: (R$ 1.021,22 − R$ 1.122,78) ÷ R$ 1.122,78 = -9,0%">▼ ≈ -9,0%</span>
+</td>
+</tr>
+<tr title="TikTok Shop: faturamento R$ 9.534,10, Ads R$ 497,14">
+<th scope="row">
+<span class="channel-mix__name">TikTok Shop</span>
+</th>
+<td class="channel-mix__bars">
+<div class="channel-mix__bar">
+<span class="channel-mix__fill channel-mix__fill--revenue" style="width:calc(var(--mix-room) * 0.7026)">
+</span>
+<b>26,3%</b>
+<i>R$ 9.534,10</i>
+</div>
+<div class="channel-mix__bar">
+<span class="channel-mix__fill channel-mix__fill--ads" style="width:calc(var(--mix-room) * 0.6926)">
+</span>
+<b>25,9%</b>
+<i>R$ 497,14</i>
+</div>
+</td>
+<td class="channel-mix__number">5,2%</td>
+<td class="channel-mix__number">19,18x</td>
+<td class="channel-mix__number">
+<span class="variation variation--unfavorable" title="Média por dia: (R$ 733,39 − R$ 1.111,56) ÷ R$ 1.111,56 = -34,0%">▼ ≈ -34,0%</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="marketplace-comparison" aria-labelledby="_R_8_">
+<h2 id="_R_8_">Comparativo por marketplace</h2>
+<p class="form-hint" id="_R_8H1_">A participação usa o faturamento total da seleção. Retorno s/ Ads divide o faturamento total pelo gasto em Ads e inclui vendas orgânicas.</p>
+<div class="marketplace-comparison__scroll" role="region" aria-labelledby="_R_8_" tabindex="0">
+<table aria-describedby="_R_8H1_">
+<thead>
+<tr>
+<th scope="col">Indicador</th>
+<th scope="col">Shopee</th>
+<th scope="col">Mercado Livre</th>
+<th scope="col">TikTok Shop</th>
+<th scope="col" class="marketplace-comparison__total">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Faturamento</th>
+<td>R$ 13.408,35</td>
+<td>R$ 13.275,90</td>
+<td>R$ 9.534,10</td>
+<td class="marketplace-comparison__total">R$ 36.218,35</td>
+</tr>
+<tr>
+<th scope="row">Participação no faturamento</th>
+<td>37,0%</td>
+<td>36,7%</td>
+<td>26,3%</td>
+<td class="marketplace-comparison__total">100,0%</td>
+</tr>
+<tr>
+<th scope="row">Pares vendidos</th>
+<td>213</td>
+<td>198</td>
+<td>134</td>
+<td class="marketplace-comparison__total">545</td>
+</tr>
+<tr>
+<th scope="row">Ticket médio por par</th>
+<td>R$ 62,95</td>
+<td>R$ 67,05</td>
+<td>R$ 71,15</td>
+<td class="marketplace-comparison__total">R$ 66,46</td>
+</tr>
+<tr>
+<th scope="row">Gasto em Ads</th>
+<td>R$ 717,81</td>
+<td>R$ 700,92</td>
+<td>R$ 497,14</td>
+<td class="marketplace-comparison__total">R$ 1.915,87</td>
+</tr>
+<tr>
+<th scope="row">Ads sobre faturamento</th>
+<td>5,4%</td>
+<td>5,3%</td>
+<td>5,2%</td>
+<td class="marketplace-comparison__total">5,3%</td>
+</tr>
+<tr>
+<th scope="row">Retorno s/ Ads</th>
+<td>18,68x</td>
+<td>18,94x</td>
+<td>19,18x</td>
+<td class="marketplace-comparison__total">18,90x</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="panel client-comparison" aria-labelledby="client-comparison-title">
+<div class="weekly-section-heading">
+<div class="help-row">
+<h2 class="panel-title" id="client-comparison-title">Comparação entre clientes</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_14p_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como ler a comparação entre clientes</span>
+</button>
+<p id="_R_14p_" class="help-note__text" hidden="">Cada barra soma as lojas marcadas daquele cliente. Todos os gráficos usam a mesma escala. Setas e percentuais comparam cada cliente com o mês anterior. ≈ indica comparação pelo ritmo diário.</p>
+</div>
+<span class="badge" role="status">1 mês · 2 clientes</span>
+</div>
+<div class="client-comparison__filters">
+<fieldset>
+<legend>Clientes no gráfico</legend>
+<div class="comparison-choices">
+<label>
+<input type="checkbox" checked=""/>Loja Alfa</label>
+<label>
+<input type="checkbox" checked=""/>Loja Beta &amp; Filhos</label>
+</div>
+</fieldset>
+<div class="field">
+<label class="field-label" for="client-chart-metric">Indicador</label>
+<select id="client-chart-metric" class="control">
+<option value="revenue" selected="">Faturamento</option>
+<option value="pairs">Pares vendidos</option>
+<option value="ads">Gasto em Ads</option>
+<option value="roas">Retorno s/ Ads</option>
+<option value="adsPerPair">Ads por par</option>
+<option value="avgPerDay">Pares/dia</option>
+</select>
+</div>
+</div>
+<p class="comparison-scale form-hint">Escala comum de 0 a R$ 22.323,30.</p>
+<p class="comparison-podium-note form-hint">Maior valor vence, entre os clientes selecionados. O pódio usa os valores cadastrados de cada mês; períodos parciais estão identificados. Empates compartilham a colocação.</p>
+<div class="comparison-panels">
+<figure class="comparison-figure" data-comparison-month="2026-12">
+<figcaption>
+<strong>Dezembro 2026</strong>
+</figcaption>
+<div class="comparison-scroll" role="region" aria-label="Indicadores de Dezembro 2026" tabindex="0">
+<ul class="comparison-columns">
+<li class="comparison-column">
+<div class="comparison-rank-slot">
+<span class="comparison-rank comparison-rank--1" role="img" aria-label="1º lugar em Faturamento: Loja Alfa" title="1º lugar em Faturamento: Loja Alfa">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="M8 3h8v6a4 4 0 0 1-8 0V3ZM8 5H4v2a4 4 0 0 0 4 4M16 5h4v2a4 4 0 0 1-4 4M12 13v5M8 21h8M9 18h6v3">
+</path>
+</svg>
+<span aria-hidden="true">1º</span>
+</span>
+</div>
+<div class="comparison-bar-track" aria-hidden="true">
+<span class="comparison-bar" style="--comparison-bar:1">
+</span>
+</div>
+<strong>Loja Alfa</strong>
+<span class="comparison-value">
+<span class="animated-value" data-final-value="R$ 22.323,30">
+<span class="animated-value__measure" aria-hidden="true">R$ 22.323,30</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 22.323,30</span>
+<span class="sr-only">R$ 22.323,30</span>
+</span>
+</span>
+<small>Parcial · 13 dias</small>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +1,8% vs mês anterior. Melhorou. Conta: Média por dia: (R$ 1.717,18 − R$ 1.687,31) ÷ R$ 1.687,31 = +1,8%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ +1,8%</span>
+<span class="sr-only">Estimativa. Alta +1,8% vs mês anterior. Melhorou.</span>
+</span>
+</li>
+<li class="comparison-column">
+<div class="comparison-rank-slot">
+<span class="comparison-rank comparison-rank--2" role="img" aria-label="2º lugar em Faturamento: Loja Beta &amp; Filhos" title="2º lugar em Faturamento: Loja Beta &amp; Filhos">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path d="m7 3 5 7 5-7M3 3h4M17 3h4M3 3l6 9M21 3l-6 9">
+</path>
+<circle cx="12" cy="16" r="5">
+</circle>
+</svg>
+<span aria-hidden="true">2º</span>
+</span>
+</div>
+<div class="comparison-bar-track" aria-hidden="true">
+<span class="comparison-bar" style="--comparison-bar:0.6224460541228224">
+</span>
+</div>
+<strong>Loja Beta &amp; Filhos</strong>
+<span class="comparison-value">
+<span class="animated-value" data-final-value="R$ 13.895,05">
+<span class="animated-value__measure" aria-hidden="true">R$ 13.895,05</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 13.895,05</span>
+<span class="sr-only">R$ 13.895,05</span>
+</span>
+</span>
+<small>Parcial · 13 dias</small>
+<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -36,1% vs mês anterior. Piorou. Conta: Média por dia: (R$ 1.068,85 − R$ 1.671,75) ÷ R$ 1.671,75 = -36,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ -36,1%</span>
+<span class="sr-only">Estimativa. Queda -36,1% vs mês anterior. Piorou.</span>
+</span>
+</li>
+</ul>
+</div>
+</figure>
+</div>
+</section>
+<section class="store-details" aria-labelledby="lojas-detalhes">
+<header class="help-row">
+<h2 class="panel-title" id="lojas-detalhes">Detalhamento por loja</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_4q_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como ler o detalhamento por loja</span>
+</button>
+<p id="_R_4q_" class="help-note__text" hidden="">Uma tabela por cliente. Variação do faturamento vs mês anterior; ≈ indica comparação pelo ritmo diário. Em Retorno s/ Ads e Ads por par do total, a conta usa as somas, não a média das lojas.</p>
+</header>
+<div class="store-details-grid">
+<article class="panel store-detail-client" aria-labelledby="lojas-cliente-alfa">
+<header class="store-detail-client-head">
+<h3 id="lojas-cliente-alfa">Loja Alfa</h3>
+<span class="form-hint">3 de 3 com lançamento</span>
+</header>
+<div class="store-table-wrap" tabindex="0" role="region" aria-labelledby="lojas-cliente-alfa">
+<table class="store-table wrap-head">
+<colgroup>
+<col class="store-col--name"/>
+<col class="store-col--pairs"/>
+<col class="store-col--revenue"/>
+<col class="store-col--ads"/>
+<col class="store-col--roas"/>
+<col class="store-col--adsPerPair"/>
+<col class="store-col--avgPerDay"/>
+<col class="store-col--revenuePerDay"/>
+<col class="store-col--adsPerDay"/>
+<col class="store-col--ticketPerPair"/>
+</colgroup>
+<thead>
+<tr>
+<th scope="col">Marketplace</th>
+<th scope="col">Pares vendidos</th>
+<th scope="col">Faturamento</th>
+<th scope="col">Gasto em Ads</th>
+<th scope="col">Retorno s/ Ads</th>
+<th scope="col">Ads por par</th>
+<th scope="col">Pares/dia</th>
+<th scope="col">Faturamento/dia</th>
+<th scope="col">Ads/dia</th>
+<th scope="col">Ticket médio por par</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Shopee<small>13 dias</small>
+</th>
+<td class="metric__value--mint">
+<span class="animated-value" data-final-value="86">
+<span class="animated-value__measure" aria-hidden="true">86</span>
+<span class="animated-value__visual" aria-hidden="true">86</span>
+<span class="sr-only">86</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 5.413,70">
+<span class="animated-value__measure" aria-hidden="true">R$ 5.413,70</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 5.413,70</span>
+<span class="sr-only">R$ 5.413,70</span>
+</span>
+<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -32,1% vs mês anterior. Piorou. Conta: Média por dia: (R$ 416,44 − R$ 613,48) ÷ R$ 613,48 = -32,1%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ -32,1%</span>
+<span class="sr-only">Estimativa. Queda -32,1% vs mês anterior. Piorou.</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 289,82">
+<span class="animated-value__measure" aria-hidden="true">R$ 289,82</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 289,82</span>
+<span class="sr-only">R$ 289,82</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="18,68x">
+<span class="animated-value__measure" aria-hidden="true">18,68x</span>
+<span class="animated-value__visual" aria-hidden="true">18,68x</span>
+<span class="sr-only">18,68x</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 3,37">
+<span class="animated-value__measure" aria-hidden="true">R$ 3,37</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 3,37</span>
+<span class="sr-only">R$ 3,37</span>
+</span>
+</td>
+<td class="metric__value--mint">
+<span class="animated-value" data-final-value="6,6">
+<span class="animated-value__measure" aria-hidden="true">6,6</span>
+<span class="animated-value__visual" aria-hidden="true">6,6</span>
+<span class="sr-only">6,6</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 416,44">
+<span class="animated-value__measure" aria-hidden="true">R$ 416,44</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 416,44</span>
+<span class="sr-only">R$ 416,44</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 22,29">
+<span class="animated-value__measure" aria-hidden="true">R$ 22,29</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 22,29</span>
+<span class="sr-only">R$ 22,29</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 62,95">
+<span class="animated-value__measure" aria-hidden="true">R$ 62,95</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 62,95</span>
+<span class="sr-only">R$ 62,95</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Mercado Livre<small>13 dias</small>
+</th>
+<td class="metric__value--mint">
+<span class="animated-value" data-final-value="110">
+<span class="animated-value__measure" aria-hidden="true">110</span>
+<span class="animated-value__visual" aria-hidden="true">110</span>
+<span class="sr-only">110</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 7.375,50">
+<span class="animated-value__measure" aria-hidden="true">R$ 7.375,50</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 7.375,50</span>
+<span class="sr-only">R$ 7.375,50</span>
+</span>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +23,3% vs mês anterior. Melhorou. Conta: Média por dia: (R$ 567,35 − R$ 460,23) ÷ R$ 460,23 = +23,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ +23,3%</span>
+<span class="sr-only">Estimativa. Alta +23,3% vs mês anterior. Melhorou.</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 389,40">
+<span class="animated-value__measure" aria-hidden="true">R$ 389,40</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 389,40</span>
+<span class="sr-only">R$ 389,40</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="18,94x">
+<span class="animated-value__measure" aria-hidden="true">18,94x</span>
+<span class="animated-value__visual" aria-hidden="true">18,94x</span>
+<span class="sr-only">18,94x</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 3,54">
+<span class="animated-value__measure" aria-hidden="true">R$ 3,54</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 3,54</span>
+<span class="sr-only">R$ 3,54</span>
+</span>
+</td>
+<td class="metric__value--mint">
+<span class="animated-value" data-final-value="8,5">
+<span class="animated-value__measure" aria-hidden="true">8,5</span>
+<span class="animated-value__visual" aria-hidden="true">8,5</span>
+<span class="sr-only">8,5</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 567,35">
+<span class="animated-value__measure" aria-hidden="true">R$ 567,35</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 567,35</span>
+<span class="sr-only">R$ 567,35</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 29,95">
+<span class="animated-value__measure" aria-hidden="true">R$ 29,95</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 29,95</span>
+<span class="sr-only">R$ 29,95</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 67,05">
+<span class="animated-value__measure" aria-hidden="true">R$ 67,05</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 67,05</span>
+<span class="sr-only">R$ 67,05</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">TikTok Shop<small>13 dias</small>
+</th>
+<td class="metric__value--mint">
+<span class="animated-value" data-final-value="134">
+<span class="animated-value__measure" aria-hidden="true">134</span>
+<span class="animated-value__visual" aria-hidden="true">134</span>
+<span class="sr-only">134</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 9.534,10">
+<span class="animated-value__measure" aria-hidden="true">R$ 9.534,10</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 9.534,10</span>
+<span class="sr-only">R$ 9.534,10</span>
+</span>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +19,5% vs mês anterior. Melhorou. Conta: Média por dia: (R$ 733,39 − R$ 613,60) ÷ R$ 613,60 = +19,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ +19,5%</span>
+<span class="sr-only">Estimativa. Alta +19,5% vs mês anterior. Melhorou.</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 497,14">
+<span class="animated-value__measure" aria-hidden="true">R$ 497,14</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 497,14</span>
+<span class="sr-only">R$ 497,14</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="19,18x">
+<span class="animated-value__measure" aria-hidden="true">19,18x</span>
+<span class="animated-value__visual" aria-hidden="true">19,18x</span>
+<span class="sr-only">19,18x</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 3,71">
+<span class="animated-value__measure" aria-hidden="true">R$ 3,71</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 3,71</span>
+<span class="sr-only">R$ 3,71</span>
+</span>
+</td>
+<td class="metric__value--mint">
+<span class="animated-value" data-final-value="10,3">
+<span class="animated-value__measure" aria-hidden="true">10,3</span>
+<span class="animated-value__visual" aria-hidden="true">10,3</span>
+<span class="sr-only">10,3</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 733,39">
+<span class="animated-value__measure" aria-hidden="true">R$ 733,39</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 733,39</span>
+<span class="sr-only">R$ 733,39</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 38,24">
+<span class="animated-value__measure" aria-hidden="true">R$ 38,24</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 38,24</span>
+<span class="sr-only">R$ 38,24</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 71,15">
+<span class="animated-value__measure" aria-hidden="true">R$ 71,15</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 71,15</span>
+<span class="sr-only">R$ 71,15</span>
+</span>
+</td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<th scope="row">Total do cliente</th>
+<td>
+<span class="animated-value" data-final-value="330">
+<span class="animated-value__measure" aria-hidden="true">330</span>
+<span class="animated-value__visual" aria-hidden="true">330</span>
+<span class="sr-only">330</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="R$ 22.323,30">
+<span class="animated-value__measure" aria-hidden="true">R$ 22.323,30</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 22.323,30</span>
+<span class="sr-only">R$ 22.323,30</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="R$ 1.176,36">
+<span class="animated-value__measure" aria-hidden="true">R$ 1.176,36</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 1.176,36</span>
+<span class="sr-only">R$ 1.176,36</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="18,98x">
+<span class="animated-value__measure" aria-hidden="true">18,98x</span>
+<span class="animated-value__visual" aria-hidden="true">18,98x</span>
+<span class="sr-only">18,98x</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="R$ 3,56">
+<span class="animated-value__measure" aria-hidden="true">R$ 3,56</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 3,56</span>
+<span class="sr-only">R$ 3,56</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="25,4">
+<span class="animated-value__measure" aria-hidden="true">25,4</span>
+<span class="animated-value__visual" aria-hidden="true">25,4</span>
+<span class="sr-only">25,4</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="R$ 1.717,18">
+<span class="animated-value__measure" aria-hidden="true">R$ 1.717,18</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 1.717,18</span>
+<span class="sr-only">R$ 1.717,18</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="R$ 90,49">
+<span class="animated-value__measure" aria-hidden="true">R$ 90,49</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 90,49</span>
+<span class="sr-only">R$ 90,49</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="R$ 67,65">
+<span class="animated-value__measure" aria-hidden="true">R$ 67,65</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 67,65</span>
+<span class="sr-only">R$ 67,65</span>
+</span>
+</td>
+</tr>
+</tfoot>
+</table>
+</div>
+</article>
+<article class="panel store-detail-client" aria-labelledby="lojas-cliente-beta">
+<header class="store-detail-client-head">
+<h3 id="lojas-cliente-beta">Loja Beta &amp; Filhos</h3>
+<span class="form-hint">2 de 4 com lançamento</span>
+</header>
+<div class="store-table-wrap" tabindex="0" role="region" aria-labelledby="lojas-cliente-beta">
+<table class="store-table wrap-head">
+<colgroup>
+<col class="store-col--name"/>
+<col class="store-col--pairs"/>
+<col class="store-col--revenue"/>
+<col class="store-col--ads"/>
+<col class="store-col--roas"/>
+<col class="store-col--adsPerPair"/>
+<col class="store-col--avgPerDay"/>
+<col class="store-col--revenuePerDay"/>
+<col class="store-col--adsPerDay"/>
+<col class="store-col--ticketPerPair"/>
+</colgroup>
+<thead>
+<tr>
+<th scope="col">Marketplace</th>
+<th scope="col">Pares vendidos</th>
+<th scope="col">Faturamento</th>
+<th scope="col">Gasto em Ads</th>
+<th scope="col">Retorno s/ Ads</th>
+<th scope="col">Ads por par</th>
+<th scope="col">Pares/dia</th>
+<th scope="col">Faturamento/dia</th>
+<th scope="col">Ads/dia</th>
+<th scope="col">Ticket médio por par</th>
+</tr>
+</thead>
+<tbody>
+<tr class="store-table__empty">
+<th scope="row">Lançamentos anteriores</th>
+<td colSpan="9">Sem lançamento neste período</td>
+</tr>
+<tr>
+<th scope="row">Shopee<small>13 dias</small>
+</th>
+<td class="metric__value--mint">
+<span class="animated-value" data-final-value="127">
+<span class="animated-value__measure" aria-hidden="true">127</span>
+<span class="animated-value__visual" aria-hidden="true">127</span>
+<span class="sr-only">127</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 7.994,65">
+<span class="animated-value__measure" aria-hidden="true">R$ 7.994,65</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 7.994,65</span>
+<span class="sr-only">R$ 7.994,65</span>
+</span>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +20,3% vs mês anterior. Melhorou. Conta: Média por dia: (R$ 614,97 − R$ 511,23) ÷ R$ 511,23 = +20,3%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ +20,3%</span>
+<span class="sr-only">Estimativa. Alta +20,3% vs mês anterior. Melhorou.</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 427,99">
+<span class="animated-value__measure" aria-hidden="true">R$ 427,99</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 427,99</span>
+<span class="sr-only">R$ 427,99</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="18,68x">
+<span class="animated-value__measure" aria-hidden="true">18,68x</span>
+<span class="animated-value__visual" aria-hidden="true">18,68x</span>
+<span class="sr-only">18,68x</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 3,37">
+<span class="animated-value__measure" aria-hidden="true">R$ 3,37</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 3,37</span>
+<span class="sr-only">R$ 3,37</span>
+</span>
+</td>
+<td class="metric__value--mint">
+<span class="animated-value" data-final-value="9,8">
+<span class="animated-value__measure" aria-hidden="true">9,8</span>
+<span class="animated-value__visual" aria-hidden="true">9,8</span>
+<span class="sr-only">9,8</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 614,97">
+<span class="animated-value__measure" aria-hidden="true">R$ 614,97</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 614,97</span>
+<span class="sr-only">R$ 614,97</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 32,92">
+<span class="animated-value__measure" aria-hidden="true">R$ 32,92</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 32,92</span>
+<span class="sr-only">R$ 32,92</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 62,95">
+<span class="animated-value__measure" aria-hidden="true">R$ 62,95</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 62,95</span>
+<span class="sr-only">R$ 62,95</span>
+</span>
+</td>
+</tr>
+<tr>
+<th scope="row">Mercado Livre<small>13 dias</small>
+</th>
+<td class="metric__value--mint">
+<span class="animated-value" data-final-value="88">
+<span class="animated-value__measure" aria-hidden="true">88</span>
+<span class="animated-value__visual" aria-hidden="true">88</span>
+<span class="sr-only">88</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 5.900,40">
+<span class="animated-value__measure" aria-hidden="true">R$ 5.900,40</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 5.900,40</span>
+<span class="sr-only">R$ 5.900,40</span>
+</span>
+<span data-variation="true" class="metric-trend variation variation--unfavorable" title="Queda -31,5% vs mês anterior. Piorou. Conta: Média por dia: (R$ 453,88 − R$ 662,55) ÷ R$ 662,55 = -31,5%.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>≈ -31,5%</span>
+<span class="sr-only">Estimativa. Queda -31,5% vs mês anterior. Piorou.</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 311,52">
+<span class="animated-value__measure" aria-hidden="true">R$ 311,52</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 311,52</span>
+<span class="sr-only">R$ 311,52</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="18,94x">
+<span class="animated-value__measure" aria-hidden="true">18,94x</span>
+<span class="animated-value__visual" aria-hidden="true">18,94x</span>
+<span class="sr-only">18,94x</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 3,54">
+<span class="animated-value__measure" aria-hidden="true">R$ 3,54</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 3,54</span>
+<span class="sr-only">R$ 3,54</span>
+</span>
+</td>
+<td class="metric__value--mint">
+<span class="animated-value" data-final-value="6,8">
+<span class="animated-value__measure" aria-hidden="true">6,8</span>
+<span class="animated-value__visual" aria-hidden="true">6,8</span>
+<span class="sr-only">6,8</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 453,88">
+<span class="animated-value__measure" aria-hidden="true">R$ 453,88</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 453,88</span>
+<span class="sr-only">R$ 453,88</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 23,96">
+<span class="animated-value__measure" aria-hidden="true">R$ 23,96</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 23,96</span>
+<span class="sr-only">R$ 23,96</span>
+</span>
+</td>
+<td class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 67,05">
+<span class="animated-value__measure" aria-hidden="true">R$ 67,05</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 67,05</span>
+<span class="sr-only">R$ 67,05</span>
+</span>
+</td>
+</tr>
+<tr class="store-table__empty">
+<th scope="row">TikTok Shop</th>
+<td colSpan="9">Sem lançamento neste período</td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<th scope="row">Total do cliente</th>
+<td>
+<span class="animated-value" data-final-value="215">
+<span class="animated-value__measure" aria-hidden="true">215</span>
+<span class="animated-value__visual" aria-hidden="true">215</span>
+<span class="sr-only">215</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="R$ 13.895,05">
+<span class="animated-value__measure" aria-hidden="true">R$ 13.895,05</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 13.895,05</span>
+<span class="sr-only">R$ 13.895,05</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="R$ 739,51">
+<span class="animated-value__measure" aria-hidden="true">R$ 739,51</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 739,51</span>
+<span class="sr-only">R$ 739,51</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="18,79x">
+<span class="animated-value__measure" aria-hidden="true">18,79x</span>
+<span class="animated-value__visual" aria-hidden="true">18,79x</span>
+<span class="sr-only">18,79x</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="R$ 3,44">
+<span class="animated-value__measure" aria-hidden="true">R$ 3,44</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 3,44</span>
+<span class="sr-only">R$ 3,44</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="16,5">
+<span class="animated-value__measure" aria-hidden="true">16,5</span>
+<span class="animated-value__visual" aria-hidden="true">16,5</span>
+<span class="sr-only">16,5</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="R$ 1.068,85">
+<span class="animated-value__measure" aria-hidden="true">R$ 1.068,85</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 1.068,85</span>
+<span class="sr-only">R$ 1.068,85</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="R$ 56,89">
+<span class="animated-value__measure" aria-hidden="true">R$ 56,89</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 56,89</span>
+<span class="sr-only">R$ 56,89</span>
+</span>
+</td>
+<td>
+<span class="animated-value" data-final-value="R$ 64,63">
+<span class="animated-value__measure" aria-hidden="true">R$ 64,63</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 64,63</span>
+<span class="sr-only">R$ 64,63</span>
+</span>
+</td>
+</tr>
+</tfoot>
+</table>
+</div>
+</article>
+</div>
+</section>
+</main>

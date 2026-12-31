@@ -1,0 +1,485 @@
+<div class="page weekly-page">
+<header class="weekly-page-head">
+<div>
+<h1 class="page-title" tabindex="-1">Controle semanal</h1>
+<p class="form-hint">Vendas por dia e relatório para o cliente</p>
+</div>
+<div class="weekly-head-actions">
+<button type="button" class="btn-secondary">Voltar ao mensal</button>
+<button type="button" class="btn-primary">Gerar relatório PDF</button>
+</div>
+</header>
+<section class="panel weekly-filters" aria-label="Filtros do controle semanal">
+<div class="field">
+<label class="field-label" for="semana-cliente">Cliente</label>
+<select id="semana-cliente" class="control">
+<option value="alfa" selected="">Loja Alfa</option>
+<option value="beta">Loja Beta &amp; Filhos</option>
+</select>
+</div>
+<div class="field">
+<label class="field-label" for="semana-marketplace">Marketplace</label>
+<select id="semana-marketplace" class="control">
+<option value="geral" selected="">Geral (todos)</option>
+<option value="alfa-0">Shopee</option>
+<option value="alfa-1">Mercado Livre</option>
+<option value="alfa-2">TikTok Shop</option>
+</select>
+</div>
+<div class="field">
+<label class="field-label" for="semana-data">Semana que contém o dia</label>
+<input id="semana-data" type="date" class="control" min="1900-01-01" max="2200-12-31" value="2026-12-14"/>
+</div>
+<div class="weekly-date-navigation">
+<button type="button" class="btn-secondary" aria-label="Semana anterior">←</button>
+<button type="button" class="btn-secondary" aria-label="Próxima semana">→</button>
+<button type="button" class="btn-link" disabled="">Esta semana</button>
+</div>
+<p class="weekly-period">
+<strong>14/12/2026 a 20/12/2026</strong>
+<span>Semana em andamento · segunda a domingo</span>
+</p>
+</section>
+<div role="status" aria-atomic="true">
+</div>
+<div role="alert" aria-atomic="true">
+</div>
+<main class="weekly-workspace" aria-label="Controle semanal de Loja Alfa">
+<section class="panel weekly-summary" aria-labelledby="resumo-semana-titulo">
+<div class="weekly-section-heading">
+<h2 id="resumo-semana-titulo" class="panel-title">Resumo da semana · Todos os marketplaces</h2>
+<span class="badge">1/7 dias informados</span>
+</div>
+<dl class="weekly-metrics">
+<div class="weekly-metric">
+<dt>Faturamento</dt>
+<dd class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 2.752,00">
+<span class="animated-value__measure" aria-hidden="true">R$ 2.752,00</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 2.752,00</span>
+<span class="sr-only">R$ 2.752,00</span>
+</span>
+</dd>
+<dd>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +72,0% nos dias comparáveis da semana anterior. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+72,0%</span>
+<span class="sr-only">Alta +72,0% nos dias comparáveis da semana anterior. Melhorou.</span>
+</span>
+</dd>
+<dd class="weekly-daily">Média/dia <strong>
+<span class="animated-value" data-final-value="R$ 2.752,00">
+<span class="animated-value__measure" aria-hidden="true">R$ 2.752,00</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 2.752,00</span>
+<span class="sr-only">R$ 2.752,00</span>
+</span>
+</strong>
+</dd>
+</div>
+<div class="weekly-metric">
+<dt>Pares vendidos</dt>
+<dd class="metric__value--mint">
+<span class="animated-value" data-final-value="43">
+<span class="animated-value__measure" aria-hidden="true">43</span>
+<span class="animated-value__visual" aria-hidden="true">43</span>
+<span class="sr-only">43</span>
+</span>
+</dd>
+<dd>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +72,0% nos dias comparáveis da semana anterior. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+72,0%</span>
+<span class="sr-only">Alta +72,0% nos dias comparáveis da semana anterior. Melhorou.</span>
+</span>
+</dd>
+</div>
+<div class="weekly-metric">
+<dt>Gasto em Ads</dt>
+<dd class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 126,00">
+<span class="animated-value__measure" aria-hidden="true">R$ 126,00</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 126,00</span>
+<span class="sr-only">R$ 126,00</span>
+</span>
+</dd>
+<dd>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +50,0% nos dias comparáveis da semana anterior. Faturamento subiu mais que o gasto. A cor do gasto em Ads considera Retorno s/ Ads e Ads por par. Eficiência melhor em verde, pior em vermelho. Sinais conflitantes, estáveis ou incompletos ficam neutros.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+50,0%</span>
+<span class="sr-only">Alta +50,0% nos dias comparáveis da semana anterior. Faturamento subiu mais que o gasto.</span>
+</span>
+</dd>
+<dd class="weekly-daily">Média/dia <strong>
+<span class="animated-value" data-final-value="R$ 126,00">
+<span class="animated-value__measure" aria-hidden="true">R$ 126,00</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 126,00</span>
+<span class="sr-only">R$ 126,00</span>
+</span>
+</strong>
+</dd>
+</div>
+<div class="weekly-metric">
+<dt>Retorno s/ Ads</dt>
+<dd class="metric__value--lavender">
+<span class="animated-value" data-final-value="21,84x">
+<span class="animated-value__measure" aria-hidden="true">21,84x</span>
+<span class="animated-value__visual" aria-hidden="true">21,84x</span>
+<span class="sr-only">21,84x</span>
+</span>
+</dd>
+<dd>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +14,7% nos dias comparáveis da semana anterior. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+14,7%</span>
+<span class="sr-only">Alta +14,7% nos dias comparáveis da semana anterior. Melhorou.</span>
+</span>
+</dd>
+</div>
+<div class="weekly-metric">
+<dt>Ads por par</dt>
+<dd class="metric__value--lavender">
+<span class="animated-value" data-final-value="R$ 2,93">
+<span class="animated-value__measure" aria-hidden="true">R$ 2,93</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 2,93</span>
+<span class="sr-only">R$ 2,93</span>
+</span>
+</dd>
+<dd>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Queda -12,8% nos dias comparáveis da semana anterior. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="m2 4.5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>-12,8%</span>
+<span class="sr-only">Queda -12,8% nos dias comparáveis da semana anterior. Melhorou.</span>
+</span>
+</dd>
+</div>
+<div class="weekly-metric">
+<dt>Pares/dia</dt>
+<dd class="metric__value--mint">
+<span class="animated-value" data-final-value="43,0">
+<span class="animated-value__measure" aria-hidden="true">43,0</span>
+<span class="animated-value__visual" aria-hidden="true">43,0</span>
+<span class="sr-only">43,0</span>
+</span>
+</dd>
+<dd>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +72,0% nos dias comparáveis da semana anterior. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+72,0%</span>
+<span class="sr-only">Alta +72,0% nos dias comparáveis da semana anterior. Melhorou.</span>
+</span>
+</dd>
+</div>
+</dl>
+<p class="form-hint">2 de 21 registros possíveis de marketplace/dia. Comparação com 07/12/2026 a 13/12/2026: 2 registros em comum (1 dia). As médias usam os dias informados. Retorno s/ Ads inclui todas as vendas; Ads por par inclui somente anúncios.</p>
+</section>
+<section class="panel weekly-entry-prompt">
+<div>
+<div class="help-row">
+<h2 class="panel-title">Lançar as vendas diárias</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_4l7_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Como os diários funcionam</span>
+</button>
+<p id="_R_4l7_" class="help-note__text" hidden="">Os diários ficam separados do fechamento mensal e não o alteram; o backup inclui os dois. Dia sem preencher continua desconhecido: para um dia sem vendas, lance zero.</p>
+</div>
+<p>Escolha um marketplace para preencher pares, faturamento e Ads de cada dia.</p>
+</div>
+<div class="weekly-market-entry-actions">
+<button type="button" class="btn-secondary">Shopee</button>
+<button type="button" class="btn-secondary">Mercado Livre</button>
+<button type="button" class="btn-secondary">TikTok Shop</button>
+</div>
+</section>
+<section class="panel weekly-charts" aria-labelledby="semana-graficos-titulo">
+<div class="weekly-section-heading">
+<h2 id="semana-graficos-titulo" class="panel-title">Evolução e marketplaces</h2>
+<span class="form-hint">Valores salvos</span>
+</div>
+<div class="year-controls" role="group" aria-label="Indicador do gráfico semanal">
+<button type="button" class="market-filter is-active" aria-pressed="true">Faturamento</button>
+<button type="button" class="market-filter" aria-pressed="false">Pares vendidos</button>
+<button type="button" class="market-filter" aria-pressed="false">Gasto em Ads</button>
+<button type="button" class="market-filter" aria-pressed="false">Retorno s/ Ads</button>
+<button type="button" class="market-filter" aria-pressed="false">Ads por par</button>
+<button type="button" class="market-filter" aria-pressed="false">Pares/dia</button>
+</div>
+<div class="year-chart-wrap" role="region" aria-label="Gráfico diário da semana com rolagem horizontal" tabindex="0">
+<svg class="year-chart week-chart" viewBox="0 0 684 320" style="min-width:684px" aria-label="Faturamento por dia da semana">
+<line x1="20" x2="664" y1="230" y2="230" stroke="var(--color-divider)">
+</line>
+<g class="year-chart-month" tabindex="0" role="button" aria-pressed="true" aria-label="seg. 14/12/2026, R$ 2.752,00, +72,0% em dias comparáveis da semana anterior">
+<title>14/12/2026: R$ 2.752,00</title>
+<rect class="year-chart-hit" x="24" y="20" width="84" height="284" rx="6">
+</rect>
+<rect class="bar" x="44" y="30" width="44" height="200" rx="4" style="--bar-scale:1;opacity:1">
+</rect>
+<text x="66" y="250" text-anchor="middle">seg. 14</text>
+<text x="66" y="280" text-anchor="middle" class="year-chart-percent up">+72,0%</text>
+</g>
+<g class="year-chart-month" tabindex="0" role="button" aria-pressed="false" aria-label="ter. 15/12/2026, Sem lançamento, — em dias comparáveis da semana anterior">
+<title>15/12/2026: Sem lançamento</title>
+<rect class="year-chart-hit" x="116" y="20" width="84" height="284" rx="6">
+</rect>
+<rect class="bar" x="136" y="30" width="44" height="200" rx="4" style="--bar-scale:0;opacity:0">
+</rect>
+<text x="158" y="220" text-anchor="middle">—</text>
+<text x="158" y="250" text-anchor="middle">ter. 15</text>
+<text x="158" y="280" text-anchor="middle" class="year-chart-percent neutral">—</text>
+</g>
+<g class="year-chart-month" tabindex="0" role="button" aria-pressed="false" aria-label="qua. 16/12/2026, Sem lançamento, — em dias comparáveis da semana anterior">
+<title>16/12/2026: Sem lançamento</title>
+<rect class="year-chart-hit" x="208" y="20" width="84" height="284" rx="6">
+</rect>
+<rect class="bar" x="228" y="30" width="44" height="200" rx="4" style="--bar-scale:0;opacity:0">
+</rect>
+<text x="250" y="220" text-anchor="middle">—</text>
+<text x="250" y="250" text-anchor="middle">qua. 16</text>
+<text x="250" y="280" text-anchor="middle" class="year-chart-percent neutral">—</text>
+</g>
+<g class="year-chart-month" tabindex="0" role="button" aria-pressed="false" aria-label="qui. 17/12/2026, Sem lançamento, — em dias comparáveis da semana anterior">
+<title>17/12/2026: Sem lançamento</title>
+<rect class="year-chart-hit" x="300" y="20" width="84" height="284" rx="6">
+</rect>
+<rect class="bar" x="320" y="30" width="44" height="200" rx="4" style="--bar-scale:0;opacity:0">
+</rect>
+<text x="342" y="220" text-anchor="middle">—</text>
+<text x="342" y="250" text-anchor="middle">qui. 17</text>
+<text x="342" y="280" text-anchor="middle" class="year-chart-percent neutral">—</text>
+</g>
+<g class="year-chart-month" tabindex="0" role="button" aria-pressed="false" aria-label="sex. 18/12/2026, Sem lançamento, — em dias comparáveis da semana anterior">
+<title>18/12/2026: Sem lançamento</title>
+<rect class="year-chart-hit" x="392" y="20" width="84" height="284" rx="6">
+</rect>
+<rect class="bar" x="412" y="30" width="44" height="200" rx="4" style="--bar-scale:0;opacity:0">
+</rect>
+<text x="434" y="220" text-anchor="middle">—</text>
+<text x="434" y="250" text-anchor="middle">sex. 18</text>
+<text x="434" y="280" text-anchor="middle" class="year-chart-percent neutral">—</text>
+</g>
+<g class="year-chart-month" tabindex="0" role="button" aria-pressed="false" aria-label="sáb. 19/12/2026, Sem lançamento, — em dias comparáveis da semana anterior">
+<title>19/12/2026: Sem lançamento</title>
+<rect class="year-chart-hit" x="484" y="20" width="84" height="284" rx="6">
+</rect>
+<rect class="bar" x="504" y="30" width="44" height="200" rx="4" style="--bar-scale:0;opacity:0">
+</rect>
+<text x="526" y="220" text-anchor="middle">—</text>
+<text x="526" y="250" text-anchor="middle">sáb. 19</text>
+<text x="526" y="280" text-anchor="middle" class="year-chart-percent neutral">—</text>
+</g>
+<g class="year-chart-month" tabindex="0" role="button" aria-pressed="false" aria-label="dom. 20/12/2026, Sem lançamento, — em dias comparáveis da semana anterior">
+<title>20/12/2026: Sem lançamento</title>
+<rect class="year-chart-hit" x="576" y="20" width="84" height="284" rx="6">
+</rect>
+<rect class="bar" x="596" y="30" width="44" height="200" rx="4" style="--bar-scale:0;opacity:0">
+</rect>
+<text x="618" y="220" text-anchor="middle">—</text>
+<text x="618" y="250" text-anchor="middle">dom. 20</text>
+<text x="618" y="280" text-anchor="middle" class="year-chart-percent neutral">—</text>
+</g>
+</svg>
+</div>
+<div class="year-chart-detail">
+<strong>14/12/2026 · R$ 2.752,00</strong>
+<span>2 marketplaces informados</span>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +72,0% em 2 marketplaces comparáveis da semana anterior. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+72,0%</span>
+<span class="sr-only">Alta +72,0% em 2 marketplaces comparáveis da semana anterior. Melhorou.</span>
+</span>
+</div>
+<p class="form-hint">Os percentuais usam os mesmos marketplaces e dias da semana com dados nas duas semanas. — indica ausência de base válida. Os valores das barras são os totais informados no filtro.</p>
+<h3 class="weekly-subtitle">Faturamento por marketplace</h3>
+<div class="weekly-market-bars">
+<div class="weekly-market-bar">
+<div class="weekly-market-bar__text">
+<strong>Mercado Livre</strong>
+<span>R$ 1.408,00</span>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +69,2% vs semana anterior. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+69,2%</span>
+<span class="sr-only">Alta +69,2% vs semana anterior. Melhorou.</span>
+</span>
+</div>
+<div class="weekly-market-track" aria-hidden="true">
+<span style="--bar-scale:1">
+</span>
+</div>
+<p class="form-hint">1 de 7 dias informados · 51,2% do faturamento</p>
+</div>
+<div class="weekly-market-bar">
+<div class="weekly-market-bar__text">
+<strong>Shopee</strong>
+<span>R$ 1.344,00</span>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +75,0% vs semana anterior. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+75,0%</span>
+<span class="sr-only">Alta +75,0% vs semana anterior. Melhorou.</span>
+</span>
+</div>
+<div class="weekly-market-track" aria-hidden="true">
+<span style="--bar-scale:0.9545454545454546">
+</span>
+</div>
+<p class="form-hint">1 de 7 dias informados · 48,8% do faturamento</p>
+</div>
+<div class="weekly-market-bar">
+<div class="weekly-market-bar__text">
+<strong>TikTok Shop</strong>
+<span>—</span>
+<span class="metric-trend metric-trend--empty" title="vs semana anterior">—<span class="sr-only"> Sem base comparável</span>
+</span>
+</div>
+<div class="weekly-market-track" aria-hidden="true">
+<span style="--bar-scale:0">
+</span>
+</div>
+<p class="form-hint">0 de 7 dias informados · 0,0% do faturamento</p>
+</div>
+</div>
+</section>
+<section class="panel weekly-insights" aria-labelledby="leitura-semana-titulo">
+<div class="help-row">
+<h2 id="leitura-semana-titulo" class="panel-title">Leitura da semana</h2>
+<button type="button" class="help-toggle" aria-expanded="false" aria-controls="_R_167_">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9">
+</circle>
+<path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.3-2.4 3.6">
+</path>
+<path d="M12 17h.01">
+</path>
+</svg>
+<span class="sr-only">Limites da leitura da semana</span>
+</button>
+<p id="_R_167_" class="help-note__text" hidden="">As observações se limitam aos dados informados. Quedas não identificam causas nem comprovam lucro ou prejuízo.</p>
+</div>
+<ul>
+<li>Maior faturamento informado: Mercado Livre, R$ 1.408,00 (51,2% do faturamento informado), em 1 dia registrado.</li>
+<li>Cobertura parcial: 2 de 21 registros possíveis de marketplace/dia. Campo vazio significa dado não informado; zero precisa ser registrado explicitamente.</li>
+</ul>
+</section>
+<section class="panel" aria-labelledby="detalhes-semana-titulo">
+<h2 id="detalhes-semana-titulo" class="panel-title">Detalhamento por marketplace</h2>
+<div class="weekly-table-wrap" role="region" aria-label="Tabela de desempenho semanal por marketplace" tabindex="0">
+<table class="year-table">
+<thead>
+<tr>
+<th scope="col">Marketplace</th>
+<th scope="col">Dias</th>
+<th scope="col">Pares vendidos</th>
+<th scope="col">Faturamento</th>
+<th scope="col">Gasto em Ads</th>
+<th scope="col">Retorno s/ Ads</th>
+<th scope="col">Ads por par</th>
+<th scope="col">Faturamento vs anterior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">
+<button type="button" class="btn-link">Mercado Livre</button>
+</th>
+<td>1/7</td>
+<td>22</td>
+<td>R$ 1.408,00</td>
+<td>R$ 63,00</td>
+<td>22,35x</td>
+<td>R$ 2,86</td>
+<td>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +69,2% vs semana anterior. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+69,2%</span>
+<span class="sr-only">Alta +69,2% vs semana anterior. Melhorou.</span>
+</span>
+<small>1 dia comparável</small>
+</td>
+</tr>
+<tr>
+<th scope="row">
+<button type="button" class="btn-link">Shopee</button>
+</th>
+<td>1/7</td>
+<td>21</td>
+<td>R$ 1.344,00</td>
+<td>R$ 63,00</td>
+<td>21,33x</td>
+<td>R$ 3,00</td>
+<td>
+<span data-variation="true" class="metric-trend variation variation--favorable" title="Alta +75,0% vs semana anterior. Melhorou.">
+<span aria-hidden="true" class="metric-trend__value">
+<svg viewBox="0 0 12 12" width="12" height="12" focusable="false">
+<path d="M2 7.5 6 3.5l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+</path>
+</svg>+75,0%</span>
+<span class="sr-only">Alta +75,0% vs semana anterior. Melhorou.</span>
+</span>
+<small>1 dia comparável</small>
+</td>
+</tr>
+<tr>
+<th scope="row">
+<button type="button" class="btn-link">TikTok Shop</button>
+</th>
+<td>0/7</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>
+<span class="metric-trend metric-trend--empty" title="vs semana anterior">—<span class="sr-only"> Sem base comparável</span>
+</span>
+<small>0 dias comparáveis</small>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+<dialog class="dialog" aria-labelledby="_R_8_" aria-describedby="_R_8H1_">
+<h2 id="_R_8_" class="dialog-title">Descartar alterações não salvas?</h2>
+<p id="_R_8H1_" class="dialog-text">Os valores digitados nesta semana ainda não foram salvos. Você pode continuar editando ou descartá-los para mudar a seleção.</p>
+<div class="dialog-actions">
+<button type="button" class="btn-secondary">Continuar editando</button>
+<button type="button" class="btn-secondary">Descartar alterações</button>
+</div>
+</dialog>
+</div>

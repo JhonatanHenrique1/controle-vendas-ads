@@ -1,0 +1,71 @@
+<section class="ads-budget" aria-labelledby="limite-ads-titulo">
+<div class="ads-budget__heading">
+<h3 id="limite-ads-titulo">Limite de Ads</h3>
+<form class="ads-target" data-unsaved="false" noValidate="">
+<label for="teto-unidade">Unidade do teto</label>
+<select id="teto-unidade" class="control">
+<option value="pair" selected="">R$/par</option>
+<option value="percent">% do faturamento</option>
+</select>
+<label for="teto-por-par" class="sr-only">Valor do teto</label>
+<div class="ads-target__field">
+<span aria-hidden="true">R$</span>
+<input id="teto-por-par" class="control" type="text" inputMode="decimal" placeholder="Sem teto" aria-describedby="teto-escopo" value="4,20"/>
+</div>
+<button type="submit" class="btn-secondary btn-compact">Aplicar</button>
+</form>
+</div>
+<p id="teto-escopo" class="ads-budget__note">Teto próprio deste marketplace, somente para o mês selecionado.<button class="budget-reset" type="button">Usar padrão</button>
+</p>
+<div class="ads-budget__consumption budget--near">
+<label for="teto-consumo">84,3% do teto consumido</label>
+<progress id="teto-consumo" max="1000" value="843">
+</progress>
+</div>
+<div class="ads-budget__grid">
+<div>
+<h4>Teto até agora</h4>
+<p class="ads-budget__value" data-budget="allowed">
+<span class="animated-value" data-final-value="R$ 462,00">
+<span class="animated-value__measure" aria-hidden="true">R$ 462,00</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 462,00</span>
+<span class="sr-only">R$ 462,00</span>
+</span>
+</p>
+<p class="ads-budget__caption">Sobre os lançamentos realizados</p>
+</div>
+<div>
+<h4>Saldo até agora</h4>
+<p class="ads-budget__value budget--near" data-budget="balance">
+<span class="animated-value" data-final-value="R$ 72,60">
+<span class="animated-value__measure" aria-hidden="true">R$ 72,60</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 72,60</span>
+<span class="sr-only">R$ 72,60</span>
+</span>
+</p>
+<p class="ads-budget__caption">R$ 389,40 já gastos em Ads</p>
+</div>
+<div>
+<h4>Ainda cabe no mês <span class="ads-budget__estimated">estimado</span>
+</h4>
+<p class="ads-budget__value metric__value--mint" data-budget="remaining">
+<span class="animated-value" data-final-value="R$ 712,29">
+<span class="animated-value__measure" aria-hidden="true">R$ 712,29</span>
+<span class="animated-value__visual" aria-hidden="true">R$ 712,29</span>
+<span class="sr-only">R$ 712,29</span>
+</span>
+</p>
+<p class="ads-budget__caption">R$ 39,57/dia nos 18 dias restantes<span class="ads-budget__conditional">Depende de manter a projeção de vendas.</span>
+</p>
+</div>
+</div>
+<p class="ads-budget__outlook">Teto de Ads no fechamento: <strong>R$ 1.101,69</strong>. O gasto projetado está dentro desse teto.</p>
+<details class="projection__help ads-budget__help">
+<summary>Como usar este limite</summary>
+<p class="help-math">Saldo: R$ 462,00 de teto − R$ 389,40 de Ads = R$ 72,60</p>
+<p class="help-math">Ainda cabe: R$ 1.101,69 de teto projetado − R$ 389,40 de Ads = R$ 712,29</p>
+<p>O teto usa os pares vendidos ou o faturamento realizado, conforme a unidade de cada marketplace. O saldo desconta o Ads já gasto. Estar abaixo do teto não significa que você deva gastar a diferença.</p>
+<p>Ainda cabe no mês = teto calculado pela projeção − Ads já gasto, com mínimo de zero. Cada marketplace é projetado pela própria data de corte e, na visão geral, somamos os limites. Tetos e saldos são arredondados para baixo no centavo, uma única vez.</p>
+<p>A verba estimada depende de manter o ritmo de vendas até a data de corte informada. Ela não é verba já disponível: reavalie os acumulados ao longo do mês. O valor não representa lucro nem custo total do produto.</p>
+</details>
+</section>
