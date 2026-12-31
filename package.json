@@ -1,0 +1,43 @@
+{
+  "name": "controle-vendas-ads",
+  "private": true,
+  "version": "1.20.0",
+  "type": "module",
+  "description": "Controle mensal de vendas de pares e investimento em anúncios, com lançamento manual e dados salvos no navegador.",
+  "scripts": {
+    "predev": "npm run pricing:sync",
+    "dev": "vite",
+    "prebuild": "npm run pricing:sync",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"precificador/{src,tests}/**/*.{js,cjs,css}\" \"scripts/*.mjs\"",
+    "test": "vitest run",
+    "test:pricing": "node --test precificador/tests/*.test.cjs",
+    "test:rust": "cargo test --manifest-path src-tauri/Cargo.toml --locked --release",
+    "check": "npm run typecheck && npm test && npm run test:pricing && npm run test:rust",
+    "abrir": "node scripts/abrir-controle.mjs",
+    "atalho": "node scripts/criar-atalho.mjs",
+    "icon": "node scripts/generate-icon.mjs",
+    "tauri": "tauri",
+    "installer": "npm run check && tauri build",
+    "pricing:sync": "node scripts/sync-pricing.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.0",
+    "@tauri-apps/api": "2.12.4",
+    "jspdf": "4.2.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.12.4",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "prettier": "3.10.2",
+    "typescript": "6.0.3",
+    "vite": "8.4.6",
+    "vitest": "5.0.5"
+  }
+}

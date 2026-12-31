@@ -1,0 +1,9 @@
+dist
+dist-tauri
+public/precificador
+src-tauri
+src/__snapshots__
+verificacao
+package-lock.json
+*.html
+*.md
